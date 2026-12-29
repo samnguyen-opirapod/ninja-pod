@@ -72,8 +72,8 @@
         }
     }
 </style>
-<cart-drawer class="drawer is-empty ">
-    <div id="CartDrawer-Overlay"class="overlay"></div>
+<cart-drawer class="drawer{% if cart.item_count == 0 %} is-empty{% endif %}">
+    <div id="CartDrawer-Overlay" class="overlay"></div>
     <div id="CartDrawer" class="cart-drawer">
         <style data-shopify>
             .cart-drawer {
@@ -89,18 +89,49 @@
             <div class="drawer__inner-wrapper slider-container-js">
                 <div class="button-wrapper buttons-zoom">
                     <button class="drawer__close button-close" type="button" onclick="this.closest('cart-drawer').close()" aria-label="Close">
-                        
-                                
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-        <path d="M20.53 4.52997L19.47 3.46997L12 10.939L4.53 3.46997L3.47 4.52997L10.939 12L3.47 19.47L4.53 20.53L12 13.061L19.47 20.53L20.53 19.47L13.061 12L20.53 4.52997Z"/>
-        </svg>
-                            
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M20.53 4.52997L19.47 3.46997L12 10.939L4.53 3.46997L3.47 4.52997L10.939 12L3.47 19.47L4.53 20.53L12 13.061L19.47 20.53L20.53 19.47L13.061 12L20.53 4.52997Z"/>
+                        </svg>
                     </button>
                 </div>
-                <h2 class="drawer__heading body-secondary-text--contrast">0 Products</h2><h3 class="cart-page__empty-text center cart-page__empty-text--contrast ">Your cart is empty</h3>
-                <div class="cart-page__empty-actions buttons-zoom" ><a href="https://ninjaprintondemand.com/customer_authentication/redirect?locale=en&region_country=US" class="button solid-button  button--contrast">Log in</a><a href="/" class="button outlined-button  button--contrast">Continue shopping</a>
-                </div>
-            </div></div>
+                <h2 class="drawer__heading body-secondary-text--contrast">{{ cart.item_count }} {% if cart.item_count == 1 %}Product{% else %}Products{% endif %}</h2>
+                {%- if cart.item_count == 0 -%}
+                  <h3 class="cart-page__empty-text center cart-page__empty-text--contrast ">Your cart is empty</h3>
+                  <div class="cart-page__empty-actions buttons-zoom">
+                    <a href="{{ routes.account_login_url }}" class="button solid-button button--contrast">Log in</a>
+                    <a href="/collections/all" class="button outlined-button button--contrast">Continue shopping</a>
+                  </div>
+                {%- else -%}
+                  <div style="display:flex;flex-direction:column;gap:14px;padding:12px 0;max-height:55vh;overflow-y:auto;">
+                    {%- for item in cart.items -%}
+                      <div style="display:flex;gap:12px;align-items:center;padding-bottom:12px;border-bottom:1px solid rgba(0,0,0,0.08);">
+                        {%- if item.image -%}
+                          <img src="{{ item.image | image_url: width: 120 }}" alt="{{ item.title | escape }}" style="width:60px;height:60px;object-fit:contain;border-radius:6px;background:#f5f5f5;">
+                        {%- endif -%}
+                        <div style="flex:1;min-width:0;">
+                          <a href="{{ item.url }}" style="font-weight:700;text-decoration:none;color:inherit;display:block;">{{ item.product.title | escape }}</a>
+                          {%- unless item.product.has_only_default_variant -%}
+                            <div style="font-size:12px;opacity:.75;">{{ item.variant.title | escape }}</div>
+                          {%- endunless -%}
+                          <div style="font-size:13px;margin-top:4px;">Qty: {{ item.quantity }} &times; {{ item.final_price | money }}</div>
+                        </div>
+                        <div style="font-weight:700;">{{ item.final_line_price | money }}</div>
+                      </div>
+                    {%- endfor -%}
+                  </div>
+                  <div style="padding-top:14px;border-top:1px solid rgba(0,0,0,0.12);">
+                    <div style="display:flex;justify-content:space-between;font-weight:800;font-size:16px;margin-bottom:14px;">
+                      <span>Subtotal</span>
+                      <span>{{ cart.total_price | money }}</span>
+                    </div>
+                    <form action="{{ routes.cart_url }}" method="post" style="display:flex;flex-direction:column;gap:10px;">
+                      <button type="submit" name="checkout" class="button solid-button button--contrast" style="width:100%;">Checkout</button>
+                      <a href="{{ routes.cart_url }}" class="button outlined-button button--contrast" style="width:100%;text-align:center;">View cart</a>
+                    </form>
+                  </div>
+                {%- endif -%}
+            </div>
+        </div>
     </div>
 </cart-drawer>
 

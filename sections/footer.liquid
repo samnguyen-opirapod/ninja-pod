@@ -170,34 +170,37 @@
             }
         }
     </style>
-<div class="newsletter newsletter--footer color-invert"><p class="newsletter__title newsletter__title--contrast subheading ">Get NinjaPOD updates</p><form method="POST" action="https://customerioforms.com/forms/submit_action?site_id=d9e45a6e854178fe59fe&amp;form_id=npod_marketing_signup&amp;success_url=https%3A%2F%2Fninjaprintondemand.com%2F" class="newsletter-form" data-cio-footer-signup>
-            <h3 class="subheading subheading--contrast success-color" data-cio-success tabindex="-1" hidden>You&#39;re on the list.</h3>
-            <h3 class="subheading subheading--contrast error-color" data-cio-error tabindex="-1" hidden>Something went wrong. Please try again.</h3>
-            <div class="newsletter__form" data-cio-fields>
-                <label class="visually-hidden" for="CioFooterSignup--cio_signup">Email</label>
-                <input
-                    class="newsletter__field newsletter__field--contrast required"
-                    id="CioFooterSignup--cio_signup"
-                    type="email"
-                    name="email"
-                    aria-required="true"
-                    required="required"
-                    autocorrect="off"
-                    autocapitalize="off"
-                    autocomplete="email"
-                    placeholder="Email address">
-                <input type="hidden" name="marketing_signup" value="npod_marketing_site">
-                <input type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;" data-cio-trap>
-                <button type="submit" class="newsletter__field-icon" aria-label="Sign up" data-cio-submit>
-                    
-                        
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-        <path d="M15.712 6.87399L20.089 11.25H1V12.75H20.089L15.712 17.126L16.773 18.187L22.96 12L16.773 5.81299L15.712 6.87399Z"/>
-        </svg>
-                    
-                </button>
-            </div>
-        </form><div class="newsletter__text newsletter__text--contrast richtext " data-cio-caption><object><p>New features, product releases and tips, straight to your inbox. Unsubscribe anytime.</p></object></div></div>
+<div class="newsletter newsletter--footer color-invert"><p class="newsletter__title newsletter__title--contrast subheading ">Get NinjaPOD updates</p>
+        {%- form 'customer', id: 'FooterNewsletterForm', class: 'newsletter-form' -%}
+            <input type="hidden" name="contact[tags]" value="newsletter">
+            {%- if form.posted_successfully? -%}
+              <h3 class="subheading subheading--contrast success-color" tabindex="-1">You&#39;re on the list.</h3>
+            {%- else -%}
+              {%- if form.errors -%}
+                <h3 class="subheading subheading--contrast error-color" tabindex="-1">{{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}</h3>
+              {%- endif -%}
+              <div class="newsletter__form">
+                  <label class="visually-hidden" for="FooterNewsletter-email">Email</label>
+                  <input
+                      class="newsletter__field newsletter__field--contrast required"
+                      id="FooterNewsletter-email"
+                      type="email"
+                      name="contact[email]"
+                      aria-required="true"
+                      required="required"
+                      autocorrect="off"
+                      autocapitalize="off"
+                      autocomplete="email"
+                      placeholder="Email address">
+                  <button type="submit" class="newsletter__field-icon" aria-label="Sign up">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <path d="M15.712 6.87399L20.089 11.25H1V12.75H20.089L15.712 17.126L16.773 18.187L22.96 12L16.773 5.81299L15.712 6.87399Z"/>
+                      </svg>
+                  </button>
+              </div>
+            {%- endif -%}
+        {%- endform -%}
+        <div class="newsletter__text newsletter__text--contrast richtext "><object><p>New features, product releases and tips, straight to your inbox. Unsubscribe anytime.</p></object></div></div>
     <script>
         (function () {
             var form = document.querySelector('[data-cio-footer-signup]');
