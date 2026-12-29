@@ -2,7 +2,7 @@
 <link href="{{ 'menus.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
 
 <style data-shopify>
-#shopify-section-menu-drawer {
+#shopify-section-{{ section.id }} {
     --grid-columns: 1;
     --left-and-right-paddings: 240px;
     position: relative;
@@ -10,29 +10,29 @@
 }
 
 /* The drawer must sit above the hero with a fully opaque white surface. */
-#shopify-section-menu-drawer #menu-drawer.menu-drawer:not([hidden]),
-#shopify-section-menu-drawer #menu-drawer.menu-drawer.open,
-#shopify-section-menu-drawer #menu-drawer.menu-drawer.hidden:not([hidden]) {
+#shopify-section-{{ section.id }} #menu-drawer.menu-drawer:not([hidden]),
+#shopify-section-{{ section.id }} #menu-drawer.menu-drawer.open,
+#shopify-section-{{ section.id }} #menu-drawer.menu-drawer.hidden:not([hidden]) {
     background: #ffffff !important;
     background-color: #ffffff !important;
     opacity: 1 !important;
     visibility: visible !important;
     z-index: 9999 !important;
 }
-#shopify-section-menu-drawer #menu-drawer::before,
-#shopify-section-menu-drawer #menu-drawer::after {
+#shopify-section-{{ section.id }} #menu-drawer::before,
+#shopify-section-{{ section.id }} #menu-drawer::after {
     background: transparent !important;
     opacity: 0 !important;
 }
-#shopify-section-menu-drawer #menu-drawer .menu-drawer__content,
-#shopify-section-menu-drawer #menu-drawer .menu__item-link,
-#shopify-section-menu-drawer #menu-drawer .menu__item-link-title,
-#shopify-section-menu-drawer #menu-drawer .menu__dropdown-child-item-link,
-#shopify-section-menu-drawer #menu-drawer .menu__dropdown-grandchild-link,
-#shopify-section-menu-drawer #menu-drawer .menu__item-link-title span {
+#shopify-section-{{ section.id }} #menu-drawer .menu-drawer__content,
+#shopify-section-{{ section.id }} #menu-drawer .menu__item-link,
+#shopify-section-{{ section.id }} #menu-drawer .menu__item-link-title,
+#shopify-section-{{ section.id }} #menu-drawer .menu__dropdown-child-item-link,
+#shopify-section-{{ section.id }} #menu-drawer .menu__dropdown-grandchild-link,
+#shopify-section-{{ section.id }} #menu-drawer .menu__item-link-title span {
     color: #000000 !important;
 }
-#shopify-section-menu-drawer #menu-drawer:not([hidden]) .menu-drawer__content > div {
+#shopify-section-{{ section.id }} #menu-drawer:not([hidden]) .menu-drawer__content > div {
     opacity: 1 !important;
     top: 0 !important;
 }

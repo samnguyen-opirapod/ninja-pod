@@ -2,7 +2,7 @@
 <link href="{{ 'menu.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
 
 <style data-shopify>
-#shopify-section-header {
+#shopify-section-{{ section.id }} {
     
         position: sticky;
         position: -webkit-sticky;
@@ -25,7 +25,7 @@
     
     }
     @media screen and (max-width: 920px) {
-        #shopify-section-header {
+        #shopify-section-{{ section.id }} {
             display: none;
         }
     }
@@ -49,7 +49,7 @@
 
     
     
-    #shopify-section-header {
+    #shopify-section-{{ section.id }} {
         --logo-font-family: "system_ui", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
         --logo-font-style: normal;
         --logo-font-weight: 400;
@@ -1650,7 +1650,7 @@
 
 
 
-<style> #shopify-section-header .menu__item-link-title {font-weight: 600;} </style>
+<style> #shopify-section-{{ section.id }} .menu__item-link-title {font-weight: 600;} </style>
 
 {% schema %}
 {

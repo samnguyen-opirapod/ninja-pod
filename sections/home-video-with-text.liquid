@@ -16,7 +16,7 @@
     position: relative;
   }
 
-  .section-{{ section.id }} {
+  .section-{{ section.id }}-settings {
     margin: 0 auto;
     padding-top: 18px;
     padding-bottom: 42px;
@@ -263,7 +263,7 @@
       border-radius: 0px;
     }
 
-    .section-{{ section.id }} {
+    .section-{{ section.id }}-settings {
       padding: 0 5rem;
       padding-top: 24px;
       padding-bottom: 56px;
@@ -293,7 +293,7 @@
       font-size: 15px;
     }
   }</style>
-  <style>.section-{{ section.id }} { max-width: 1400px; }</style>
+  <style>.section-{{ section.id }}-settings { max-width: 1400px; }</style>
 
 
 
@@ -328,7 +328,7 @@
   "
 >
   <div
-    class="section-{{ section.id }}"
+    class="section-{{ section.id }}-settings"
     style="
       --hc-gap-m: 0px;
       --hc-gap-d: 0px;
@@ -454,7 +454,6 @@
   </div>
 </div>
 
-<script src="{{ 'lazyload.min.js' | asset_url }}"></script>
 <script>
   (function() {
     function ensureInterLoaded() {

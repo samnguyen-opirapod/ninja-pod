@@ -1,18 +1,33 @@
 {
-    "type": "header",
-    "name": "Header group",
-    "sections": {
-        "header": {
-            "type": "header",
-            "settings": {}
-        },
-        "mobile_header": {
-            "type": "mobile-header",
-            "settings": {}
-        }
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement_bar": {
+      "type": "announcement-bar",
+      "settings": {}
     },
-    "order": [
-        "header",
-        "mobile_header"
-    ]
+    "menu_drawer": {
+      "type": "menu-drawer",
+      "settings": {}
+    },
+    "cart_drawer": {
+      "type": "cart-drawer",
+      "settings": {}
+    },
+    "header": {
+      "type": "header",
+      "settings": {}
+    },
+    "mobile_header": {
+      "type": "mobile-header",
+      "settings": {}
+    }
+  },
+  "order": [
+    "announcement_bar",
+    "menu_drawer",
+    "cart_drawer",
+    "header",
+    "mobile_header"
+  ]
 }

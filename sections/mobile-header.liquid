@@ -2,7 +2,7 @@
 <link href="{{ 'header.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
 
 <style data-shopify>
-#shopify-section-mobile-header {
+#shopify-section-{{ section.id }} {
     
     z-index: 10;
     --vertical-paddings: 13px;
@@ -31,7 +31,7 @@
 
     
     
-    #shopify-section-mobile-header {
+    #shopify-section-{{ section.id }} {
         --logo-font-family: "system_ui", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
         --logo-font-style: normal;
         --logo-font-weight: 400;
