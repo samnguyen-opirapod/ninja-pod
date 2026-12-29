@@ -1,0 +1,33 @@
+{
+  "sections": {
+    "banner": {
+      "type": "image-banner",
+      "settings": {
+        "subheading": "Shop Merch From",
+        "heading": "Ninja POD",
+        "text": "Quality merch you’ll actually want to wear, use, and show off.",
+        "button_label": "",
+        "button_link": ""
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "show_facets": false,
+        "image_ratio": "square",
+        "columns_desktop": "three_columns"
+      }
+    },
+    "faq": {
+      "type": "collapsible-tabs",
+      "settings": {
+        "heading": "Frequent asked Questions"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "faq"
+  ]
+}

@@ -1,0 +1,155 @@
+{% if section.settings.show_section %}
+<link href="{{ 'content-fonts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-banner.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-image-banner.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+
+
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+      --padding-top: 0px;
+      --padding-bottom: 0px;
+      --vertical-position: center;
+      --horizontal-position: center;
+      --overlay-background: #000000;
+      --section-height: 50vh;
+      --video-mobile-height: 30vh;
+      --banner-overlay-opacity: 0.51;
+      position: relative;
+      
+      
+          --layout-text-color:
+          255,
+          255, 
+          255;
+          --layout-background-color:
+          255,
+          255, 
+          255;
+        
+      color: rgb(var(--layout-text-color));
+    }
+    #shopify-section-{{ section.id }} .banner__content {
+      background-color: rgb(var(--layout-background-color));
+      color: rgb(var(--layout-text-color));
+    }
+    #shopify-section-{{ section.id }} .hidden-backgroud .banner__content-wrapper,
+    #shopify-section-{{ section.id }} .banner__content {
+      background-color: transparent;
+    }
+    @media screen and (max-width: 920px) {
+      #shopify-section-{{ section.id }} {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+      }
+      #shopify-section-{{ section.id }}:first-child,
+      #shopify-section-{{ section.id }}:first-child .overlapping-section .overlapping-content-js {
+          margin-top: 0 !important;
+      }
+    }
+    #shopify-section-{{ section.id }} .banner__media::after {
+      opacity: var(--banner-overlay-opacity);
+      background: var(--overlay-background);
+    }
+    /* Keep the dark scrim and the CTA text above both photos on every viewport. */
+    #shopify-section-{{ section.id }} .banner__media::after {
+      opacity: var(--banner-overlay-opacity);
+      z-index: 1;
+    }
+    #shopify-section-{{ section.id }} .banner__content {
+      opacity: 1;
+      z-index: 5;
+      position: relative;
+    }
+    @media screen and (min-width: 921px) {
+      
+      #shopify-section-{{ section.id }}:first-child .image-banner__media,
+      #shopify-section-{{ section.id }}:first-child::after {
+            
+            
+            
+        }
+    }
+    #shopify-section-{{ section.id }}:first-child .overlapping-section {
+      padding-bottom: 0!important;
+      padding-top: 0!important;
+    }
+</style>
+
+<div class="image-banner banner banner--compact   banner--wide ordinal-section ordinal-section--compact    section-padding--compact page-width  page-width--1400 color-custom no-default-color">
+    <div class="banner__wrapper banner__wrapper--center-content over ">
+        <div class="banner__media image-banner__media overlapping-container-js">
+          
+<div class="image-banner__media-block  " >
+                    <img srcset="{{ 'Create.jpg' | asset_url }} 165w,{{ 'Create.jpg' | asset_url }} 375w,{{ 'Create.jpg' | asset_url }} 550w,{{ 'Create.jpg' | asset_url }} 750w,{{ 'Create.jpg' | asset_url }} 1100w,{{ 'Create.jpg' | asset_url }} 1500w,{{ 'Create.jpg' | asset_url }} 1550w" src="{{ 'Create.jpg' | asset_url }}"
+                    
+                      sizes="(min-width: 1400px) calc(1400px / 2), calc(100vw / 2)"
+                    
+                    alt="" 
+                    src="{{ 'Create.jpg' | asset_url }}"
+                    loading="lazy"
+                    draggable="false"
+                    width="1550" 
+                    height="1450" 
+                    class="banner__image image-banner__image"
+                    style="object-position: 45.8419% 55.8947%;">
+                </div><div class="image-banner__media-block  " >
+                    <img srcset="{{ 'unfold_crewneck.jpg' | asset_url }} 165w,{{ 'unfold_crewneck.jpg' | asset_url }} 375w,{{ 'unfold_crewneck.jpg' | asset_url }} 550w,{{ 'unfold_crewneck.jpg' | asset_url }} 750w,{{ 'unfold_crewneck.jpg' | asset_url }} 1080w" src="{{ 'unfold_crewneck.jpg' | asset_url }}"
+                    
+                      sizes="(min-width: 1400px) calc(1400px / 2), calc(100vw / 2)"
+                    
+                    alt="" 
+                    src="{{ 'unfold_crewneck.jpg' | asset_url }}"
+                    loading="lazy"
+                    draggable="false"
+                    width="1080" 
+                    height="1080" 
+                    class="banner__image image-banner__image"
+                    style="object-position: 50.0% 50.0%;">
+                </div>
+            
+        </div>
+        <div class="banner__content overlapping-content-js wide-container  hidden-backgroud"
+          data-bg="255, 255, 255"
+          data-color="255, 255, 255">
+            
+            <div class="banner__content-wrapper buttons-zoom center" style="text-align: center;"><h2  class="content-heading  content-heading--contrast heading_m">{{ section.settings.heading }}</h2><div  class="block__button block__button--outlined buttons-zoom ">
+      <style data-shopify>
+        .block__button {
+            width: fit-content;
+            display: inline-block;
+        }
+      </style>
+<a href="https://app.ninjapod.com/register" target="_blank"  class="outlined-button button--contrast ">Start for Free
+</a></div></div>
+            
+        </div>
+    </div>
+</div>
+{% endif %}
+{% schema %}
+{
+  "name": "Mid-Page CTA Banner",
+  "tag": "section",
+  "class": "image-banner",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_section",
+      "label": "Show section",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Create Your First Product"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mid-Page CTA Banner"
+    }
+  ]
+}
+{% endschema %}

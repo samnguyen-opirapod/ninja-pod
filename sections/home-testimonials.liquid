@@ -1,0 +1,198 @@
+
+<section id="TestimonialsRow-{{ section.id }}" class="tr-wrap" style="--tr-brand: #db073a;">
+  <div class="tr-inner">
+    <div class="tr-head">
+      <div class="tr-headText"><h2 class="tr-title">Ninja POD Success Stories</h2><p class="tr-sub">A few highlights from merchants using Ninja POD.</p></div><a class="tr-cta" href="/pages/testimonials">View all testimonials</a></div>
+
+    <div class="tr-row"><article class="tr-card has-avatar" ><a class="tr-cardLink" href="/pages/testimonials" aria-label="Influxer"></a><div class="tr-avatar" aria-hidden="true">
+              <img src="{{ 'influxer.jpg' | asset_url }}" alt="Tyler J - CEO" srcset="{{ 'influxer.jpg' | asset_url }} 200w" width="200" height="200" loading="lazy" class="tr-avatarImg">
+            </div><div class="tr-stars" role="img" aria-label="5 out of 5 stars"><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span></div><h3 class="tr-cardTitle">Influxer</h3><div class="tr-name">Tyler J - CEO</div><div class="tr-text">We are grateful to be working with NinjaPOD. Their print-on-demand service has been efficient and easy to work with, which has made running and scaling our merch business at Influxer a lot smoother. Turnaround times are solid, customer service is quick, and it’s nice knowing we can trust them to ha…</div><div class="tr-footer">
+              <a class="tr-read" href="/pages/testimonials">Go to review</a>
+            </div></article><article class="tr-card has-avatar" ><a class="tr-cardLink" href="https://apps.shopify.com/reviews/1952391" aria-label="Working Man Threads"></a><div class="tr-avatar" aria-hidden="true">
+              <img src="{{ 'WMT.jpg' | asset_url }}" alt="Working Man Threads" srcset="{{ 'WMT.jpg' | asset_url }} 200w" width="200" height="200" loading="lazy" class="tr-avatarImg">
+            </div><div class="tr-stars" role="img" aria-label="5 out of 5 stars"><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span></div><h3 class="tr-cardTitle">Working Man Threads</h3><div class="tr-text">I've been with Ninja Transfers for several Years. They have unbeatable Customer Service. Then in 2025 I installed the POD App on my Shopify Store. I have had them multiple orders ranging from T-Shirt, Hoodies & Soft Shell Jackets. I'm happy to see POD Updated their Hat Pricing and I'm proud to be a…</div><div class="tr-footer">
+              <a class="tr-read" href="https://apps.shopify.com/reviews/1952391">Go to review</a>
+            </div></article><article class="tr-card has-avatar" ><a class="tr-cardLink" href="/pages/testimonials" aria-label="The Liberty Line"></a><div class="tr-avatar" aria-hidden="true">
+              <img src="{{ 'TLL.jpg' | asset_url }}" alt="Drew Smith - Owner" srcset="{{ 'TLL.jpg' | asset_url }} 200w" width="200" height="200" loading="lazy" class="tr-avatarImg">
+            </div><div class="tr-stars" role="img" aria-label="5 out of 5 stars"><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span><span class="tr-star is-filled" aria-hidden="true">★</span></div><h3 class="tr-cardTitle">The Liberty Line</h3><div class="tr-name">Drew Smith - Owner</div><div class="tr-text">Ninja Print on Demand has been a huge upgrade for The Liberty Line’s online store and honestly one of the easiest Shopify apps I’ve ever worked with.In the sports world, everything moves fast. News breaks, big moments happen, and fans want merch right away. Ninja POD makes it simple to keep up with…</div><div class="tr-footer">
+              <a class="tr-read" href="/pages/testimonials">Go to review</a>
+            </div></article></div>
+  </div>
+
+  <style>
+    #TestimonialsRow-{{ section.id }}.tr-wrap{
+      background: #f9fafb;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      padding: 36px 0 36px 0;
+    }
+    #TestimonialsRow-{{ section.id }} .tr-inner{
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    #TestimonialsRow-{{ section.id }} .tr-head{
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    #TestimonialsRow-{{ section.id }} .tr-title{
+      margin: 0 0 6px 0;
+      font-size: clamp(20px, 2vw, 30px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #111;
+    }
+    #TestimonialsRow-{{ section.id }} .tr-sub{
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+      opacity: 0.8;
+      max-width: 70ch;
+      color: #111;
+    }
+
+    #TestimonialsRow-{{ section.id }} .tr-cta{
+      white-space: nowrap;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--tr-brand);
+      text-decoration: none;
+      border-bottom: 1px solid color-mix(in srgb, var(--tr-brand) 55%, transparent);
+      padding-bottom: 2px;
+    }
+    #TestimonialsRow-{{ section.id }} .tr-cta:hover{ border-bottom-color: var(--tr-brand); }
+
+    /* Base = MOBILE grid */
+    #TestimonialsRow-{{ section.id }} .tr-row{
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    #TestimonialsRow-{{ section.id }} .tr-card{
+      position: relative;
+      background: #ffffff;
+      border: 1px solid #0000001a;
+      border-radius: 16px;
+      padding: 16px;
+      min-height: 210px;
+      box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+      overflow: hidden;
+    }
+
+    /* Give the content room when avatar exists */
+    #TestimonialsRow-{{ section.id }} .tr-card.has-avatar{
+      padding-right: calc(16px + 44px + 10px);
+    }
+
+    #TestimonialsRow-{{ section.id }} .tr-cardLink{
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      border-radius: 16px;
+    }
+
+    /* Avatar top-right */
+    #TestimonialsRow-{{ section.id }} .tr-avatar{
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid #0000001a;
+      background: #fff;
+      z-index: 2;
+      box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+    }
+    #TestimonialsRow-{{ section.id }} .tr-avatarImg{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #TestimonialsRow-{{ section.id }} .tr-stars{
+      display: inline-flex;
+      gap: 2px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      line-height: 1;
+      position: relative;
+      z-index: 2;
+    }
+    #TestimonialsRow-{{ section.id }} .tr-star{ opacity: 0.25; }
+    #TestimonialsRow-{{ section.id }} .tr-star.is-filled{ opacity: 1; color: var(--tr-brand); }
+
+    #TestimonialsRow-{{ section.id }} .tr-cardTitle{
+      margin: 0 0 6px 0;
+      font-size: 16px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      position: relative;
+      z-index: 2;
+      color: #111;
+      overflow-wrap: anywhere;
+    }
+    #TestimonialsRow-{{ section.id }} .tr-name{
+      font-size: 13px;
+      opacity: 0.75;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 2;
+      color: #111;
+    }
+
+    /* Text is already truncated in Liquid; clamp adds extra safety */
+    #TestimonialsRow-{{ section.id }} .tr-text{
+      font-size: 14px;
+      line-height: 1.55;
+      opacity: 0.9;
+      position: relative;
+      z-index: 2;
+      color: #111;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 6;
+      overflow: hidden;
+      overflow-wrap: anywhere;
+      hyphens: none;
+      margin: 0;
+    }
+
+    #TestimonialsRow-{{ section.id }} .tr-footer{ margin-top: 10px; position: relative; z-index: 2; }
+    #TestimonialsRow-{{ section.id }} .tr-read{
+      font-size: 13px;
+      color: var(--tr-brand);
+      text-decoration: none;
+      border-bottom: 1px solid color-mix(in srgb, var(--tr-brand) 55%, transparent);
+    }
+
+    @media (min-width: 750px){
+      #TestimonialsRow-{{ section.id }} .tr-inner{ padding: 0 32px; }
+      #TestimonialsRow-{{ section.id }} .tr-row{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+  </style>
+</section>
+
+{% schema %}
+{
+  "name": "Home Testimonials",
+  "tag": "section",
+  "class": "section",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Home Testimonials"
+    }
+  ]
+}
+{% endschema %}

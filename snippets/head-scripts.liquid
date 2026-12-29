@@ -1,0 +1,31 @@
+<!-- Shopify storefront bootstrap (cleaned for local theme preview) -->
+<script id="shopify-features" type="application/json">{"accessToken":"","betas":[],"domain":"ninjaprintondemand.com","predictiveSearch":true,"shopId":81911382337,"locale":"en"}</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.shop = window.Shopify.shop || 'ninjaprintondemand.com';
+  window.Shopify.locale = window.Shopify.locale || 'en';
+  window.Shopify.currency = window.Shopify.currency || { active: 'USD', rate: '1.0' };
+  window.Shopify.country = window.Shopify.country || 'US';
+  window.Shopify.theme = window.Shopify.theme || { name: 'Ninja POD Clone', id: 0 };
+  window.Shopify.routes = window.Shopify.routes || window.routes || { root: '/' };
+  window.Shopify.modules = true;
+</script>
+<script>
+  (function() {
+    if (!window.Shopify) window.Shopify = {};
+    if (!window.Shopify.designMode) {
+      // local preview / storefront: no-op placeholder
+    }
+  })();
+</script>
+<script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'USD';
+</script>
+<script>
+  document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+  if (window.Shopify && window.Shopify.designMode) {
+    document.documentElement.classList.add('shopify-design-mode');
+  }
+</script>

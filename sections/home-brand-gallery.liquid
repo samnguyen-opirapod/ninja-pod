@@ -1,0 +1,605 @@
+
+  <link href="{{ 'section-slider.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+  <link href="{{ 'component-slider.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+  <link href="{{ 'section-banner-gallery.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+  
+
+  <style data-shopify>
+    #shopify-section-{{ section.id }} .slider__grid {
+      --slider-gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    #shopify-section-{{ section.id }} .slider-buttons-items {
+      display: none;
+    }
+
+    #shopify-section-{{ section.id }} .banner-gallery__info {
+      padding: calc(16px * 0.8) 0;
+    }
+
+    #shopify-section-{{ section.id }} .banner-gallery__title {
+      font-size: calc(16px * 0.8);
+    }
+
+    @media (min-width: 768px) {
+      #shopify-section-{{ section.id }} .banner-gallery__title {
+        font-size: calc(16px * 0.65);
+      }
+
+      #shopify-section-{{ section.id }} .slider__grid {
+        --slider-gap: 24px;
+      }
+    }
+  </style>
+
+  <style data-shopify>
+    #shopify-section-{{ section.id }} {
+        --padding-top: -4px;
+        --padding-bottom: -36px;
+        --vertical-position: end;
+        --horizontal-position: center;
+        --overlay-background: #000000;
+        --desktop-grid-type: 7;
+        --overlay-opacity: 0.7;
+
+        
+          --image-radius: 0px;
+        
+
+        
+        
+          --layout-text-color:
+          0,
+          0,
+          0;
+          --layout-background-color:
+          249,
+          250,
+          251;
+        
+        background-color: rgb(var(--layout-background-color));
+        color: rgb(var(--layout-text-color));
+    }
+    @media screen and (max-width: 920px) {
+      #shopify-section-{{ section.id }} {
+        --padding-top: 4px;
+        --padding-bottom: 0px;
+      }
+    }
+    #shopify-section-{{ section.id }} .banner-gallery__card::after {
+      background: var(--overlay-background);
+    }
+    #shopify-section-{{ section.id }} .banner-gallery__info {
+      
+      color: rgb(var(--layout-text-color));
+    }
+
+    /* Styles for full-width page without sidebars */
+    /* Mobile */
+    @media screen and (max-width: 768px) {
+      #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main XS, Main S, Main M and white space Spacious */
+    /* Mobile */
+    @media screen and (max-width: 1048px) and (min-width: 921px) {
+      .main_xs--spacious #shopify-section-{{ section.id }},
+      .main_s--spacious #shopify-section-{{ section.id }},
+      .main_m--spacious #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main XS, Main S and white space Compact */
+    /* Mobile */
+    @media screen and (max-width: 968px) and (min-width: 921px) {
+      .main_xs--compact #shopify-section-{{ section.id }},
+      .main_s--compact #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main XS with secondary, Main S with secondary and white space Spacious */
+    /* Mobile */
+    @media screen and (max-width: 1144px) and (min-width: 921px) {
+      .main_xs_with_secondary--spacious #shopify-section-{{ section.id }},
+      .main_s_with_secondary--spacious #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main XS with secondary, Main S with secondary and white space Compact */
+    /* Mobile */
+    @media screen and (max-width: 1064px) and (min-width: 921px) {
+      .main_xs_with_secondary--compact #shopify-section-{{ section.id }},
+      .main_s_with_secondary--compact #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main M and white space Compact */
+    /* Mobile */
+    @media screen and (max-width: 1024px) and (min-width: 921px) {
+      .main_m--compact  #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main M with secondary */
+    /* Mobile */
+    @media screen and (max-width: 1152px) and (min-width: 921px) {
+      .main_m_with_secondary  #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+    /* Sidebars: Main L */
+    /* Mobile */
+    @media screen and (max-width: 1536px) and (min-width: 921px) {
+      .main_l #shopify-section-{{ section.id }} {
+        --desktop-grid-type: 4;
+      }
+    }
+
+    
+      #shopify-section-{{ section.id }} .banner-gallery__card::after,
+      #shopify-section-{{ section.id }} .banner-gallery__info {
+        display: none
+      }
+    
+    @media (max-width: 768px) {
+      
+        #shopify-section-{{ section.id }} .banner-gallery__card::after,
+        #shopify-section-{{ section.id }} .banner-gallery__info {
+          display: none
+        }
+      
+    }
+  </style>
+<div class="banner-gallery color-custom ordinal-section ordinal-section--compact   section-padding--compact slider-container-js slider-section--compact  page-width  page-width--1400 slider-section-container--compact">
+    <slider-component id="GalleryViewer-{{ section.id }}" class="slider scroll-to-block">
+      <div class="slider__header slider__header-center ">
+        
+          <h2 class="slider__heading  slider__heading--contrast ">The Best Brands in Print on Demand
+          </h2>
+        
+        
+      </div>
+      <div class="slider__viewport">
+        <ul
+          id="Slider-Gallery-{{ section.id }}"
+          class="slider__grid slider__grid-mobile-4"
+          role="list"
+          data-count="7"
+          data-count-mobile="4"
+        >
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                is-active
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_1.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_1.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_1.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_3.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_3.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_3.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_5.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_5.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_5.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_6.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_6.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_6.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_6_1.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_6_1.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_6_1.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_12.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_12.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_12.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+            
+            <li
+              id="Slide-{{ section.id }}"
+              
+              class="
+                slider__grid-item snap-align
+                
+                
+                
+                
+                
+              "
+              
+            >
+              
+              
+                <div
+                  class="banner-gallery__card ratio-square hover-content card-js"
+                >
+              
+
+                
+                <img
+                  srcset="{{ 'Artboard_11_1.svg' | asset_url }} 66w
+                  "
+                  src="{{ 'Artboard_11_1.svg' | asset_url }}"
+                  
+                    sizes="(max-width: 768) 100vw, (min-width: 1400px) calc(1400px / 5), calc(100vw / 5)"
+                  
+                  alt=""
+                  src="{{ 'Artboard_11_1.svg' | asset_url }}"
+                  
+                    loading="lazy"
+                  
+                  draggable="false"
+                  width="66"
+                  height="66"
+                  class="banner-gallery__image"
+                  style="object-position: 50.0% 50.0%;"
+                >
+                
+<div class="banner-gallery__info">
+                  <p
+                    class="banner-gallery__title banner-gallery__title--contrast "
+                    
+                      style="text-align: center;"
+                    
+                  >
+                    Banner heading
+                  </p>
+                </div></div>
+              
+            </li>
+          
+        </ul>
+        
+        <div
+          class="
+            slider-buttons-items slider-buttons-items--bottom slider-buttons-items--compact 
+            
+            hidden-desktop
+            
+          "
+        >
+          <button
+            type="button"
+            class="slider-button slider-button--prev"
+            name="previous"
+            aria-label="Previous slide"
+          >
+            
+              
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7.288 16.8735L2.911 21.2495H44V22.7495H2.911L7.288 27.1255L6.227 28.1865L0.0400009 21.9995L6.227 15.8125L7.288 16.8735Z"/>
+        </svg>
+            
+          </button>
+          <button
+            type="button"
+            class="slider-button slider-button--next"
+            name="next"
+            aria-label="Next slide"
+          >
+            
+              
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M36.712 16.8735L41.089 21.2495H0V22.7495H41.089L36.712 27.1255L37.773 28.1865L43.96 21.9995L37.773 15.8125L36.712 16.8735Z"/>
+        </svg>
+            
+          </button>
+        </div>
+      </div>
+    </slider-component>
+  </div>
+
+{% schema %}
+{
+  "name": "Brand Gallery",
+  "tag": "section",
+  "class": "banner-gallery",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Brand Gallery"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,39 @@
+<link href="{{ 'section-main-page.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-rte.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>
+#shopify-section-{{ section.id }} {
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+}
+@media screen and (max-width: 920px) {
+  #shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+  }
+}
+</style>
+
+<div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+  <div class="page page--compact page--wide">
+    <h1 class="page__title heading--contrast heading_m center">
+      {{ page.title | escape }}
+    </h1>
+    <div class="page__content body-text--contrast rte">
+      {{ page.content }}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Page",
+  "tag": "section",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Page"
+    }
+  ]
+}
+{% endschema %}

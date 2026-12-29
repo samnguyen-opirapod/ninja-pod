@@ -1,0 +1,183 @@
+<link href="{{ 'cart-items.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-cart-drawer.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-loading.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+    <link href="{{ 'component-accordion.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<script src="{{ 'cart.js' | asset_url }}" defer="defer"></script><style data-shopify>
+    .icon-accordion {
+        width: auto;
+        height: 24px;
+    }
+    .card__vendor--minimal_uppercase .discounts__discount svg,
+    .card__vendor--minimal_basic .discounts__discount svg,
+    .card__vendor--classic .discounts__discount svg,
+    .card__vendor--contrast .discounts__discount svg,
+    .body-secondary-text--contrast .discounts__discount svg {
+      height: 16px;
+      width: 16px;
+    }
+    .card__vendor--minimal_heavy .discounts__discount svg,
+    .card__vendor--brutalist .discounts__discount svg,
+    .body-secondary-text--minimal_heavy .discounts__discount svg,
+    .body-secondary-text--brutalist .discounts__discount svg {
+      height: 25px;
+      width: 25px;
+    }
+    .card__vendor--avant_garde .discounts__discount svg,
+    .card__vendor--duet .discounts__discount svg,
+    .body-secondary-text--duet .discounts__discount svg {
+      height: 23px;
+      width: 23px;
+    }
+    .body-secondary-text--minimal_uppercase .discounts__discount svg,
+    .body-secondary-text--minimal_basic .discounts__discount svg,
+    .body-secondary-text--classic .discounts__discount svg,
+    .body-secondary-text--avant_garde .discounts__discount svg {
+      height: 22px;
+      width: 22px;
+    }
+    @media screen and (max-width: 920px) {
+        .icon-accordion {
+            width: auto;
+            height: 24px;
+        }
+        .card__vendor--minimal_uppercase .discounts__discount svg,
+        .card__vendor--minimal_basic .discounts__discount svg,
+        .card__vendor--classic .discounts__discount svg,
+        .card__vendor--contrast .discounts__discount svg,
+        .body-secondary-text--contrast .discounts__discount svg {
+            height: 16px;
+            width: 16px;
+        }
+        .card__vendor--minimal_heavy .discounts__discount svg,
+        .card__vendor--brutalist .discounts__discount svg,
+        .body-secondary-text--minimal_heavy .discounts__discount svg,
+        .body-secondary-text--brutalist .discounts__discount svg {
+            height: 22px;
+            width: 22px;
+        }
+        .card__vendor--avant_garde .discounts__discount svg,
+        .card__vendor--duet .discounts__discount svg,
+        .body-secondary-text--duet .discounts__discount svg {
+            height: 21px;
+            width: 21px;
+        }
+        .body-secondary-text--minimal_uppercase .discounts__discount svg,
+        .body-secondary-text--minimal_basic .discounts__discount svg,
+        .body-secondary-text--classic .discounts__discount svg,
+        .body-secondary-text--avant_garde .discounts__discount svg {
+            height: 19px;
+            width: 19px;
+        }
+    }
+</style>
+<cart-drawer class="drawer is-empty ">
+    <div id="CartDrawer-Overlay"class="overlay"></div>
+    <div id="CartDrawer" class="cart-drawer">
+        <style data-shopify>
+            .cart-drawer {
+                --desktop-grid-type: 2;
+            }
+            @media screen and (max-width: 768px) {
+                .cart-drawer  {
+                    --desktop-grid-type: 2;
+                }
+            }
+        </style>
+        <div class="drawer__inner" role="dialog" aria-modal="true" aria-label="Your cart" tabindex="-1">
+            <div class="drawer__inner-wrapper slider-container-js">
+                <div class="button-wrapper buttons-zoom">
+                    <button class="drawer__close button-close" type="button" onclick="this.closest('cart-drawer').close()" aria-label="Close">
+                        
+                                
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+        <path d="M20.53 4.52997L19.47 3.46997L12 10.939L4.53 3.46997L3.47 4.52997L10.939 12L3.47 19.47L4.53 20.53L12 13.061L19.47 20.53L20.53 19.47L13.061 12L20.53 4.52997Z"/>
+        </svg>
+                            
+                    </button>
+                </div>
+                <h2 class="drawer__heading body-secondary-text--contrast">0 Products</h2><h3 class="cart-page__empty-text center cart-page__empty-text--contrast ">Your cart is empty</h3>
+                <div class="cart-page__empty-actions buttons-zoom" ><a href="https://ninjaprintondemand.com/customer_authentication/redirect?locale=en&region_country=US" class="button solid-button  button--contrast">Log in</a><a href="/" class="button outlined-button  button--contrast">Continue shopping</a>
+                </div>
+            </div></div>
+    </div>
+</cart-drawer>
+
+<script>
+	document.addEventListener('DOMContentLoaded', function() {
+	  function isIE() {
+		const ua = window.navigator.userAgent;
+		const msie = ua.indexOf('MSIE ');
+		const trident = ua.indexOf('Trident/');
+  
+		return (msie > 0 || trident > 0);
+	  }
+  
+	  if (!isIE()) return;
+	  const cartSubmitInput = document.createElement('input');
+	  cartSubmitInput.setAttribute('name', 'checkout');
+	  cartSubmitInput.setAttribute('type', 'hidden');
+	  document.querySelector('#cart').appendChild(cartSubmitInput);
+	  document.querySelector('#checkout').addEventListener('click', function(event) {
+		document.querySelector('#cart').submit();
+	  });
+	});
+  </script><link href="{{ 'cart-notification.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+    <link href="{{ 'cart-items.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<cart-notification>
+  <div id="CartNotification-Overlay"class="overlay"></div>
+  <div id="cart-notification" class="cart-notification focus-inset popup-wrapper slider-container-js" aria-modal="true" 
+    aria-label="Item added to your cart" role="dialog" tabindex="-1">
+    <style data-shopify>
+        .cart-notification {
+            --desktop-grid-type: 3;
+            color: rgb(var(--layout-text-color));
+        }
+        @media screen and (max-width: 768px) {
+            .cart-notification  {
+            --desktop-grid-type: 2;
+            }
+        }
+    </style> 
+      <div class="cart-notification-wrapper">
+          <div class="button-wrapper buttons-zoom">
+              <button type="button" class="cart-notification__close modal__close-button button-close" aria-label="Close">
+                
+                    
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+        <path d="M20.53 4.52997L19.47 3.46997L12 10.939L4.53 3.46997L3.47 4.52997L10.939 12L3.47 19.47L4.53 20.53L12 13.061L19.47 20.53L20.53 19.47L13.061 12L20.53 4.52997Z"/>
+        </svg>
+                
+              </button>
+          </div>
+          <h2 class="cart-notification__heading success-color center cart-notification__heading--contrast">
+            Item added to your cart
+          </h2> 
+          <div class="cart-notification-product" id="cart-notification-wrapper"></div>
+          <div class="cart-notification__links buttons-zoom">
+              <form action="/cart" method="post" id="cart-notification-form">
+              <button class="button solid-button button--contrast" name="checkout">Checkout</button>
+              </form>
+              <a href="/cart" id="cart-notification-button" class="button outlined-button button--contrast">
+                View cart
+            </a>
+          </div>
+          
+      </div>
+  </div>
+</cart-notification>
+
+{% schema %}
+{
+  "name": "Cart drawer",
+  "tag": "div",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Cart drawer"
+    }
+  ]
+}
+{% endschema %}

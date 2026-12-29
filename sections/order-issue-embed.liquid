@@ -1,0 +1,72 @@
+<link href="{{ 'section-main-page.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-rte.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>
+#shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: -160px;
+}
+@media screen and (max-width: 920px) {
+  #shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+  }
+}
+</style>
+
+<div class="ordinal-section ordinal-section--compact   page-width  page-width--1400 section-padding--compact">
+    <div class="page page--compact page--wide">
+        <h2 class="page__title  heading--contrast heading_m  center">
+          
+            Order Issue Form
+          
+        </h2>
+        <div class="page__content body-text--contrast rte">
+        <script src="https://www.tfaforms.com/publish/5165129" data-qp-target-id="fa-form" defer></script>
+        </div>
+    </div>
+</div>
+
+
+<link href="{{ 'custom-code.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+        --padding-top: -160px;
+        --padding-bottom: 0px;
+    
+        
+          
+        background-color: rgb(var(--layout-background-color));
+        color: rgb(var(--layout-text-color));
+
+        
+            --wrapper-radius: 0px;
+        
+    }
+
+    @media screen and (max-width: 920px) {
+        #shopify-section-{{ section.id }} {
+            --padding-top: 0px;
+            --padding-bottom: 0px;
+        }
+    }
+</style>
+
+<div class="custom-code ordinal-section ordinal-section--compact section-padding--compact  page-width  page-width--1400 color-default ">
+    <div class="custom-code__wrapper custom-code__wrapper--narrow body-text--contrast"><div id="fa-form"></div>
+</div>
+</div>
+
+
+{% schema %}
+{
+  "name": "Order issue embed",
+  "tag": "section",
+  "class": "custom-liquid",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Order issue embed"
+    }
+  ]
+}
+{% endschema %}

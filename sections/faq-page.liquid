@@ -1,0 +1,1085 @@
+<div class="page-width page-width--1400 section-padding--compact">
+
+          
+  <style>
+  .faqPlusAppTitle:after, .faqPlusAppTitle:before {
+    content: '' !important;
+    position: absolute !important;
+    right: 1.25em !important;
+    top: 1.25em !important;
+    width: 2px !important;
+    height: 0.75em !important;
+    background-color: #ffffff !important;
+    -webkit-transition: all 0.2s !important;
+    transition: all 0.2s !important;
+    left: unset !important;
+  }
+  .faqPlusAppFaq:hover {
+    background-color: #000000 !important;
+  }
+  .faqPlusAppTitle:hover {
+    cursor: pointer;
+  }
+  label.faqPlusAppTitle {
+    cursor: pointer;
+  }
+  .faqPlusAppTitle,
+.faqPlusAppContent {
+  -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+          transform: translateZ(0);
+  -webkit-transition: all 0.2s;
+  transition: all 0.2s;
+}
+
+  .faqPlusAppContent, .faqPlusAppContent span, .faqPlusAppContent p {
+    font-size: 15px !important;
+    font-weight: normal !important;
+    color: #133337;
+    background-color: #eeeeee;
+    font-style: unset !important;
+    font-family: inherit !important;
+  }
+
+  .faqPlusAppTitle {
+    padding: 1em !important;
+    display: block !important;
+    margin-bottom: 0 !important;
+    font-style: unset !important;
+    text-transform: unset !important;
+    padding-right: 30px !important;
+    letter-spacing: inherit !important;
+    font-weight: bold !important;
+    font-size: 16px !important;
+    color: #ffffff !important;
+    width: 100%;
+    display: block;
+  }
+
+  .faqPlusAppContent ul li {
+    list-style: circle !important;
+    color: #133337 !important;
+  }
+
+  .faqPlusAppContent ol li {
+    list-style: decimal !important;
+    color: #133337 !important;
+  }
+
+  .faqPlusAppContent div p sub {
+    vertical-align: sub;
+  }
+
+  .faqPlusAppContent div p sup {
+    vertical-align: super;
+  }
+
+  .faqPlusAppContent ul, .faqPlusAppContent ol {
+    padding-left: 1em !important;
+    padding-bottom: 1em !important;
+    margin-left: 1em !important;
+  }
+
+  .faqPlusAppContent a:link {
+    color: green;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+  
+  .faqPlusAppContent a:hover, .faqPlusAppContent a span:hover {
+    color: green;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+
+  .faqPlusAppToggle {
+    display: none !important;
+  }
+  
+  .faqPlusAppTitle:after {
+    -webkit-transform: rotate(90deg) !important;
+    transform: rotate(90deg) !important;
+    border-color: #fff !important;
+  }
+  
+  .faqPlusAppContent {
+    max-height: 0;
+    overflow: hidden;
+  }
+  
+  .faqPlusAppToggle:checked + .faqPlusAppTitle + .faqPlusAppContent {
+    box-shadow: none;
+  }
+
+  #easy-faq-app-top-section {
+    background-position: center;
+  }
+
+  @media (min-width: 767px) {
+    #easy-faq-app-top-section {
+      background-size: cover;
+      background-repeat: no-repeat;
+      height: 356px;
+    }
+}
+  
+  #easy-faq-app-header {
+    padding-top: 50px;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: initial; 
+  }
+
+  /* Toggle happens here */
+  .faqPlusAppToggle:checked + .faqPlusAppTitle + .faqPlusAppContent {
+    max-height: 100%;
+  }
+  
+  .faqPlusAppToggle:checked + .faqPlusAppTitle:before {
+    -webkit-transform: rotate(90deg) !important;
+    transform: rotate(90deg) !important;
+  }
+
+  .easy-faq-search-bar input {
+    width: 40%;
+    margin: 0 auto;
+    border-radius: 10px;
+    height: 44px;
+    font-size: 18px;
+    padding: 10px 18px;
+    background: #fff;
+  }
+
+.faq-plus-app-sidebar {
+  float: right;
+    display: inline-block;
+    right: 10%;
+    padding-top: 30px;
+    width: 25%;
+    padding-left: 30px;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+.faq-app-categories a{
+  border: 1px solid transparent;
+  font-style: unset;
+    display: block;
+    padding: 14px 15px;
+    vertical-align: middle;
+    text-decoration: none;
+}
+
+.faq-app-categories li {
+  border-bottom: 1px solid #db073a;
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+.sticky-faq-sidebar {
+  position: fixed;
+  top: 150px;
+  z-index: 10000;
+}
+
+.easy-faq-contact-details {
+  display: table;
+  margin: 0 auto;
+}
+
+.easy-faq-contact-details p {
+  margin: 0;
+}
+
+.easy-faq-contact-email-info, .easy-faq-contact-phone-info {
+  display: grid;
+  grid-template-columns: 34px auto;
+  grid-gap: 0 1rem;
+  text-align: left;
+  width: 400px;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.easy-faq-contact-email-info, .easy-faq-contact-phone-info {
+  margin: 0;
+}
+
+.easy-faq-contact-email-info-image, .easy-faq-contact-phone-info-image {
+  width: 100%;
+}
+
+.faq-header a {
+  border-bottom: 1px solid transparent;
+  transition: all .2s ease;
+  color: #fff;
+  text-decoration: none;
+}
+
+#easy-faq-search-bar-section {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.easy-faq-contact-email-info-details p:first-child, .easy-faq-contact-phone-info-details p:first-child {
+  font-weight: bold;
+}
+
+.easy-faq-double-detail-box {
+  text-align: center;
+  display: inline-block;
+  padding: 20px;
+}
+
+.easy-faq-single-detail-box {
+  text-align: center;
+  display: block;
+  padding-top: 20px;
+}
+
+.easy-faq-single-detail-box img, .easy-faq-double-detail-box img {
+  display: inline-block;
+    max-width: 34px;
+    margin-right: 14px;
+}
+
+.easy-faq-single-detail-box-details {
+  display: inline-block;
+  text-align: left;
+}
+
+.easy-faq-single-detail-box-details p {
+  margin: 0;
+}
+
+.easy-faq-single-detail-box-details p:first-child {
+  font-weight: bold;
+}
+
+.easy-faq-single-detail-box-details p a[href^=tel] {
+  color: #ffffff !important;
+}
+
+main#MainContent {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.main-content--no-template {
+  padding-top: 0;
+}
+
+.active-faq-category {
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.easy-faq-single-detail-box-details p a:hover {
+  cursor: pointer;
+}
+
+.page-container, #PageContainer {
+  transform: none !important;
+  overflow: visible;
+}
+
+#faq-plus-app-template-three {
+  display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
+
+.faq-plus-app-container {
+  width: 70%;
+    display: -webkit-box;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    flex-direction: column;
+}
+
+.faq-plus-app-container-search {
+  width: 100%;
+  display: block;
+  padding: 14px;
+  padding-top: 0;
+}
+
+@media only screen and (max-width: 960px) {
+  .faq-plus-app-sidebar {
+    display: none !important;
+  }
+  .faq-plus-app-container{
+    width: 100%;
+    display: block;
+    padding: 14px;
+  }
+  #easy-faq-app-header {
+    font-size: 30px;
+  }
+}
+
+.faq-plus-app-sidebar {
+  width: 25%;
+  height: 100%;
+  overflow: auto;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 5%;
+  overflow: hidden;
+}
+
+@media only screen and (max-width: 960px) {
+  .easy-faq-double-detail-box {
+    display: inline-block;
+    padding: 14px;
+  }
+  #easy-faq-app-top-section {
+    height: 100%;
+  }
+  #easy-faq-app-top-section {
+    background-size: cover;
+  }
+  .easy-faq-contact-details {
+    text-align: center;
+    padding-bottom: 10px;
+  }
+  #easy-faq-search-bar-section {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  #easy-faq-app-header {
+    padding-top: 20px;
+  }
+  .easy-faq-single-detail-box img, .easy-faq-double-detail-box img {
+    max-width: 28px;
+    margin-right: 10px;
+  }
+  }
+
+  @media only screen and (max-width: 960px) {
+
+    .introTextFaqPlus {
+      padding: 14px;
+    }
+  
+    .footerTextFaqPlus {
+      padding: 14px;
+    }
+  
+    .faq-plus-accordian {
+      margin: 0 auto !important;
+    }
+  
+    .faq-plus-accordian h2 {
+      padding-top: 0px !important;
+    }
+  
+    .easy-faq-search-bar input {
+      width: 90%;
+    }
+  }
+
+  .faqPlusAppContent img {
+    max-width: 100%;
+    border: 0;
+  }
+
+  .faq-plus-accordian {
+    margin: 0 auto;
+    max-width: 900px;
+  }
+
+  .faqPlusAppFaqCategory {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    padding-top: 16px;
+    padding-bottom: 2px;
+    text-transform: capitalize;
+    text-align: left;
+    font-style: unset;
+    margin-top: 0;
+    margin-bottom: 4px;
+  }
+
+  .faqPlusAppFaq {
+    position: relative;
+    margin-bottom: 12px;
+    background: #db073a;
+  }
+
+  #faq-plus-app {
+    padding-top: 0px;
+  }
+
+  .faqPlusAppAnswer {
+    margin: 0;
+    padding: 1em 1em 1em 1em;
+    line-height: 1.5;
+  }
+  
+  </style>
+    <div id="faq-plus-app" itemscope itemtype="https://schema.org/FAQPage">
+
+      
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+#faq-plus-app, 
+#faq-plus-app * {
+  font-family: 'Inter', sans-serif !important;
+}
+/* Automatically expand the FAQ item when its anchor is targeted */
+:target {
+  scroll-margin-top: 100px; /* adjust if you have a sticky header */
+}
+
+/* When the targeted anchor is inside a faqPlusAppItem, check its toggle */
+:target.closest('.faqPlusAppItem') .faqPlusAppToggle {
+  /* Unfortunately CSS can't change checked state directly — workaround below */
+}
+
+/* Instead, we expand the content manually */
+:target ~ .faqPlusAppContent,
+:target + .faqPlusAppContent {
+  max-height: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
+/* Optional highlight for visibility */
+:target ~ .faqPlusAppTitle,
+:target + .faqPlusAppTitle {
+  background-color: #d72c16 !important;
+  color: #fff !important;
+}
+
+
+
+  </style>
+
+      
+  <style>
+    .faq-plus-app-row h2::after {
+      content: none;
+    }
+    .faq-plus-accordian h2::after {
+      content: none;
+    } 
+  </style>
+
+
+      <script type="text/javascript">
+
+        // Add an event listener listening for scroll
+        window.addEventListener("scroll", navHighlighter);
+
+        function navHighlighter() {
+          const sections = document.querySelectorAll(".faq-plus-accordian section[id]");
+      
+          // Get current scroll position
+          let scrollY = window.pageYOffset;
+      
+          // Now we loop through sections to get height, top and ID values for each
+          sections.forEach(current => {
+            const sectionHeight = current.offsetHeight;
+            const sectionTop = current.offsetTop - 20;
+            sectionId = current.getAttribute("id");
+      
+            if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+              document
+                .querySelector(".faq-sidebar-navigation a[href*=" + sectionId + "]")
+                .classList.add("active-faq-category");
+            } else {
+              document
+                .querySelector(".faq-sidebar-navigation a[href*=" + sectionId + "]")
+                .classList.remove("active-faq-category");
+            }
+          });
+        }
+      </script>
+
+      <style>
+      .faq-plus-accordian-section {
+        scroll-margin-top: 3em;
+      }
+      </style>
+
+      <div id="easy-faq-app-top-section" style="background-image: url({{ 'NPOD_FAQ-Banner.png' | asset_url }}); margin-bottom: 30px;">
+      <h1 id="easy-faq-app-header" style="text-align: center; color:#ffffff"><span><p style="margin-top: 10px; margin-bottom: 10px;">Ninja Print on Demand Frequently Asked Questions</p></span></h1>
+
+        <div id="easy-faq-search-bar-section" class="easy-faq-search-bar" style="text-align: center"><input type="text" onkeyup="easyFaqSearchFaq(event)" placeholder="Search for answers..." /></div>
+
+        
+
+        
+
+        
+    <div class="easy-faq-single-detail-box">
+    <img alt="Email Support" src="https://faqs-plus.herokuapp.com/public/images/email.png">
+      <div class="easy-faq-single-detail-box-details">
+      <p style="color:#ffffff">Support Email</p>
+      <p><a style="color:#ffffff" href="mailto:support@ninjaprintondemand.com">support@ninjaprintondemand.com</a></p>
+      </div>
+    </div>
+
+        
+
+      </div>
+
+
+      <div class="introTextFaqPlus" style="margin: auto; padding-bottom: 30px; text-align: left; max-width: 900px"><p><center>Find answers to your questions and learn how to grow your print-on-demand business</p></div>
+
+      <div><span id="easy-faq-app-search-bar"></span></div>
+      
+      <div id="faq-plus-app-template-three" class="faq-plus-accordian"><div class="faq-plus-app-container" id="easy-faq-app-default-display">
+  <div class="faq-plus-accordian"><section id="GettingStarted" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Getting Started</h2>
+      <div id="can-i-order-a-sample-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-GettingStarted-0-0" />
+          <label for="toggle-GettingStarted-0-0" class="faqPlusAppTitle" itemprop="name">Can I order a sample?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae0bfcdc697012c1bef2a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes. In My Products, click Order sample under the design, pick the product, color and size, then check out from your sample cart. Samples are charged production cost, shipping and tax to your billing payment method. See <a href="https://ninjaprintondemand.com/pages/get-started#order-sample-step-1">How to Order a Sample</a>.</p></div>
+      	</div>
+		  </div>
+      <div id="how-do-i-create-my-first-product-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-GettingStarted-1-0" />
+          <label for="toggle-GettingStarted-1-0" class="faqPlusAppTitle" itemprop="name">How do I create my first product?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae225cdc697012c1bef31" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>We're so glad you asked! We have this helpful video to show you how to get started!</p>
+<p><iframe src="https://www.youtube.com/embed/G26SDSVE99k" width="560" height="314" allowfullscreen="allowfullscreen"></iframe></p></div>
+      	</div>
+		  </div>
+      <div id="how-do-i-set-up-my-store-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-GettingStarted-2-0" />
+          <label for="toggle-GettingStarted-2-0" class="faqPlusAppTitle" itemprop="name">How do I set up my store?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae2fccdc697012c1bef3a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>To sell on Shopify, connect your Shopify store in the app under Connections. For help building the store itself, see the <a title="Shopify Help Center | Setting up your store" href="https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/setup-your-store">Shopify Help Center | Setting up your store</a>.</p>
+<p>No Shopify store? Open a NinjaPOD Quick Store instead. See <a href="https://ninjaprintondemand.com/pages/quick-stores-guide">how Quick Stores work</a>.</p></div>
+      	</div>
+		  </div>
+      <div id="do-you-offer-rush-shipping-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-GettingStarted-3-0" />
+          <label for="toggle-GettingStarted-3-0" class="faqPlusAppTitle" itemprop="name">Do you offer rush shipping?</label>
+        <div class="faqPlusAppContent" data-search-id="6888c7b34a9911c17fe2577e" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>We do not offer expedited shipping options at this time.</p></div>
+      	</div>
+		  </div>
+      <div id="why-does-my-request-get-declined-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-GettingStarted-4-0" />
+          <label for="toggle-GettingStarted-4-0" class="faqPlusAppTitle" itemprop="name">Why does my request get declined?</label>
+        <div class="faqPlusAppContent" data-search-id="6888daac4a9911c17fe257bb" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Open Orders in the NinjaPOD app and find the order under Failed. The order shows why it was declined and what to do next. For a Shopify order, the same reason also appears on the order in Shopify, like the image below.</p>
+<p><img src="{{ 'NinjaPOD_request_denied.jpg' | asset_url }}" alt="NinjaPOD Request Denied" width="400" height="456"></p></div>
+      	</div>
+		  </div>
+      <div id="do-i-need-a-shopify-store-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-GettingStarted-5-0" />
+          <label for="toggle-GettingStarted-5-0" class="faqPlusAppTitle" itemprop="name">Do I need a Shopify store?</label>
+        <div class="faqPlusAppContent" data-search-id="6b1c2d6e1e6bab96adc831a9" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>No. You can open a NinjaPOD Quick Store, a store we host for you. Pick your products, set your prices and share your link. We take the payment, print and ship each order, and pay your earnings to your bank. See <a href="https://ninjaprintondemand.com/pages/quick-stores-guide">how Quick Stores work</a>.</p></div>
+      	</div>
+		  </div></section><section id="ProductsDesigns" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Products & Designs</h2>
+      <div id="how-should-i-prepare-artwork-to-be-uploaded-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-0-1" />
+          <label for="toggle-ProductsDesigns-0-1" class="faqPlusAppTitle" itemprop="name">How should I prepare artwork to be uploaded?</label>
+        <div class="faqPlusAppContent" data-search-id="68597cb9c9923831e52f16b1" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>The best art for DTF printing is a vector image or raster image at 300 DPI and with aliased edges and true to your print size. A 300 DPI 3" wide design should not be used for a full chest width print.</p>
+<p>DTF printing cannot do faded edges or small thin details. For optimal results please ensure your artwork is vector. If using raster like PNG, make sure to not have any transparencies or fuzzy pixels in your artwork. See image for reference:</p>
+<p><img src="{{ 'GOOD_VS_BAD_artwork.png' | asset_url }}" alt="Good vs Bad Artwork" width="800"></p></div>
+      	</div>
+		  </div>
+      <div id="do-i-need-print-ready-art-work-to-get-started-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-1-1" />
+          <label for="toggle-ProductsDesigns-1-1" class="faqPlusAppTitle" itemprop="name">Do I need print-ready art work to get started?</label>
+        <div class="faqPlusAppContent" data-search-id="68597ce4c9923831e52f16b2" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>No, you don&rsquo;t need print-ready artwork to begin! Our feature-rich design studio offers thousands of images, dozens of text styles, and the ability to upload and manipulate your own images. This makes it easy to create the perfect design, even if you&rsquo;re starting from scratch.</p></div>
+      	</div>
+		  </div>
+      <div id="what-are-the-max-width-print-areas-for-shirts-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-2-1" />
+          <label for="toggle-ProductsDesigns-2-1" class="faqPlusAppTitle" itemprop="name">What are the max width print areas for shirts?</label>
+        <div class="faqPlusAppContent" data-search-id="68597cf9c9923831e52f16b3" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><ul>
+<li>T-Shirts / Crewneck Sweatshirts
+<ul>
+<li>Front - 11&rdquo; wide x 14" tall</li>
+<li>Back - 11" wide x 14" tall</li>
+</ul>
+</li>
+<li>Hoodies
+<ul>
+<li>Front - 11&rdquo; wide x 9" tall (to pockets)</li>
+<li>Back - 11" wide x 14" tall</li>
+</ul>
+</li>
+</ul>
+<p><em><strong>PLEASE NOTE</strong></em><em>: We print the same size artwork across all product sizes. If the artwork is too large to be printed, your artwork will be sized down to fit and all products will print at the smaller size.</em></p></div>
+      	</div>
+		  </div>
+      <div id="how-does-your-design-studio-reflect-sizing-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-3-1" />
+          <label for="toggle-ProductsDesigns-3-1" class="faqPlusAppTitle" itemprop="name">How does your design studio reflect sizing?</label>
+        <div class="faqPlusAppContent" data-search-id="68597d0cc9923831e52f16b4" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Each print area has its own max width and height as you will be able to see with our bounding box. We can only print what is inside the print area bounding box.</p></div>
+      	</div>
+		  </div>
+      <div id="what-decoration-methods-does-ninja-pod-use-for-their-products-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-4-1" />
+          <label for="toggle-ProductsDesigns-4-1" class="faqPlusAppTitle" itemprop="name">What decoration methods does Ninja POD use for their products?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae186cdc697012c1bef2f" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Ninja POD uses only DTF (Direct-to-Film) printing for all their products, including polos and hats.</p>
+<p>We do not currently offer embroidery or screen printing.</p></div>
+      	</div>
+		  </div>
+      <div id="what-file-formats-do-you-accept-for-designs-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-5-1" />
+          <label for="toggle-ProductsDesigns-5-1" class="faqPlusAppTitle" itemprop="name">What file formats do you accept for designs?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae285cdc697012c1bef32" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>We accept PNG, JPG, PDF, AI, EPS, and SVG files. For best results, use PNG files with transparent backgrounds at 300 DPI resolution and true to size.</p></div>
+      	</div>
+		  </div>
+      <div id="what-products-can-i-sell-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-6-1" />
+          <label for="toggle-ProductsDesigns-6-1" class="faqPlusAppTitle" itemprop="name">What products can I sell?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae34ecdc697012c1bef3c" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>We offer a wide range of apparel products (t-shirts, hoodies, tank tops). New products are added regularly based on market demand.</p></div>
+      	</div>
+		  </div>
+      <div id="how-can-i-get-a-model-photo-for-my-product-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-7-1" />
+          <label for="toggle-ProductsDesigns-7-1" class="faqPlusAppTitle" itemprop="name">How can I get a model photo for my product?</label>
+        <div class="faqPlusAppContent" data-search-id="686444ce4b034a7a2265f728" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>You can use our lifestyle image creator to generate an image with your design. If for some reason that option is not available on the product you are creating, you can also use this tool <a title="Ninja Mockup Creator" href="https://ninjatransfers.com/pages/ninja-mockup-creator" target="_blank" rel="noopener">here</a> and create a mockup and simply upload it to the Shopify product page.</p></div>
+      	</div>
+		  </div>
+      <div id="will-my-art-print-at-different-sizes-on-different-size-apparel-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-8-1" />
+          <label for="toggle-ProductsDesigns-8-1" class="faqPlusAppTitle" itemprop="name">Will my art print at different sizes on different size apparel?</label>
+        <div class="faqPlusAppContent" data-search-id="68701e8c013a76b64a5d5c76" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>No, all artwork on a product will print the same size across all sizes.</p></div>
+      	</div>
+		  </div>
+      <div id="why-am-i-getting--uh-oh--something-went-wrong--errors-when-i-try-to-publish-a-product-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-9-1" />
+          <label for="toggle-ProductsDesigns-9-1" class="faqPlusAppTitle" itemprop="name">Why am I getting "Uh Oh! Something went wrong" errors when I try to publish a product?</label>
+        <div class="faqPlusAppContent" data-search-id="68c19bb21baae5c489b38b19" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">You may be hitting a Shopify variant limit. Currently, Shopify allows up to 100 variants per product in each store, with a daily limit of 1,000 new variants once a store reaches 50,000 across all products. If you hit that variant limit you may need a third party app or to change your theme to allow for more complex variations.<br></span></p>
+<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Variants are different individual options for products &ndash; this can include size, color and brand. For sizes S-XXL on a Black Gildan Heavy Cotton tee, there would be a total of five (5) variants. For sizes S-XXL on both black and pink Gildan Heavy Cotton tees, there would be ten (10) variants. To offer S-XXL in black and pink on the Gildan Heavy Cotton and Bella + Canvas Cotton tee there would be twenty (20) variants.<br><br></span><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Feel free to contact our support team with any questions!</span></p>
+<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;"><a href="https://help.shopify.com/en/manual/products/variants/add-variants">Please refer to Shopify's Help Center on variant limits for more information.</a><br><br></span><img src="data:image/png;base64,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mZ4X95AACZAACZAACZBAQQlQALKgOJlZIQnkujxayLKjlFdcOcXN7rjZm+8YjCunuNlt9lJ2IN+RwuNIgARIgARIgARKSoCTmJLiZ+EkQAIkQAIkQAL5EuAkJkEObxLddtttcskll+hrlp988klePNMJyb333nty0003af533HGHfPHFF3nlbwe58jMxO7wS+swzz1hS3f7ud7+T5557LiUuyBeIiI0ePTqZFNozI0eOTH7P5YPVweqZy7FMSwLZCHhFXG+88UYVdMzU1yAIOWnSpGzZcj8JRJIABSAj2Wz5Vxquxjdv3qwn+i+//FIefPDBvDJzCclhwtK3b1+58MILZc6cOSpId8stt+SVPw5Kl5+J2W3dulUwyfGGjz76VuDR4qD6GyRARGzdunXJpPv27VO37cmIHD5YHayeORzKpCSQlQD66sGDB1U6AL6err322oyCpi5ByKyFMAEJRIRAnAQguRKT6JSYuHzve99Tz55PP/20rsrMnTtXV04golWvXj358MMPVTiuS5cu0qpVK3VrjgkF0l188cU6Sbn//vuTQnLW159//nmpX7++YOJy7rnnyuTJk6VZs2Ypx+F9fWi/tG7dWleCMMlo1KiRCtkhn+bNm8vevXs1y3T54coSdbcAETzk17RpU508IR4+ADp37qzaMRDFQ7moP0Tx8B0TjG3btlkWabc4zs/BFeeqg9XTb3PawriDBAISwCujGGv33HOPYNJsfS1TH4dzPIxHjG8GEignAiYAiTsNWFGHM0gE129vpt/qZ599Vu699149duzYsfL444+nnDdwgT506FBp06aNXHHFFRL0IlkzLMA/TmISEO+66y45+eST1bvnqFGjBK6acWsI7sihfHvDDTfIY489JtOmTdM069evlyZNmuhyNNLBtTnivEJy1ja4BYPJAcIbb7whL7/8sgrReY/zi86hTHTAefPmqcIu3t2HmBdCpvwwGbMwffp0nQghPSZdCJ9++qmMGDFCVq5cKd/5zne0zlYP1O2yyy6TRYsWWRa6NVth709+8hONc3FwxbnqgPJQT7/N0LhhIIETIbBnzx7BDy7UqDF+rK+l6+P4cYdiNVZecdHAQALlRIACkOXUmllsgSDc/Pnz9TYMlqKvu+46PaJu3bq6xUwTy8+4usPKBgJWRyAWh3DeeefpJEi/+P6dffbZ6tIc0XjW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"></p></div>
+      	</div>
+		  </div>
+      <div id="what-happens-if-i-edit-my-design-while-an-active-order-is-in-progress-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-10-1" />
+          <label for="toggle-ProductsDesigns-10-1" class="faqPlusAppTitle" itemprop="name">What happens if I edit my design while an active order is in progress?</label>
+        <div class="faqPlusAppContent" data-search-id="68efad350b2f26f4fd49d2d8" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>You cannot edit a design once an order has been placed. Instead, we recommend duplicating the design, making your edits, and then saving as a new product and then removing the old product to reduce any risk of misprinting. If you need to make a change to an active order, please reach out to us via LiveChat or email at support@ninjaprintondemand.com and provide us with your order number.</p></div>
+      	</div>
+		  </div>
+      <div id="do-you-offer-design-services-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ProductsDesigns-11-1" />
+          <label for="toggle-ProductsDesigns-11-1" class="faqPlusAppTitle" itemprop="name">Do you offer design services?</label>
+        <div class="faqPlusAppContent" data-search-id="69726fc7c8fdfdb0b7da6b5f" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>We do not offer design services but our Design Studio does offer a wide variety of tools to use. How your design looks in the design studio is how your order will print. If you are in need of design services, we highly recommend finding a designer on <a title="Fiverr link" href="http://www.ninjatransfers.com/fiverr" target="_blank" rel="noopener">Fiverr</a>&nbsp;to make sure all your artwork is print perfect.</p></div>
+      	</div>
+		  </div></section><section id="PaymentPricing" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Payment & Pricing</h2>
+      <div id="when-do-i-pay-for-fulfillment-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-PaymentPricing-0-2" />
+          <label for="toggle-PaymentPricing-0-2" class="faqPlusAppTitle" itemprop="name">When do I pay for fulfillment?</label>
+        <div class="faqPlusAppContent" data-search-id="68597c4bc9923831e52f16ae" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>With Ninja POD, you&rsquo;re charged once your fulfillment requests are accepted. Setting up your payments is easy&mdash;just connect your preferred payment method through the Ninja POD app, and we&rsquo;ll handle the rest seamlessly.</p></div>
+      	</div>
+		  </div>
+      <div id="how-do-i-set-my-profit-margins-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-PaymentPricing-1-2" />
+          <label for="toggle-PaymentPricing-1-2" class="faqPlusAppTitle" itemprop="name">How do I set my profit margins?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae454cdc697012c1bef3f" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>This information is available once you create a product. You can adjust your profit margin by percentage or dollar amount.</p></div>
+      	</div>
+		  </div>
+      <div id="are-there-any-fees-i-should-know-about-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-PaymentPricing-2-2" />
+          <label for="toggle-PaymentPricing-2-2" class="faqPlusAppTitle" itemprop="name">Are there any fees I should know about?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae55dcdc697012c1bef40" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>There are no monthly fees or listing fees. We only make money when you make a sale. You will be charged the production cost seen on your product page as well as our flat rate shipping fee.</p>
+<p>Opening a NinjaPOD Quick Store is free. A payment processing fee of 2.9% + 30&cent; comes out of your earnings on each order.</p></div>
+      	</div>
+		  </div>
+      <div id="can-i-offer-discounts-and-promotions-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-PaymentPricing-3-2" />
+          <label for="toggle-PaymentPricing-3-2" class="faqPlusAppTitle" itemprop="name">Can I offer discounts and promotions?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae593cdc697012c1bef41" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes! You can create discount codes, run sales, and offer promotions. Set percentage or fixed-amount discounts, limit usage, and set expiration dates. Promotional tools help you attract customers and boost sales. Please note, your production costs will stay the same.</p>
+<p>Discount codes are set up in your Shopify store. NinjaPOD Quick Stores don't have discount codes at this time.</p></div>
+      	</div>
+		  </div>
+      <div id="i-see-a-payment-to-shopify-on-my-account--why-was-my-order-declined-for-a-payment-issue-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-PaymentPricing-4-2" />
+          <label for="toggle-PaymentPricing-4-2" class="faqPlusAppTitle" itemprop="name">I see a payment to Shopify on my account, why was my order declined for a payment issue?</label>
+        <div class="faqPlusAppContent" data-search-id="698e1f1b509120b669664b68" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>If the payment is to Shopify, this may be a payment to your store. Payments to your store are separate from the production fees charged by NinjaPOD. Fees charged for your order are paid to Ninja Print on Demand. Find out more about our payment process here: <a title="Ninja POD How Payment Works" href="https://ninjaprintondemand.com/blogs/whats-new/how-payment-works">https://ninjaprintondemand.com/blogs/whats-new/how-payment-works</a></p></div>
+      	</div>
+		  </div>
+      <div id="how-do-i-get-paid-from-a-quick-store-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-PaymentPricing-5-2" />
+          <label for="toggle-PaymentPricing-5-2" class="faqPlusAppTitle" itemprop="name">How do I get paid from a Quick Store?</label>
+        <div class="faqPlusAppContent" data-search-id="6b1c2d8f1e6bab96adc831aa" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Each Quick Store sale pays for its own production and shipping, so your card isn't charged for Quick Store orders. A payment processing fee of 2.9% + 30&cent; comes out of your earnings on each order, and sales tax is collected from your customer at checkout. Earnings are released 1 day after an order ships. Every Monday, earnings of $25 or more transfer to your bank automatically, and you can transfer them yourself anytime from Earnings.</p></div>
+      	</div>
+		  </div></section><section id="OrdersFulfillment" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Orders & Fulfillment</h2>
+      <div id="what-is-your-turn-around-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-0-3" />
+          <label for="toggle-OrdersFulfillment-0-3" class="faqPlusAppTitle" itemprop="name">What is your turn around?</label>
+        <div class="faqPlusAppContent" data-search-id="68597bf1c9923831e52f16aa" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p id="shipping-times">We're committed to providing a quick and reliable experience. Most orders are produced and shipped within 2 to 4 business days, ensuring your customers receive high-quality products without unnecessary delays.</p></div>
+      	</div>
+		  </div>
+      <div id="what-shipping-options-do-my-customers-get-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-1-3" />
+          <label for="toggle-OrdersFulfillment-1-3" class="faqPlusAppTitle" itemprop="name">What shipping options do my customers get?</label>
+        <div class="faqPlusAppContent" data-search-id="68597c03c9923831e52f16ab" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Ninja POD offers standard flat-rate shipping which includes tracking, allowing you and your customers to easily monitor the progress of all orders.</p></div>
+      	</div>
+		  </div>
+      <div id="as-a-seller--what-am-i-charged-for-shipping-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-2-3" />
+          <label for="toggle-OrdersFulfillment-2-3" class="faqPlusAppTitle" itemprop="name">As a seller, what am I charged for shipping?</label>
+        <div class="faqPlusAppContent" data-search-id="68597c19c9923831e52f16ac" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Shipping is calculated based on the below product categories. The first item in each category for a given order will carry the &ldquo;First Item&rdquo; price. Any additional items a customer purchases of the same category will then incur the &ldquo;Additional Items&rdquo; prices.</p>
+<ul>
+<li><strong>Contiguous US:</strong>
+<ul>
+<li>
+<table style="border-collapse: collapse; width: 100%;" border="1"><colgroup><col style="width: 33.2589%;"><col style="width: 33.2589%;"><col style="width: 33.2589%;"></colgroup>
+<tbody>
+<tr>
+<td>Heavyweight (sweatshirts)</td>
+<td>$7.99</td>
+<td>+ $1.30&ndash;$2.50 / additional item&nbsp;<em>(drops with volume)</em></td>
+</tr>
+<tr>
+<td>Lightweight (t-shirts)</td>
+<td>$4.99</td>
+<td>+ $0.50-$1.50 / additional item <em>(drops with volume)</em></td>
+</tr>
+</tbody>
+</table>
+</li>
+</ul>
+</li>
+<li><strong>Alaska, Hawaii, Puerto Rico:</strong>
+<ul>
+<li>
+<table style="border-collapse: collapse; width: 100%;" border="1"><colgroup><col style="width: 33.2961%;"><col style="width: 33.2961%;"><col style="width: 33.2961%;"></colgroup>
+<tbody>
+<tr>
+<td>Heavyweight (sweatshirts)</td>
+<td>$15.00</td>
+<td>+ $1.20&ndash;$2.50 / additional item&nbsp;<em>(drops with volume)</em></td>
+</tr>
+<tr>
+<td>Lightweight (t-shirts)</td>
+<td>$6.99</td>
+<td>+ $0.50&ndash;$1.50 / additional item&nbsp;<em>(drops with volume)</em></td>
+</tr>
+</tbody>
+</table>
+</li>
+</ul>
+</li>
+<li><strong>Canada:</strong>
+<ul>
+<li>
+<table style="border-collapse: collapse; width: 100%;" border="1"><colgroup><col style="width: 33.2961%;"><col style="width: 33.2961%;"><col style="width: 33.2961%;"></colgroup>
+<tbody>
+<tr>
+<td>Heavyweight (sweatshirts)</td>
+<td>$25.00</td>
+<td>+ $3.00&ndash;$4.00 / additional item&nbsp;<em>(drops with volume)</em></td>
+</tr>
+<tr>
+<td>Lightweight (t-shirts)</td>
+<td>$20.00</td>
+<td>+ $2.00&ndash;$3.00 / additional item&nbsp;<em>(drops with volume)</em></td>
+</tr>
+</tbody>
+</table>
+</li>
+</ul>
+</li>
+</ul></div>
+      	</div>
+		  </div>
+      <div id="how-are-returns-handled-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-3-3" />
+          <label for="toggle-OrdersFulfillment-3-3" class="faqPlusAppTitle" itemprop="name">How are returns handled?</label>
+        <div class="faqPlusAppContent" data-search-id="68597c72c9923831e52f16af" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>If your customer receives a damaged product or discovers a manufacturing defect, Ninja POD will offer a free reprint if notified within 30 days of delivery. Visit the Orders page and find the Reprint request action. If you have any issues you can contact us at <a href="mailto:support@ninjaprintondemand.com">support@ninjaprintondemand.com</a> For our full policy, please visit <a title="Ninja POD Refund Policy" href="https://ninjaprintondemand.com/policies/refund-policy">https://ninjaprintondemand.com/policies/refund-policy</a></p>
+<p>For a Quick Store order, you can refund your customer from the order in the app. Refunds come from your earnings first.</p></div>
+      	</div>
+		  </div>
+      <div id="why-is-my-order-not-being-fulfilled-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-4-3" />
+          <label for="toggle-OrdersFulfillment-4-3" class="faqPlusAppTitle" itemprop="name">Why is my order not being fulfilled?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae19acdc697012c1bef30" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>There can be a couple reasons. If you have not finished setting up your Ninja POD account, the order will not fulfill. If you have not requested fulfillment, we have not received your order. If your order has been accepted and it has been over a week with no update, please contact us.</p></div>
+      	</div>
+		  </div>
+      <div id="do-you-blindship-to-my-customer-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-5-3" />
+          <label for="toggle-OrdersFulfillment-5-3" class="faqPlusAppTitle" itemprop="name">Do you blindship to my customer?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae419cdc697012c1bef3e" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes, Ninja Print on Demand is a fully blindship service. We ship in plain white packages direct to your customer.</p></div>
+      	</div>
+		  </div>
+      <div id="how-can-i-get-my-orders-to-auto-fulfill-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-6-3" />
+          <label for="toggle-OrdersFulfillment-6-3" class="faqPlusAppTitle" itemprop="name">How can I get my orders to auto-fulfill?</label>
+        <div class="faqPlusAppContent" data-search-id="6865662411c37753e0433ecd" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Automatic fulfillment is on by default when you connect a Shopify store, so new orders from that store come to us automatically. To check or change it, open Connections in the NinjaPOD app and find Automatic fulfillment on your Shopify store. Turn it off to review orders and request fulfillment yourself in Shopify.</p>
+<p>Shopify Flow still works if you prefer it. See <a href="https://ninjaprintondemand.com/pages/get-started#flow-fulfillment">Fulfillment via Shopify Flow</a>.</p></div>
+      	</div>
+		  </div>
+      <div id="where-can-i-find-my-ninja-pod-order---" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-7-3" />
+          <label for="toggle-OrdersFulfillment-7-3" class="faqPlusAppTitle" itemprop="name">Where can I find my Ninja POD Order #?</label>
+        <div class="faqPlusAppContent" data-search-id="68acbcdc17187b3983a2ee64" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>You can find your Ninja POD Order # in 2 convenient places.</p>
+<ol>
+<li>You can find it in our app under Orders. The Ninja POD Order # is displayed in the order list. If you are using a mobile device you will need to scroll over to the right to see more details.</li>
+<li>You can find this nested under <span style="text-decoration: underline;">Ninja POD accepted the request for fulfillment of 1 item.</span> If you click on that, the section will expand and you will see your Ninja POD Order # listed.</li>
+</ol></div>
+      	</div>
+		  </div>
+      <div id="what-is-the-ninja-pod-order---" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-8-3" />
+          <label for="toggle-OrdersFulfillment-8-3" class="faqPlusAppTitle" itemprop="name">What is the Ninja POD Order #?</label>
+        <div class="faqPlusAppContent" data-search-id="68acbda617187b3983a2ee65" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>The Ninja POD Order # is Ninja POD's way of identifying your unique order in our system. Similar to how a customer will reference their order number for assistance, we require the Ninja POD Order # to provide specific information about an order.</p>
+<p>"Why can't you use my customer's order number?" you ask? This is because Shopify sets up most stores the same way, so if your order number is 1002, the chances another store is using the same order number is 100%. Our app provides a unique number in our system so we can tell your order #1002 apart from another store's #1002.</p></div>
+      	</div>
+		  </div>
+      <div id="who-handles-my-quick-store-customers--questions-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-OrdersFulfillment-9-3" />
+          <label for="toggle-OrdersFulfillment-9-3" class="faqPlusAppTitle" itemprop="name">Who handles my Quick Store customers' questions?</label>
+        <div class="faqPlusAppContent" data-search-id="6b1c2da61e6bab96adc831ab" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>You do. Your customers contact you at the support email you set for your store. If an order has a problem, request a reprint from the order in the app within 30 days of delivery.</p></div>
+      	</div>
+		  </div></section><section id="ShippingReturns" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Shipping & Returns</h2>
+      <div id="can-customers-track-their-orders-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ShippingReturns-0-4" />
+          <label for="toggle-ShippingReturns-0-4" class="faqPlusAppTitle" itemprop="name">Can customers track their orders?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae3cfcdc697012c1bef3d" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes, customers receive tracking information via email once their order ships. They can track their package directly with the shipping carrier.</p></div>
+      	</div>
+		  </div>
+      <div id="there-is-a-problem-with-the-order-i-received--how-do-i-request-a-reprint-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ShippingReturns-1-4" />
+          <label for="toggle-ShippingReturns-1-4" class="faqPlusAppTitle" itemprop="name">There is a problem with the order I received, how do I request a reprint?</label>
+        <div class="faqPlusAppContent" data-search-id="6863e293c4e5bade2e80841b" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>I'm so sorry there was an issue. To request a reprint, go to your Ninja POD app and go to Orders. Find the correct order, and on the far right, click the vertical 3 dots (⋮) and select Reprint request.</p>
+<p><img src="{{ 'Reprint_Request.jpg' | asset_url }}" alt="Reprint request" width="194" height="135"></p></div>
+      	</div>
+		  </div>
+      <div id="my-tracking-isn-t-updating--what-do-i-do-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ShippingReturns-2-4" />
+          <label for="toggle-ShippingReturns-2-4" class="faqPlusAppTitle" itemprop="name">My tracking isn't updating, what do I do?</label>
+        <div class="faqPlusAppContent" data-search-id="6875254c07570098ffb8c1c1" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>We ship via UPS Mail Innovations. UPS Mail Innovations is a shipping service that combines the strengths of UPS and the USPS (United States Postal Service) to offer cost-effective and efficient delivery for businesses. UPS handles the initial transportation and sorting, while the USPS handles the final delivery to the recipient's address. This hybrid approach allows businesses to leverage UPS's vast network and the USPS's last-mile delivery capabilities, potentially resulting in lower shipping costs and faster delivery times. Some times your tracking number gives better information depending on what site you check the tracking. Unfortunately, we have no control over what this information displays and any issues with tracking updates need to be directed to UPS/USPS directly.</p></div>
+      	</div>
+		  </div>
+      <div id="can-you-ship-to-an-apo-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ShippingReturns-3-4" />
+          <label for="toggle-ShippingReturns-3-4" class="faqPlusAppTitle" itemprop="name">Can you ship to an APO?</label>
+        <div class="faqPlusAppContent" data-search-id="68acbc1c17187b3983a2ee63" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes, we can! However, your Shopify store will need to be setup to accept APO shipping addresses. Follow these simple steps to get this on your store!</p>
+<div class="p-rich_text_section">To add APO (Army Post Office or Fleet Post Office) support to your Shopify store, you need to install a third-party shipping app from the Shopify App Store that handles APO/FPO addresses, as Shopify does not natively support them. These apps can often identify and apply the correct shipping rules for such addresses, and may offer features like free shipping for APO/FPO locations by integrating with shipping carriers. Steps to add APO/FPO shipping support:</div>
+<ol class="p-rich_text_list p-rich_text_list__ordered p-rich_text_list--nested" data-stringify-type="ordered-list" data-list-tree="true" data-indent="0" data-border="0">
+<li data-stringify-indent="0" data-stringify-border="0"><strong data-stringify-type="bold">Log in</strong>: to your Shopify admin.</li>
+<li data-stringify-indent="0" data-stringify-border="0">Navigate to the Shopify App Store.</li>
+<li data-stringify-indent="0" data-stringify-border="0"><strong data-stringify-type="bold">Search</strong>: for shipping apps that specifically mention APO/FPO support, or use keywords like "military shipping" or "address validation".</li>
+<li data-stringify-indent="0" data-stringify-border="0"><strong data-stringify-type="bold">Install</strong>: the app by clicking on its listing and then selecting Add app.</li>
+<li data-stringify-indent="0" data-stringify-border="0"><strong data-stringify-type="bold">Authorize</strong>: the app when prompted in your Shopify admin.</li>
+<li data-stringify-indent="0" data-stringify-border="0"><strong data-stringify-type="bold">Configure</strong>: the app's settings to ensure it correctly identifies and processes APO/FPO addresses, which may involve setting up custom rules for free shipping or other conditions.</li>
+</ol></div>
+      	</div>
+		  </div>
+      <div id="can-i-offer-free-shipping-in-my-quick-store-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-ShippingReturns-4-4" />
+          <label for="toggle-ShippingReturns-4-4" class="faqPlusAppTitle" itemprop="name">Can I offer free shipping in my Quick Store?</label>
+        <div class="faqPlusAppContent" data-search-id="6b2040cfb1f4269e4aeb70e5" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes. Turn on Free shipping on your Quick Store card in Connections or in Quick Stores &rarr; Overview. Shoppers in the contiguous US then pay no shipping; Alaska, Hawaii, Puerto Rico and Canada pay only the difference. Your prices need to include shipping, so we show you any Quick Store price that falls short and raise it once you accept.</p></div>
+      	</div>
+		  </div></section><section id="MarketingSales" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Marketing & Sales</h2>
+      <div id="how-can-i-promote-my-products-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-MarketingSales-0-5" />
+          <label for="toggle-MarketingSales-0-5" class="faqPlusAppTitle" itemprop="name">How can I promote my products?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae5b9cdc697012c1bef42" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Use social media marketing, SEO optimization, email campaigns, and influencer partnerships. This will get your product in front of as many people as possible.</p></div>
+      	</div>
+		  </div>
+      <div id="do-you-provide-marketing-support-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-MarketingSales-1-5" />
+          <label for="toggle-MarketingSales-1-5" class="faqPlusAppTitle" itemprop="name">Do you provide marketing support?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae5e2cdc697012c1bef43" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>No, unfortuanetly we cannot help you with marketing your store. We are a fulfillment only service.</p></div>
+      	</div>
+		  </div>
+      <div id="which-platforms-can-i-sell-on-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-MarketingSales-2-5" />
+          <label for="toggle-MarketingSales-2-5" class="faqPlusAppTitle" itemprop="name">Which platforms can I sell on?</label>
+        <div class="faqPlusAppContent" data-search-id="687524a207570098ffb8c1bf" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>You can sell on your own Shopify store, or open a NinjaPOD Quick Store, a store we host for you with its own link. See <a href="https://ninjaprintondemand.com/pages/quick-stores-guide">how Quick Stores work</a>. More platforms are on the way.</p></div>
+      	</div>
+		  </div>
+      <div id="how-do-i-sell-on-tiktok-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-MarketingSales-3-5" />
+          <label for="toggle-MarketingSales-3-5" class="faqPlusAppTitle" itemprop="name">How do I sell on TikTok?</label>
+        <div class="faqPlusAppContent" data-search-id="6ac69d87e9d911383ab7bcd6" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Pleas refer to our simple guide on <a href="https://ninjaprintondemand.com/blogs/whats-new/how-to-set-up-tiktok-shop-with-shopify-and-ninjapod" target="_blank" rel="noopener">getting started on TikTok here</a>. For more in depth information, please refer to our <a href="/pages/product-compliance-and-marketplace-listings" target="_blank" rel="noopener">Product Compliance and Marketplace Listings policy</a>.</p></div>
+      	</div>
+		  </div></section><section id="AccountSettings" class="faq-plus-accordian-section"> <h2 class="faqPlusAppFaqCategory">Account & Settings</h2>
+      <div id="how-do-i-update-my-account-information-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-AccountSettings-0-6" />
+          <label for="toggle-AccountSettings-0-6" class="faqPlusAppTitle" itemprop="name">How do I update my account information?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae6f9cdc697012c1bef44" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Go to Settings to update your payment details, shipping information, and return address. Keep your information current to ensure smooth operations and timely payments.</p></div>
+      	</div>
+		  </div>
+      <div id="how-do-i-delete-my-account-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-AccountSettings-1-6" />
+          <label for="toggle-AccountSettings-1-6" class="faqPlusAppTitle" itemprop="name">How do I delete my account?</label>
+        <div class="faqPlusAppContent" data-search-id="685ae8a5cdc697012c1bef45" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Email <a href="mailto:support@ninjaprintondemand.com">support@ninjaprintondemand.com</a> to close your account. Orders already in production are still completed and shipped, and any remaining Quick Store earnings are paid out to you.</p></div>
+      	</div>
+		  </div>
+      <div id="can-i-pause-or-delete-my-quick-store-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-AccountSettings-2-6" />
+          <label for="toggle-AccountSettings-2-6" class="faqPlusAppTitle" itemprop="name">Can I pause or delete my Quick Store?</label>
+        <div class="faqPlusAppContent" data-search-id="6b2040bcb1f4269e4aeb70e4" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Yes. To take a live store offline, open Quick Stores &rarr; Overview and click Pause store; you can publish it again anytime. To delete a Quick Store that has no orders, pause it if it is active, then go to Connections and select Delete store on the Quick Store card. Your designs stay in My Products, and you can set up a new Quick Store any time. A store that has orders can't be deleted.</p></div>
+      	</div>
+		  </div>
+      <div id="can-i-use-my-own-domain-or-change-my-quick-store-link-" class="faqPlusAppFaq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+	    	  <input type="checkbox" class="faqPlusAppToggle" id="toggle-AccountSettings-3-6" />
+          <label for="toggle-AccountSettings-3-6" class="faqPlusAppTitle" itemprop="name">Can I use my own domain or change my Quick Store link?</label>
+        <div class="faqPlusAppContent" data-search-id="6b2040deb1f4269e4aeb70e6" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        	<div class="faqPlusAppAnswer" itemprop="text"><p>Each Ninja POD store can have one Quick Store, at its own link on stores.ninjapod.com. Custom domains aren't available at this time, and the link can't be changed after the store is created.</p></div>
+      	</div>
+		  </div></section></div>
+  </div><div id="faq-plus-app-sidebar" class="faq-plus-app-sidebar"><div id="fixed-sidebar"></div><nav class="faq-sidebar-navigation"><ul id="faq-app-categories" class="faq-app-categories"><li><a href="#GettingStarted" class="faq-app-category-individual" style="color: #000000">Getting Started</a></li><li><a href="#ProductsDesigns" class="faq-app-category-individual" style="color: #000000">Products & Designs</a></li><li><a href="#PaymentPricing" class="faq-app-category-individual" style="color: #000000">Payment & Pricing</a></li><li><a href="#OrdersFulfillment" class="faq-app-category-individual" style="color: #000000">Orders & Fulfillment</a></li><li><a href="#ShippingReturns" class="faq-app-category-individual" style="color: #000000">Shipping & Returns</a></li><li><a href="#MarketingSales" class="faq-app-category-individual" style="color: #000000">Marketing & Sales</a></li><li><a href="#AccountSettings" class="faq-app-category-individual" style="color: #000000">Account & Settings</a></li></ul></nav></div></div>
+
+      <div class="footerTextFaqPlus" style="padding-top: 30px; margin: auto; text-align: left; max-width: 900px"><p><center><p style="margin-top: 0px; margin-bottom: 10px;">Can't find what you're looking for?<br>Our support team is here to help you succeed.</br><br>Livechat or email us at <b><a href='mailto:support@ninjaprintondemand.com'>support@ninjaprintondemand.com</a></b>.</p></br></p></div>
+
+      
+  <script>
+
+  const faqsToSearch = [{"category":"Getting Started","faqs":[{"category":"Getting Started","question":"Can I order a sample?","searchKeywords":[],"searchId":"685ae0bfcdc697012c1bef2a"},{"category":"Getting Started","question":"How do I create my first product?","searchKeywords":[],"searchId":"685ae225cdc697012c1bef31"},{"category":"Getting Started","question":"How do I set up my store?","searchKeywords":[],"searchId":"685ae2fccdc697012c1bef3a"},{"category":"Getting Started","question":"Do you offer rush shipping?","searchKeywords":["rush","shipping","expedited"],"searchId":"6888c7b34a9911c17fe2577e"},{"category":"Getting Started","question":"Why does my request get declined?","searchKeywords":["declined","request","fulfillment","unfulfilled"],"searchId":"6888daac4a9911c17fe257bb"},{"category":"Getting Started","question":"Do I need a Shopify store?","searchKeywords":["quick store","quick stores","shopify","no store","hosted store","etsy"],"searchId":"6b1c2d6e1e6bab96adc831a9"}]},{"category":"Products & Designs","faqs":[{"category":"Products & Designs","question":"How should I prepare artwork to be uploaded?","searchKeywords":["art","artwork","dpi","resolution","png","raster","vector","pixel"],"searchId":"68597cb9c9923831e52f16b1"},{"category":"Products & Designs","question":"Do I need print-ready art work to get started?","searchKeywords":[],"searchId":"68597ce4c9923831e52f16b2"},{"category":"Products & Designs","question":"What are the max width print areas for shirts?","searchKeywords":[],"searchId":"68597cf9c9923831e52f16b3"},{"category":"Products & Designs","question":"How does your design studio reflect sizing?","searchKeywords":[],"searchId":"68597d0cc9923831e52f16b4"},{"category":"Products & Designs","question":"What decoration methods does Ninja POD use for their products?","searchKeywords":["print","dtf","screen print","embroidery","screenprint","emb"],"searchId":"685ae186cdc697012c1bef2f"},{"category":"Products & Designs","question":"What file formats do you accept for designs?","searchKeywords":[],"searchId":"685ae285cdc697012c1bef32"},{"category":"Products & Designs","question":"What products can I sell?","searchKeywords":[],"searchId":"685ae34ecdc697012c1bef3c"},{"category":"Products & Designs","question":"How can I get a model photo for my product?","searchKeywords":["model","photo","lifestyle","dynamic mockup"],"searchId":"686444ce4b034a7a2265f728"},{"category":"Products & Designs","question":"Will my art print at different sizes on different size apparel?","searchKeywords":[],"searchId":"68701e8c013a76b64a5d5c76"},{"category":"Products & Designs","question":"Why am I getting \"Uh Oh! Something went wrong\" errors when I try to publish a product?","searchKeywords":["variant","limit","uh oh","something went wrong","error","publish","product"],"searchId":"68c19bb21baae5c489b38b19"},{"category":"Products & Designs","question":"What happens if I edit my design while an active order is in progress?","searchKeywords":["active","order","progress","update","change","design","edit","alter","modify","duplicate","misprint","misprinting","editing","changing","updating","designing"],"searchId":"68efad350b2f26f4fd49d2d8"},{"category":"Products & Designs","question":"Do you offer design services?","searchKeywords":["design","artwork","fiverr","print","designer","art","design studio","studio","services","design services","artist"],"searchId":"69726fc7c8fdfdb0b7da6b5f"}]},{"category":"Payment & Pricing","faqs":[{"category":"Payment & Pricing","question":"When do I pay for fulfillment?","searchKeywords":[],"searchId":"68597c4bc9923831e52f16ae"},{"category":"Payment & Pricing","question":"How do I set my profit margins?","searchKeywords":[],"searchId":"685ae454cdc697012c1bef3f"},{"category":"Payment & Pricing","question":"Are there any fees I should know about?","searchKeywords":[],"searchId":"685ae55dcdc697012c1bef40"},{"category":"Payment & Pricing","question":"Can I offer discounts and promotions?","searchKeywords":[],"searchId":"685ae593cdc697012c1bef41"},{"category":"Payment & Pricing","question":"I see a payment to Shopify on my account, why was my order declined for a payment issue?","searchKeywords":["payment","link","stripe","shopify","decline","order","issue","fees"],"searchId":"698e1f1b509120b669664b68"},{"category":"Payment & Pricing","question":"How do I get paid from a Quick Store?","searchKeywords":["quick store","earnings","payout","paid","fee","processing fee","bank","transfer"],"searchId":"6b1c2d8f1e6bab96adc831aa"}]},{"category":"Orders & Fulfillment","faqs":[{"category":"Orders & Fulfillment","question":"What is your turn around?","searchKeywords":[],"searchId":"68597bf1c9923831e52f16aa"},{"category":"Orders & Fulfillment","question":"What shipping options do my customers get?","searchKeywords":[],"searchId":"68597c03c9923831e52f16ab"},{"category":"Orders & Fulfillment","question":"As a seller, what am I charged for shipping?","searchKeywords":["shipping","charge","cost","ship","international","alaska","hawaii","puerto rico","contiguous us","states","additional items","parcel","package"],"searchId":"68597c19c9923831e52f16ac"},{"category":"Orders & Fulfillment","question":"How are returns handled?","searchKeywords":["refund","return","replace"],"searchId":"68597c72c9923831e52f16af"},{"category":"Orders & Fulfillment","question":"Why is my order not being fulfilled?","searchKeywords":[],"searchId":"685ae19acdc697012c1bef30"},{"category":"Orders & Fulfillment","question":"Do you blindship to my customer?","searchKeywords":[],"searchId":"685ae419cdc697012c1bef3e"},{"category":"Orders & Fulfillment","question":"How can I get my orders to auto-fulfill?","searchKeywords":["auto fulfill","autofulfill","auto-fulfill","flow","shopify flow","flow app"],"searchId":"6865662411c37753e0433ecd"},{"category":"Orders & Fulfillment","question":"Where can I find my Ninja POD Order #?","searchKeywords":["ninja POD order #","order number","order #","order ID","ID","#","order","number"],"searchId":"68acbcdc17187b3983a2ee64"},{"category":"Orders & Fulfillment","question":"What is the Ninja POD Order #?","searchKeywords":["ninja POD order #","order number","order #","order ID","ID","#","order","number"],"searchId":"68acbda617187b3983a2ee65"},{"category":"Orders & Fulfillment","question":"Who handles my Quick Store customers' questions?","searchKeywords":["quick store","customer service","support","customer questions","reprint"],"searchId":"6b1c2da61e6bab96adc831ab"}]},{"category":"Shipping & Returns","faqs":[{"category":"Shipping & Returns","question":"Can customers track their orders?","searchKeywords":[],"searchId":"685ae3cfcdc697012c1bef3d"},{"category":"Shipping & Returns","question":"There is a problem with the order I received, how do I request a reprint?","searchKeywords":["reprint","reorder","misprint","damaged print"],"searchId":"6863e293c4e5bade2e80841b"},{"category":"Shipping & Returns","question":"My tracking isn't updating, what do I do?","searchKeywords":["tracking","shipping","UPS","USPS","track shipment","update tracking"],"searchId":"6875254c07570098ffb8c1c1"},{"category":"Shipping & Returns","question":"Can you ship to an APO?","searchKeywords":["shipping","APO","military","FPO"],"searchId":"68acbc1c17187b3983a2ee63"},{"category":"Shipping & Returns","question":"Can I offer free shipping in my Quick Store?","searchKeywords":[],"searchId":"6b2040cfb1f4269e4aeb70e5"}]},{"category":"Marketing & Sales","faqs":[{"category":"Marketing & Sales","question":"How can I promote my products?","searchKeywords":[],"searchId":"685ae5b9cdc697012c1bef42"},{"category":"Marketing & Sales","question":"Do you provide marketing support?","searchKeywords":[],"searchId":"685ae5e2cdc697012c1bef43"},{"category":"Marketing & Sales","question":"Which platforms can I sell on?","searchKeywords":["etsy","amazon","woocommerce","platforms","wix","squarespace","tiktok","Shutterstock"],"searchId":"687524a207570098ffb8c1bf"},{"category":"Marketing & Sales","question":"How do I sell on TikTok?","searchKeywords":["tiktok","tik tok","marketplace","prop 65"],"searchId":"6ac69d87e9d911383ab7bcd6"}]},{"category":"Account & Settings","faqs":[{"category":"Account & Settings","question":"How do I update my account information?","searchKeywords":[],"searchId":"685ae6f9cdc697012c1bef44"},{"category":"Account & Settings","question":"How do I delete my account?","searchKeywords":[],"searchId":"685ae8a5cdc697012c1bef45"},{"category":"Account & Settings","question":"Can I pause or delete my Quick Store?","searchKeywords":[],"searchId":"6b2040bcb1f4269e4aeb70e4"},{"category":"Account & Settings","question":"Can I use my own domain or change my Quick Store link?","searchKeywords":[],"searchId":"6b2040deb1f4269e4aeb70e6"}]}];
+
+  function displaySearchFAQs(searchResults) {
+    // Get rid of empty objects.
+    var searchResultsWithoutNull = searchResults.filter(value => Object.keys(value).length !== 0);
+  
+    // If search results are empty; Show not found error message
+    if(searchResultsWithoutNull.length === 0) {
+      document.getElementById("easy-faq-app-search-bar").innerHTML = "<div style='text-align: center; padding-top: 50px; padding-bottom: 50px; margin: auto; max-width: 900px'><p>No results found. Try different keywords or browse our categories below.</p></div>";
+      return;
+    }
+
+    // Build categorized FAQs
+    let constructedFaqs = [];
+    searchResultsWithoutNull.map(faqGroup => {
+      let faqGroupConstruct = {};
+      faqGroupConstruct.category = faqGroup[0].category;
+      faqGroupConstruct.faqs = [...faqGroup];
+      constructedFaqs.push(faqGroupConstruct);
+    });
+  
+    // Build page for search results
+    let searchedFaqsHtml = '';
+    
+    searchedFaqsHtml += '<div class="faq-plus-app-container-search"><div class="faq-plus-accordian">';
+    constructedFaqs.map((faqGroup, indexTop) => {
+      searchedFaqsHtml += '<h2 class="faqPlusAppFaqCategory">' + faqGroup.category + '</h2>';
+        faqGroup.faqs.map((faq, index) => {
+          const answerFromDom = document.querySelectorAll('[data-search-id="' + faq.searchId + '"]');
+          if(answerFromDom.length == 0) {
+            return;
+          }
+          const toggleId = faqGroup.category.replace(/[^a-zA-Z0-9]/g,"") + index + indexTop;
+          searchedFaqsHtml += '<div class="faqPlusAppFaq"><input type="checkbox" class="faqPlusAppToggle" id="' + toggleId + '" /><label for="' + toggleId + '" class="faqPlusAppTitle">' + faq.question + '</label><div class="faqPlusAppContent">' + answerFromDom[0].innerHTML + '</div></div>';
+        });
+      });
+    searchedFaqsHtml += '</div></div>';
+
+    document.getElementById("easy-faq-app-search-bar").innerHTML = searchedFaqsHtml;
+
+    return;
+  }
+
+// Case insensitive search
+function easyFaqSearchFaq(ev) {
+
+  var key = ev.target.value;
+  document.getElementById("easy-faq-app-search-bar").innerHTML = null;
+
+  // Show original FAQs if there is nothing in search field.
+  if(!key){
+    document.getElementById("easy-faq-app-default-display").style.display = "inline-block";
+    document.getElementById("faq-plus-app-sidebar").style.display = "inline-block";
+    return;
+  }
+
+  // hide sidebar when search is being performed.
+  document.getElementById("faq-plus-app-sidebar").style.display = "none";
+
+  // Search in question or category name
+  let results = faqsToSearch.map((data) => {
+    return data.faqs.filter((faqs) => {
+      var regex = new RegExp(key, "i");
+      var searchKeywords = "";
+      if(faqs.searchKeywords){
+        searchKeywords = faqs.searchKeywords.join(" ")
+      }
+      return faqs.question.match(regex) || faqs.category.match(regex) || searchKeywords.match(regex);
+    });
+  });
+  
+  // Hide existing faq display
+  document.getElementById("easy-faq-app-default-display").style.display = "none";
+  displaySearchFAQs(results);
+}
+
+</script>
+  
+
+      
+      
+      
+
+      
+
+    </div>
+  
+        
+</div>
+
+{% schema %}
+{
+  "name": "FAQ page",
+  "tag": "section",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "FAQ page"
+    }
+  ]
+}
+{% endschema %}

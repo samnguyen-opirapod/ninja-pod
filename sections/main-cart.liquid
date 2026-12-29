@@ -1,0 +1,189 @@
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+      --padding-top: 0px;
+      --padding-bottom: 0px;
+    }
+    .icon-accordion {
+      width: auto;
+      height: 24px;
+    }
+    .card__vendor--minimal_uppercase .discounts__discount svg,
+    .card__vendor--minimal_basic .discounts__discount svg,
+    .card__vendor--classic .discounts__discount svg,
+    .card__vendor--contrast .discounts__discount svg,
+    .body-secondary-text--contrast .discounts__discount svg {
+      height: 16px;
+      width: 16px;
+    }
+    .card__vendor--minimal_heavy .discounts__discount svg,
+    .card__vendor--brutalist .discounts__discount svg,
+    .body-secondary-text--minimal_heavy .discounts__discount svg,
+    .body-secondary-text--brutalist .discounts__discount svg {
+      height: 25px;
+      width: 25px;
+    }
+    .card__vendor--avant_garde .discounts__discount svg,
+    .card__vendor--duet .discounts__discount svg,
+    .body-secondary-text--duet .discounts__discount svg {
+      height: 23px;
+      width: 23px;
+    }
+    .body-secondary-text--minimal_uppercase .discounts__discount svg,
+    .body-secondary-text--minimal_basic .discounts__discount svg,
+    .body-secondary-text--classic .discounts__discount svg,
+    .body-secondary-text--avant_garde .discounts__discount svg {
+      height: 22px;
+      width: 22px;
+    }
+    @media screen and (max-width: 920px) {
+      #shopify-section-{{ section.id }} {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+      }
+      .icon-accordion {
+        width: auto;
+        height: 24px;
+      }
+      .card__vendor--minimal_uppercase .discounts__discount svg,
+      .card__vendor--minimal_basic .discounts__discount svg,
+      .card__vendor--classic .discounts__discount svg,
+      .card__vendor--contrast .discounts__discount svg,
+      .body-secondary-text--contrast .discounts__discount svg {
+        height: 16px;
+        width: 16px;
+      }
+      .card__vendor--minimal_heavy .discounts__discount svg,
+      .card__vendor--brutalist .discounts__discount svg,
+      .body-secondary-text--minimal_heavy .discounts__discount svg,
+      .body-secondary-text--brutalist .discounts__discount svg {
+        height: 22px;
+        width: 22px;
+      }
+      .card__vendor--avant_garde .discounts__discount svg,
+      .card__vendor--duet .discounts__discount svg,
+      .body-secondary-text--duet .discounts__discount svg {
+        height: 21px;
+        width: 21px;
+      }
+      .body-secondary-text--minimal_uppercase .discounts__discount svg,
+      .body-secondary-text--minimal_basic .discounts__discount svg,
+      .body-secondary-text--classic .discounts__discount svg,
+      .body-secondary-text--avant_garde .discounts__discount svg {
+        height: 19px;
+        width: 19px;
+      }
+    }
+</style>
+
+<link href="{{ 'cart-items.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'main-cart.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-loading.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-accordion.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<div class="section-padding--compact ordinal-section ordinal-section--compact page-width page-width--1400{% if cart == empty %} template-cart-empty{% endif %}">
+  <div class="cart-wrapper cart-wrapper--compact">
+    <div class="cart-header">
+      <h1 class="title-page heading--contrast center">Cart{%- if cart.item_count > 0 -%}<span> ({{ cart.item_count }})</span>{%- endif -%}</h1>
+    </div>
+
+    {%- if cart == empty -%}
+      <div class="cart-page cart-empty">
+        <h2 class="cart-page__empty-text heading--contrast center">Your cart is empty</h2>
+        <div class="cart-page__empty-actions center">
+          <a href="{{ routes.account_login_url }}" class="button solid-button button--contrast">Log in</a>
+          <a href="{{ routes.all_products_collection_url }}" class="button outlined-button button--contrast">Continue shopping</a>
+        </div>
+      </div>
+    {%- else -%}
+      <div class="cart-page">
+        <form action="{{ routes.cart_url }}" method="post" id="cart" class="cart-items">
+          <div class="cart-items__inner">
+            <table class="cart-items__table" role="table">
+              <thead>
+                <tr>
+                  <th scope="col">Product</th>
+                  <th scope="col">Price</th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                {%- for item in cart.items -%}
+                  <tr class="cart-item" id="CartItem-{{ item.index | plus: 1 }}">
+                    <td class="cart-item__media">
+                      {%- if item.image -%}
+                        <a href="{{ item.url }}">
+                          <img src="{{ item.image | image_url: width: 300 }}" alt="{{ item.image.alt | escape }}" loading="lazy" width="150" height="150">
+                        </a>
+                      {%- endif -%}
+                      <div class="cart-item__details">
+                        <a href="{{ item.url }}" class="cart-item__name">{{ item.product.title | escape }}</a>
+                        {%- unless item.product.has_only_default_variant -%}
+                          <div class="cart-item__variant">{{ item.variant.title }}</div>
+                        {%- endunless -%}
+                        <a href="{{ item.url_to_remove }}" class="cart-item__remove">Remove</a>
+                      </div>
+                    </td>
+                    <td class="cart-item__price">{{ item.final_price | money }}</td>
+                    <td class="cart-item__quantity">
+                      <input class="quantity__input" type="number" name="updates[]" value="{{ item.quantity }}" min="0" aria-label="Quantity for {{ item.product.title | escape }}">
+                    </td>
+                    <td class="cart-item__totals">{{ item.final_line_price | money }}</td>
+                  </tr>
+                {%- endfor -%}
+              </tbody>
+            </table>
+          </div>
+
+          <div class="cart__footer">
+            <div class="cart__blocks">
+              <div class="cart__totals">
+                <p class="cart__subtotal-label">Subtotal</p>
+                <p class="cart__subtotal-value">{{ cart.total_price | money }}</p>
+              </div>
+              <p class="tax-note caption-large rte">Taxes and shipping calculated at checkout.</p>
+              <div class="cart__ctas">
+                <noscript><button type="submit" class="button outlined-button button--contrast" formaction="{{ routes.cart_url }}">Update</button></noscript>
+                <button type="submit" name="checkout" class="button solid-button button--contrast">Check out</button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    {%- endif -%}
+  </div>
+  <div id="cart-errors" class="label--contrast"></div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    function isIE() {
+      const ua = window.navigator.userAgent;
+      const msie = ua.indexOf('MSIE ');
+      const trident = ua.indexOf('Trident/');
+      return (msie > 0 || trident > 0);
+    }
+    if (!isIE()) return;
+    const cartSubmitInput = document.createElement('input');
+    cartSubmitInput.setAttribute('name', 'checkout');
+    cartSubmitInput.setAttribute('type', 'hidden');
+    document.querySelector('#cart').appendChild(cartSubmitInput);
+    document.querySelector('#checkout').addEventListener('click', function(event) {
+      document.querySelector('#cart').submit();
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Cart",
+  "tag": "section",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Cart"
+    }
+  ]
+}
+{% endschema %}

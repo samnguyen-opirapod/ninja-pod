@@ -1,0 +1,228 @@
+<link href="{{ 'section-media-with-text.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'content-fonts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-contact-form.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --image-position: row-reverse;
+        --vertical-position: 'start';
+        --horizontal-position: 'flex-start';
+        --page-width: 1400px;
+
+        
+          
+        background-color: rgb(var(--layout-background-color));
+        color: rgb(var(--layout-text-color));
+    }
+
+    #shopify-section-{{ section.id }} .media-with-text__media.show_container {
+        color: rgb(var(--layout-background-color));
+        background-color: rgb(var(--layout-text-color));
+    }
+    @media screen and (max-width: 920px) {
+        #shopify-section-{{ section.id }} {
+            --padding-top: -80px;
+            --padding-bottom: 0px;
+        }
+    }
+</style>
+
+
+<div class="contact-form contact-form--compact ordinal-section ordinal-section--compact   media-with-text media-with-text--compact  section-padding--compact page-width  page-width--1400 media-with-text--wide image-right no-fill-section color-default  exclude-lines">
+    <div class="media-with-text__wrapper">
+      <div class="media-with-text__card half ">
+          <div class="media-with-text__media left-padding--media show_container">
+            <div class="contact-form__wrapper color-invert no-default-color">
+                <style data-shopify>
+                    #shopify-section-{{ section.id }} .contact-form__wrapper.color-invert {
+                        --layout-text-color:
+                            255,
+                            255,
+                            255;
+                        --layout-background-color:
+                            0,
+                            0, 
+                            0;
+                    }
+                    #shopify-section-{{ section.id }} .color-invert .contact-form__wrapper.color-invert {
+                        --layout-text-color:
+                            0,
+                            0, 
+                            0;
+                        --layout-background-color:
+                            255,
+                            255,
+                            255;
+                    }
+                    #shopify-section-{{ section.id }} .color-custom .contact-form__wrapper.color-invert {
+                        --layout-text-color:
+                        255,
+                        255, 
+                        255;
+                        --layout-background-color:
+                        0,
+                        0, 
+                        0;
+                    }
+                </style>
+                
+                    <h2 class="content-heading  content-heading--contrast ">Get in touch</h2>
+                
+                <form-state><form method="post" action="/contact#ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762" id="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762" accept-charset="UTF-8" class="contact-form"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" /><div class="fields-wrapper">
+                            <div class="field">
+                                <label class="label label--contrast " for="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-name" >Name*</label>
+                                <input 
+                                    id="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-name" 
+                                    class="input input--contrast required " 
+                                    autocomplete="name" 
+                                    type="text" 
+                                    name="contact[Name]" 
+                                    value="" 
+                                    placeholder=""/>
+                            </div>
+                            <div class="field">
+                                <label class="label label--contrast " for="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-email">Email*</label>
+                                <input
+                                    id="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-email"
+                                    autocomplete="email"
+                                    type="email"
+                                    id="ContactForm-email-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762"
+                                    class="input input--contrast required "
+                                    name="contact[email]"
+                                    spellcheck="false"
+                                    autocapitalize="off"
+                                    value=""
+                                    aria-required="true"
+                                    
+                                    placeholder=""
+                                    required="required"/>
+                            </div><div class="field">
+                                <label class="label label--contrast " for="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-phone">Phone</label>
+                                <input 
+                                    id="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-phone" 
+                                    type="tel" 
+                                    class="input input--contrast" 
+                                    autocomplete="tel" 
+                                    name="contact[Phone]" 
+                                    pattern="[0-9\-]*" 
+                                    value="" 
+                                    placeholder=""/>
+                            </div><div class="field">
+                                <label class="label label--contrast " for="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-body">Message</label>
+                                <textarea
+                                id="ContactForm-template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762-body"
+                                rows="10"
+                                class="text-area input--contrast"
+                                name="contact[Message]"
+                                placeholder=""></textarea>
+                            </div></div>
+                      <div class="contact__button buttons-zoom">
+                        <button type="submit" class="button big-button big-button--contrast">
+                          Send message
+                        </button>
+                      </div>
+                      <div class="rte richtext body-secondary-text--contrast ">
+                        <p data-spam-detection-disclaimer="">This site is protected by hCaptcha and the hCaptcha <a href="https://hcaptcha.com/privacy">Privacy Policy</a> and <a href="https://hcaptcha.com/terms">Terms of Service</a> apply.</p>
+
+                      </div></form></form-state>
+            </div>
+          </div>
+          <div class="media-with-text__content right-padding"><div class="media-with-text__content-wrapper content-aligment-none start" style="text-align: start;"><div  class="content-text content-text--contrast  richtext ">
+                                <object>
+                                    <p>Our dedicated team of professionals is always ready to take your call or email and answer any questions you may have. With a commitment to providing exceptional customer service, our experts are available to assist you with prompt and knowledgeable responses. Whether you have inquiries about our products, services, or any other concerns, we ensure that your needs are met with efficiency and care. Trust us to be there for you, offering reliable support and ensuring your satisfaction every step of the way.</p>
+                                </object>
+                            </div><div class="line-container line-container--line_jFYEeA" id="line_jFYEeA" >
+    <style data-shopify>
+      .line-container--line_jFYEeA {
+          --margin-top: 24px;
+          --margin-bottom: 24px; 
+      }
+      .line-container--line_jFYEeA .line {
+        width: 100%;
+        height: var(--line-width);
+        background-color: rgba(var(--layout-text-color),var(--line-opacity));
+        display: block;
+        margin: var(--margin-top) 0 var(--margin-bottom);
+      }
+      @media screen and (max-width: 920px) {
+        .line-container--line_jFYEeA {
+          --margin-top: 16px;
+          --margin-bottom: 16px;
+        }
+      }
+</style> 
+      <span class="line"></span>
+</div><link href="{{ 'contacts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+        --contacts-vertical-alignment: ;
+        --contacts-horizontal-alignment: ;
+    }
+</style>
+
+<div class="contacts-block contacts-block-- contacts-block-- contacts-block--template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762  " style="--item-index: " >
+    
+    <div class="contacts-container contacts-container--template--26192998564161__83462665-e357-4caf-9a75-170b1ba75762">
+        <div class="contacts contacts--contrast">
+            
+                
+                    <a href="mailto:service@ninjaprintondemand.com" class="contacts__item  hover-opacity">service@ninjaprintondemand.com</a>
+                
+            
+            
+        </div>
+        
+    </div>
+</div><div  class="content-text content-text--contrast  richtext ">
+                                <object>
+                                    <p>Mon-Fri: 8:00am - 9:00pm EST</p><p>Sat- Sun: 9am - 5pm EST</p>
+                                </object>
+                            </div><div class="line-container line-container--line_MDUP9V" id="line_MDUP9V" >
+    <style data-shopify>
+      .line-container--line_MDUP9V {
+          --margin-top: 24px;
+          --margin-bottom: 24px; 
+      }
+      .line-container--line_MDUP9V .line {
+        width: 100%;
+        height: var(--line-width);
+        background-color: rgba(var(--layout-text-color),var(--line-opacity));
+        display: block;
+        margin: var(--margin-top) 0 var(--margin-bottom);
+      }
+      @media screen and (max-width: 920px) {
+        .line-container--line_MDUP9V {
+          --margin-top: 16px;
+          --margin-bottom: 16px;
+        }
+      }
+</style> 
+      <span class="line"></span>
+</div><div  class="content-text content-text--contrast dim richtext ">
+                                <object>
+                                    <p>2727 Commerce Way<br/>Philadelphia, PA 19154</p>
+                                </object>
+                            </div></div>
+          </div>
+      </div>
+    </div>
+  </div>
+
+
+
+{% schema %}
+{
+  "name": "Contact form",
+  "tag": "section",
+  "class": "contact-form",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Contact form"
+    }
+  ]
+}
+{% endschema %}

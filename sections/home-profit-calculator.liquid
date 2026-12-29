@@ -1,0 +1,827 @@
+<div id="shopify-block-AV05qUXl5eEl6a2UwQ__ai_gen_block_07154af_nH3XDf" class="shopify-block">
+
+<style data-shopify>
+  .ninja-pod-calculator-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: block;
+    width: 100%;
+    padding: 24px 20px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  .ninja-pod-calculator__container-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0;
+    align-items: stretch;
+    border-radius: 10px;
+    overflow: hidden;
+    min-height: 560px;
+  }
+
+  /* LEFT: IMAGE SIDE */
+  .ninja-pod-calculator__image-column-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: flex;
+    background: #f5f5f5;
+  }
+
+  .ninja-pod-calculator__image-wrapper-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    flex: 1;
+    display: flex;
+    height: 100%;
+    padding: 0;
+    overflow: hidden;
+    border-right: 1px solid rgba(0,0,0,0.08);
+  }
+
+  .ninja-pod-calculator__image-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+    border-radius: 0;
+    background: rgba(0,0,0,0.02);
+  }
+
+  .ninja-pod-calculator__image-placeholder-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.02);
+  }
+
+  .ninja-pod-calculator__image-placeholder-av05quxl5eel6a2uwqaigenblock07154afnh3xdf svg {
+    width: 70%;
+    height: 70%;
+    max-width: 360px;
+    max-height: 360px;
+    opacity: 0.9;
+  }
+
+  /* RIGHT: CALCULATOR */
+  .ninja-pod-calculator__calculator-column-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    background-color: #f5f5f5;
+    padding: 26px;
+    color: #000000;
+  }
+
+  .ninja-pod-calculator__heading-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    margin: 0 0 12px;
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: #000000;
+  }
+
+  /* Pills row */
+  .ninja-pod-calculator__pills-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 0 0 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+  }
+
+  .ninja-pod-calculator__pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    appearance: none;
+    border: 1px solid rgba(0,0,0,0.10);
+    background: rgba(0,0,0,0.05);
+    color: #000000;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .12s ease, background .12s ease, border-color .12s ease;
+    line-height: 1;
+    user-select: none;
+  }
+
+  .ninja-pod-calculator__pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf:hover {
+    transform: translateY(-1px);
+    background: rgba(0,0,0,0.08);
+    border-color: rgba(0,0,0,0.16);
+  }
+
+  .ninja-pod-calculator__pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf[aria-pressed="true"] {
+    background: #db073a;
+    border-color: #db073a;
+    color: #ffffff;
+  }
+
+  .ninja-pod-calculator__product-name-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    margin: 14px 0 14px;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+    color: #000000;
+  }
+
+  .ninja-pod-calculator__field-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    margin-bottom: 14px;
+  }
+
+  .ninja-pod-calculator__label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #000000;
+  }
+
+  .ninja-pod-calculator__field-av05quxl5eel6a2uwqaigenblock07154afnh3xdf .ninja-pod-calculator__label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    font-weight: 500;
+  }
+
+  .ninja-pod-calculator__cost-display-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    font-size: 18px;
+    font-weight: 900;
+    padding-top: 2px;
+    color: #000000;
+  }
+
+  .ninja-pod-calculator__slider-container-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    margin-bottom: 14px;
+  }
+
+  .ninja-pod-calculator__slider-header-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .ninja-pod-calculator__value-pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 900;
+    color: #000000;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.70);
+    border: 1px solid rgba(0,0,0,0.10);
+    white-space: nowrap;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.02);
+  }
+
+  .ninja-pod-calculator__money-symbol-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    font-weight: 900;
+    color: rgba(0,0,0,0.75);
+  }
+
+  .ninja-pod-calculator__sell-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf,
+  .ninja-pod-calculator__sales-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: rgba(0,0,0,0.88);
+    font: inherit;
+    font-weight: 900;
+    text-align: right;
+    padding: 0;
+    margin: 0;
+    -moz-appearance: textfield;
+  }
+
+  .ninja-pod-calculator__sell-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf { width: 92px; }
+  .ninja-pod-calculator__sales-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf { width: 64px; }
+
+  .ninja-pod-calculator__sell-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-webkit-outer-spin-button,
+  .ninja-pod-calculator__sell-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-webkit-inner-spin-button,
+  .ninja-pod-calculator__sales-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-webkit-outer-spin-button,
+  .ninja-pod-calculator__sales-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+
+    --pct: 0%;
+    background:
+      linear-gradient(to right,
+        rgba(0,0,0,0.62) 0%,
+        rgba(0,0,0,0.62) var(--pct),
+        rgba(0,0,0,0.22) var(--pct),
+        rgba(0,0,0,0.22) 100%);
+  }
+
+  .ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 999px;
+    background: transparent;
+  }
+
+  .ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-moz-range-track {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(0,0,0,0.22);
+  }
+
+  .ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-moz-range-progress {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(0,0,0,0.62);
+  }
+
+  .ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #000000;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.22);
+    margin-top: -6px;
+  }
+
+  .ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #000000;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.22);
+  }
+
+  .ninja-pod-calculator__earnings-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 12px;
+    margin: 18px 0 14px;
+    text-align: center;
+  }
+
+  .ninja-pod-calculator__earnings-label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    font-size: 13px;
+    font-weight: 800;
+    color: #000000;
+    margin-bottom: 8px;
+  }
+
+  .ninja-pod-calculator__earnings-value-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    font-size: 48px;
+    font-weight: 950;
+    color: #00b37c;
+    letter-spacing: -0.02em;
+  }
+
+  .ninja-pod-calculator__breakdown-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    font-size: 13px;
+    color: #000000;
+    opacity: 0.95;
+  }
+
+  .ninja-pod-calculator__cta-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    display: inline-block;
+    width: 100%;
+    padding: 14px 16px;
+    background-color: #db073a;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 900;
+    margin-top: 14px;
+    transition: transform 0.12s ease, background-color 0.3s ease;
+  }
+
+  .ninja-pod-calculator__cta-av05quxl5eel6a2uwqaigenblock07154afnh3xdf:hover {
+    background-color: #000000;
+    transform: translateY(-1px);
+  }
+
+  .ninja-pod-calculator__disclaimer-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+    margin-top: 12px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #000000;
+    opacity: 0.85;
+  }
+
+  @media screen and (max-width: 900px) {
+    .ninja-pod-calculator-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 14px;
+      padding: 24px 20px;
+    }
+
+    .ninja-pod-calculator__container-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      grid-template-columns: 1fr;
+      min-height: auto;
+    }
+
+    .ninja-pod-calculator__image-column-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      height: 320px;
+    }
+
+    .ninja-pod-calculator__image-wrapper-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      border-right: none;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .ninja-pod-calculator__calculator-column-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      padding: 14px;
+    }
+
+    .ninja-pod-calculator__heading-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 30px;
+    }
+
+    .ninja-pod-calculator__pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 13px;
+      padding: 10px 14px;
+    }
+
+    .ninja-pod-calculator__product-name-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 16px;
+    }
+
+    .ninja-pod-calculator__label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 13px;
+    }
+
+    .ninja-pod-calculator__value-pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 13px;
+      padding: 8px 12px;
+    }
+
+    .ninja-pod-calculator__cost-display-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 18px;
+    }
+
+    .ninja-pod-calculator__earnings-label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 13px;
+    }
+
+    .ninja-pod-calculator__earnings-value-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 32px;
+    }
+
+    .ninja-pod-calculator__breakdown-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 13px;
+    }
+
+    .ninja-pod-calculator__cta-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 15px;
+      padding: 14px 16px;
+    }
+
+    .ninja-pod-calculator__disclaimer-av05quxl5eel6a2uwqaigenblock07154afnh3xdf {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+  }
+</style>
+
+<ninja-pod-calculator-av05quxl5eel6a2uwqaigenblock07154afnh3xdf
+  class="ninja-pod-calculator-av05quxl5eel6a2uwqaigenblock07154afnh3xdf"
+  data-currency="USD"
+  data-days="30"
+  
+>
+  <script type="application/json" data-products>
+  {
+    "products": [
+      { "index": 1, "name": "T-shirt", "cost": "8.90", "image": "https://ninjaprintondemand.com/cdn/shop/files/ninja-pod-calculator-products__0001_tshirt.jpg?v=1765901137\u0026width=1800" },
+      { "index": 2, "name": "Hoodie", "cost": "16.49", "image": "https://ninjaprintondemand.com/cdn/shop/files/ninja-pod-calculator-products__0002_hoodie.jpg?v=1765901137\u0026width=1800" },
+      { "index": 3, "name": "Sweatshirt", "cost": "16.04", "image": "https://ninjaprintondemand.com/cdn/shop/files/ninja-pod-calculator-products__0000_sweatshirt.jpg?v=1765901137\u0026width=1800" },
+      { "index": 4, "name": "Sweatpants", "cost": "20.30", "image": "https://ninjaprintondemand.com/cdn/shop/files/ninja-pod-calculator-products__0005_sweatpants.jpg?v=1765901138\u0026width=1800" },
+      { "index": 5, "name": "Tote Bag", "cost": "9.57", "image": "https://ninjaprintondemand.com/cdn/shop/files/ninja-pod-calculator-products__0003_tote.jpg?v=1765901137\u0026width=1800" },
+      { "index": 6, "name": "Jacket", "cost": "27.89", "image": "https://ninjaprintondemand.com/cdn/shop/files/ninja-pod-calculator-products__0004_jacket.jpg?v=1765901138\u0026width=1800" }
+    ]
+  }
+  </script>
+
+  <div class="ninja-pod-calculator__container-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+    <div class="ninja-pod-calculator__image-column-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+      <div class="ninja-pod-calculator__image-wrapper-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+        <img class="ninja-pod-calculator__image-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" alt="" data-img>
+        <div class="ninja-pod-calculator__image-placeholder-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" data-img-ph>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 525.5 525.5"><path d="M375.5 345.2c0-.1 0-.1 0 0 0-.1 0-.1 0 0-1.1-2.9-2.3-5.5-3.4-7.8-1.4-4.7-2.4-13.8-.5-19.8 3.4-10.6 3.6-40.6 1.2-54.5-2.3-14-12.3-29.8-18.5-36.9-5.3-6.2-12.8-14.9-15.4-17.9 8.6-5.6 13.3-13.3 14-23 0-.3 0-.6.1-.8.4-4.1-.6-9.9-3.9-13.5-2.1-2.3-4.8-3.5-8-3.5h-54.9c-.8-7.1-3-13-5.2-17.5-6.8-13.9-12.5-16.5-21.2-16.5h-.7c-8.7 0-14.4 2.5-21.2 16.5-2.2 4.5-4.4 10.4-5.2 17.5h-48.5c-3.2 0-5.9 1.2-8 3.5-3.2 3.6-4.3 9.3-3.9 13.5 0 .2 0 .5.1.8.7 9.8 5.4 17.4 14 23-2.6 3.1-10.1 11.7-15.4 17.9-6.1 7.2-16.1 22.9-18.5 36.9-2.2 13.3-1.2 47.4 1 54.9 1.1 3.8 1.4 14.5-.2 19.4-1.2 2.4-2.3 5-3.4 7.9-4.4 11.6-6.2 26.3-5 32.6 1.8 9.9 16.5 14.4 29.4 14.4h176.8c12.9 0 27.6-4.5 29.4-14.4 1.2-6.5-.5-21.1-5-32.7zm-97.7-178c.3-3.2.8-10.6-.2-18 2.4 4.3 5 10.5 5.9 18h-5.7zm-36.3-17.9c-1 7.4-.5 14.8-.2 18h-5.7c.9-7.5 3.5-13.7 5.9-18zm4.5-6.9c0-.1.1-.2.1-.4 4.4-5.3 8.4-5.8 13.1-5.8h.7c4.7 0 8.7.6 13.1 5.8 0 .1 0 .2.1.4 3.2 8.9 2.2 21.2 1.8 25h-30.7c-.4-3.8-1.3-16.1 1.8-25zm-70.7 42.5c0-.3 0-.6-.1-.9-.3-3.4.5-8.4 3.1-11.3 1-1.1 2.1-1.7 3.4-2.1l-.6.6c-2.8 3.1-3.7 8.1-3.3 11.6 0 .2 0 .5.1.8.3 3.5.9 11.7 10.6 18.8.3.2.8.2 1-.2.2-.3.2-.8-.2-1-9.2-6.7-9.8-14.4-10-17.7 0-.3 0-.6-.1-.8-.3-3.2.5-7.7 3-10.5.8-.8 1.7-1.5 2.6-1.9h155.7c1 .4 1.9 1.1 2.6 1.9 2.5 2.8 3.3 7.3 3 10.5 0 .2 0 .5-.1.8-.3 3.6-1 13.1-13.8 20.1-.3.2-.5.6-.3 1 .1.2.4.4.6.4.1 0 .2 0 .3-.1 13.5-7.5 14.3-17.5 14.6-21.3 0-.3 0-.5.1-.8.4-3.5-.5-8.5-3.3-11.6l-.6-.6c1.3.4 2.5 1.1 3.4 2.1 2.6 2.9 3.5 7.9 3.1 11.3 0 .3 0 .6-.1.9-1.5 20.9-23.6 31.4-65.5 31.4h-43.8c-41.8 0-63.9-10.5-65.4-31.4zm91 89.1h-7c0-1.5 0-3-.1-4.2-.2-12.5-2.2-31.1-2.7-35.1h3.6c.8 0 1.4-.6 1.4-1.4v-14.1h2.4v14.1c0 .8.6 1.4 1.4 1.4h3.7c-.4 3.9-2.4 22.6-2.7 35.1v4.2zm65.3 11.9h-16.8c-.4 0-.7.3-.7.7 0 .4.3.7.7.7h16.8v2.8h-62.2c0-.9-.1-1.9-.1-2.8h33.9c.4 0 .7-.3.7-.7 0-.4-.3-.7-.7-.7h-33.9c-.1-3.2-.1-6.3-.1-9h62.5v9zm-12.5 24.4h-6.3l.2-1.6h5.9l.2 1.6zm-5.8-4.5l1.6-12.3h2l1.6 12.3h-5.2zm-57-19.9h-62.4v-9h62.5c0 2.7 0 5.8-.1 9zm-62.4 1.4h62.4c0 .9-.1 1.8-.1 2.8H194v-2.8zm65.2 0h7.3c0 .9.1 1.8.1 2.8H259c.1-.9.1-1.8.1-2.8zm7.2-1.4h-7.2c.1-3.2.1-6.3.1-9h7c0 2.7 0 5.8.1 9zm-7.7-66.7v6.8h-9v-6.8h9zm-8.9 8.3h9v.7h-9v-.7zm0 2.1h9v2.3h-9v-2.3zm26-1.4h-9v-.7h9v.7zm-9 3.7v-2.3h9v2.3h-9zm9-5.9h-9v-6.8h9v6.8zm-119.3 91.1c-2.1-7.1-3-40.9-.9-53.6 2.2-13.5 11.9-28.6 17.8-35.6 5.6-6.5 13.5-15.7 15.7-18.3 11.4 6.4 28.7 9.6 51.8 9.6h6v14.1c0 .8.6 1.4 1.4 1.4h5.4c.3 3.1 2.4 22.4 2.7 35.1 0 1.2.1 2.6.1 4.2h-63.9c-.8 0-1.4.6-1.4 1.4v16.1c0 .8.6 1.4 1.4 1.4H256c-.8 11.8-2.8 24.7-8 33.3-2.6 4.4-4.9 8.5-6.9 12.2-.4.7-.1 1.6.6 1.9.2.1.4.2.6.2.5 0 1-.3 1.3-.8 1.9-3.7 4.2-7.7 6.8-12.1 5.4-9.1 7.6-22.5 8.4-34.7h7.8c.7 11.2 2.6 23.5 7.1 32.4.2.5.8.8 1.3.8.2 0 .4 0 .6-.2.7-.4 1-1.2.6-1.9-4.3-8.5-6.1-20.3-6.8-31.1H312l-2.4 18.6c-.1.4.1.8.3 1.1.3.3.7.5 1.1.5h9.6c.4 0 .8-.2 1.1-.5.3-.3.4-.7.3-1.1l-2.4-18.6H333c.8 0 1.4-.6 1.4-1.4v-16.1c0-.8-.6-1.4-1.4-1.4h-63.9c0-1.5 0-2.9.1-4.2.2-12.7 2.3-32 2.7-35.1h5.2c.8 0 1.4-.6 1.4-1.4v-14.1h6.2c23.1 0 40.4-3.2 51.8-9.6 2.3 2.6 10.1 11.8 15.7 18.3 5.9 6.9 15.6 22.1 17.8 35.6 2.2 13.4 2 43.2-1.1 53.1-1.2 3.9-1.4 8.7-1 13-1.7-2.8-2.9-4.4-3-4.6-.2-.3-.6-.5-.9-.6h-.5c-.2 0-.4.1-.5.2-.6.5-.8 1.4-.3 2 0 0 .2.3.5.8 1.4 2.1 5.6 8.4 8.9 16.7h-42.9v-43.8c0-.8-.6-1.4-1.4-1.4s-1.4.6-1.4 1.4v44.9c0 .1-.1.2-.1.3 0 .1 0 .2.1.3v9c-1.1 2-3.9 3.7-10.5 3.7h-7.5c-.4 0-.7.3-.7.7 0 .4.3.7.7.7h7.5c5 0 8.5-.9 10.5-2.8-.1 3.1-1.5 6.5-10.5 6.5H210.4c-9 0-10.5-3.4-10.5-6.5 2 1.9 5.5 2.8 10.5 2.8h67.4c.4 0 .7-.3.7-.7 0-.4-.3-.7-.7-.7h-67.4c-6.7 0-9.4-1.7-10.5-3.7v-54.5c0-.8-.6-1.4-1.4-1.4s-1.4.6-1.4 1.4v43.8h-43.6c4.2-10.2 9.4-17.4 9.5-17.5.5-.6.3-1.5-.3-2s-1.5-.3-2 .3c-.1.2-1.4 2-3.2 5 .1-4.9-.4-10.2-1.1-12.8zm221.4 60.2c-1.5 8.3-14.9 12-26.6 12H174.4c-11.8 0-25.1-3.8-26.6-12-1-5.7.6-19.3 4.6-30.2H197v9.8c0 6.4 4.5 9.7 13.4 9.7h105.4c8.9 0 13.4-3.3 13.4-9.7v-9.8h44c4 10.9 5.6 24.5 4.6 30.2z"/><path d="M286.1 359.3c0 .4.3.7.7.7h14.7c.4 0 .7-.3.7-.7 0-.4-.3-.7-.7-.7h-14.7c-.3 0-.7.3-.7.7zm5.3-145.6c13.5-.5 24.7-2.3 33.5-5.3.4-.1.6-.5.4-.9-.1-.4-.5-.6-.9-.4-8.6 3-19.7 4.7-33 5.2-.4 0-.7.3-.7.7 0 .4.3.7.7.7zm-11.3.1c.4 0 .7-.3.7-.7 0-.4-.3-.7-.7-.7H242c-19.9 0-35.3-2.5-45.9-7.4-.4-.2-.8 0-.9.3-.2.4 0 .8.3.9 10.8 5 26.4 7.5 46.5 7.5h38.1zm-7.2 116.9c.4.1.9.1 1.4.1 1.7 0 3.4-.7 4.7-1.9 1.4-1.4 1.9-3.2 1.5-5-.2-.8-.9-1.2-1.7-1.1-.8.2-1.2.9-1.1 1.7.3 1.2-.4 2-.7 2.4-.9.9-2.2 1.3-3.4 1-.8-.2-1.5.3-1.7 1.1s.2 1.5 1 1.7z"/><path d="M275.5 331.6c-.8 0-1.4.6-1.5 1.4 0 .8.6 1.4 1.4 1.5h.3c3.6 0 7-2.8 7.7-6.3.2-.8-.4-1.5-1.1-1.7-.8-.2-1.5.4-1.7 1.1-.4 2.3-2.8 4.2-5.1 4zm5.4 1.6c-.6.5-.6 1.4-.1 2 1.1 1.3 2.5 2.2 4.2 2.8.2.1.3.1.5.1.6 0 1.1-.3 1.3-.9.3-.7-.1-1.6-.8-1.8-1.2-.5-2.2-1.2-3-2.1-.6-.6-1.5-.6-2.1-.1zm-38.2 12.7c.5 0 .9 0 1.4-.1.8-.2 1.3-.9 1.1-1.7-.2-.8-.9-1.3-1.7-1.1-1.2.3-2.5-.1-3.4-1-.4-.4-1-1.2-.8-2.4.2-.8-.3-1.5-1.1-1.7-.8-.2-1.5.3-1.7 1.1-.4 1.8.1 3.7 1.5 5 1.2 1.2 2.9 1.9 4.7 1.9z"/><path d="M241.2 349.6h.3c.8 0 1.4-.7 1.4-1.5s-.7-1.4-1.5-1.4c-2.3.1-4.6-1.7-5.1-4-.2-.8-.9-1.3-1.7-1.1-.8.2-1.3.9-1.1 1.7.7 3.5 4.1 6.3 7.7 6.3zm-9.7 3.6c.2 0 .3 0 .5-.1 1.6-.6 3-1.6 4.2-2.8.5-.6.5-1.5-.1-2s-1.5-.5-2 .1c-.8.9-1.8 1.6-3 2.1-.7.3-1.1 1.1-.8 1.8 0 .6.6.9 1.2.9z"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="ninja-pod-calculator__calculator-column-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+      <h2 class="ninja-pod-calculator__heading-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">Ninja POD Profit Calculator</h2>
+
+      <div class="ninja-pod-calculator__pills-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" data-pills></div>
+      <div class="ninja-pod-calculator__product-name-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" data-product-name style="display:none;"></div>
+
+      <div class="ninja-pod-calculator__field-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+        <label class="ninja-pod-calculator__label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">Your fulfillment cost</label>
+        <div class="ninja-pod-calculator__cost-display-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" data-fulfillment>—</div>
+      </div>
+
+      <div class="ninja-pod-calculator__slider-container-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+        <div class="ninja-pod-calculator__slider-header-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+          <label class="ninja-pod-calculator__label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">Selling price</label>
+
+          <span class="ninja-pod-calculator__value-pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+            <span class="ninja-pod-calculator__money-symbol-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">$</span>
+            <input
+              class="ninja-pod-calculator__sell-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf"
+              type="number"
+              inputmode="decimal"
+              step="0.01"
+              min="10"
+              max="200"
+              value="30"
+              aria-label="Selling price"
+              data-sell-input
+            >
+          </span>
+        </div>
+
+        <input
+          type="range"
+          class="ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf"
+          data-sell
+          min="10"
+          max="200"
+          step="1"
+          value="30"
+        >
+      </div>
+
+      <div class="ninja-pod-calculator__slider-container-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+        <div class="ninja-pod-calculator__slider-header-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+          <label class="ninja-pod-calculator__label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">Number of daily sales</label>
+
+          <span class="ninja-pod-calculator__value-pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+            <input
+              class="ninja-pod-calculator__sales-input-av05quxl5eel6a2uwqaigenblock07154afnh3xdf"
+              type="number"
+              inputmode="numeric"
+              step="1"
+              min="1"
+              max="100"
+              value="10"
+              aria-label="Daily sales"
+              data-sales-input
+            >
+          </span>
+        </div>
+
+        <input
+          type="range"
+          class="ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf"
+          data-sales
+          min="1"
+          max="100"
+          step="1"
+          value="10"
+        >
+      </div>
+
+      <div class="ninja-pod-calculator__earnings-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+        <div class="ninja-pod-calculator__earnings-label-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">Potential monthly earnings:</div>
+        <div class="ninja-pod-calculator__earnings-value-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" data-monthly>—</div>
+      </div>
+
+      <div class="ninja-pod-calculator__breakdown-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+        <span>Profit per unit sold</span>
+        <span data-profit>—</span>
+      </div>
+
+      
+        <a href="https://app.ninjapod.com/register" class="ninja-pod-calculator__cta-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+          Start designing
+        </a>
+      
+
+      
+        <div class="ninja-pod-calculator__disclaimer-av05quxl5eel6a2uwqaigenblock07154afnh3xdf">
+          Fulfillment cost is the price of the product and one print location. Shipping, taxes, and other fees are not included in this calculator.
+        </div>
+      
+    </div>
+  </div>
+</ninja-pod-calculator-av05quxl5eel6a2uwqaigenblock07154afnh3xdf>
+
+<script>
+  (function() {
+    class NinjaPodCalcav05quxl5eel6a2uwqaigenblock07154afnh3xdf extends HTMLElement {
+      constructor() {
+        super();
+        this.currency = (this.dataset.currency || 'USD').toUpperCase();
+        this.days = parseInt(this.dataset.days || '30', 10);
+        if (isNaN(this.days) || this.days < 1) this.days = 30;
+
+        this.dataEl = this.querySelector('[data-products]');
+        this.pillsWrap = this.querySelector('[data-pills]');
+        this.nameEl = this.querySelector('[data-product-name]');
+
+        this.img = this.querySelector('[data-img]');
+        this.imgPh = this.querySelector('[data-img-ph]');
+
+        this.fulfillmentEl = this.querySelector('[data-fulfillment]');
+        this.sell = this.querySelector('[data-sell]');
+        this.sellInput = this.querySelector('[data-sell-input]');
+        this.sales = this.querySelector('[data-sales]');
+        this.salesInput = this.querySelector('[data-sales-input]');
+        this.monthlyEl = this.querySelector('[data-monthly]');
+        this.profitEl = this.querySelector('[data-profit]');
+
+        this.products = [];
+        this.activeIndex = null;
+        this.fulfillmentCost = 0;
+
+        this.isTypingSell = false;
+        this.isTypingSales = false;
+      }
+
+      connectedCallback() {
+        this.loadProducts();
+        this.renderPills();
+        this.bind();
+        this.autoSelectFirst();
+
+        if (this.sell) this.sell.step = '0.01';
+
+        if (this.sellInput && this.sell) {
+          this.sellInput.min = this.sell.min;
+          this.sellInput.max = this.sell.max;
+          this.sellInput.step = '0.01';
+          this.sellInput.value = this.toFixed2(this.sell.value);
+        }
+
+        if (this.salesInput && this.sales) {
+          this.salesInput.min = this.sales.min;
+          this.salesInput.max = this.sales.max;
+          this.salesInput.step = '1';
+          this.salesInput.value = String(parseInt(this.sales.value || '0', 10) || 0);
+        }
+
+        this.update();
+        this.paintTracks();
+      }
+
+      loadProducts() {
+        try {
+          const parsed = JSON.parse(this.dataEl ? (this.dataEl.textContent || '{}') : '{}');
+          const raw = Array.isArray(parsed.products) ? parsed.products : [];
+          this.products = raw.filter((p) => {
+            if (!p) return false;
+            const name = (p.name || '').toString().trim();
+            const cost = this.parseNumber(p.cost);
+            const hasImage = !!p.image;
+            const hasName = !!name;
+            const hasCost = cost > 0;
+            return hasImage || hasCost || hasName;
+          });
+        } catch(e) {
+          this.products = [];
+        }
+      }
+
+      bind() {
+        if (this.sell) {
+          this.sell.addEventListener('input', () => {
+            if (this.sellInput && !this.isTypingSell) this.sellInput.value = this.toFixed2(this.sell.value);
+            this.update(true);
+            this.paintTracks();
+          });
+        }
+
+        if (this.sellInput) {
+          this.sellInput.addEventListener('input', () => {
+            this.isTypingSell = true;
+            const v = this.clampNumber(this.parseNumber(this.sellInput.value), this.sellMin(), this.sellMax());
+            if (this.sell) this.sell.value = String(v);
+            this.update(true);
+            this.paintTracks();
+          });
+
+          this.sellInput.addEventListener('blur', () => {
+            const v = this.clampNumber(this.parseNumber(this.sellInput.value), this.sellMin(), this.sellMax());
+            this.sellInput.value = this.toFixed2(v);
+            if (this.sell) this.sell.value = String(v);
+            this.isTypingSell = false;
+            this.update();
+            this.paintTracks();
+          });
+
+          this.sellInput.addEventListener('focus', () => { this.isTypingSell = true; });
+        }
+
+        if (this.sales) {
+          this.sales.addEventListener('input', () => {
+            if (this.salesInput && !this.isTypingSales) this.salesInput.value = String(parseInt(this.sales.value || '0', 10) || 0);
+            this.update(true);
+            this.paintTracks();
+          });
+        }
+
+        if (this.salesInput) {
+          this.salesInput.addEventListener('input', () => {
+            this.isTypingSales = true;
+            const v = this.clampInt(this.salesInput.value, this.salesMin(), this.salesMax());
+            if (this.sales) this.sales.value = String(v);
+            this.update(true);
+            this.paintTracks();
+          });
+
+          this.salesInput.addEventListener('blur', () => {
+            const v = this.clampInt(this.salesInput.value, this.salesMin(), this.salesMax());
+            this.salesInput.value = String(v);
+            if (this.sales) this.sales.value = String(v);
+            this.isTypingSales = false;
+            this.update();
+            this.paintTracks();
+          });
+
+          this.salesInput.addEventListener('focus', () => { this.isTypingSales = true; });
+        }
+
+        if (this.pillsWrap) {
+          this.pillsWrap.addEventListener('click', (evt) => {
+            const btn = evt.target.closest('button[data-index]');
+            if (!btn) return;
+            this.selectProduct(parseInt(btn.dataset.index, 10));
+          });
+        }
+      }
+
+      autoSelectFirst() {
+        if (!this.products.length) return;
+        this.selectProduct(this.products[0].index);
+      }
+
+      parseNumber(v) {
+        if (v == null) return 0;
+        const s = String(v).replace(/[^0-9.]/g, '');
+        const n = parseFloat(s);
+        return isNaN(n) ? 0 : n;
+      }
+
+      clampNumber(n, min, max) {
+        if (isNaN(n)) n = min;
+        if (!isFinite(n)) n = min;
+        return Math.min(max, Math.max(min, n));
+      }
+
+      clampInt(v, min, max) {
+        const n = parseInt(String(v).replace(/[^0-9]/g, ''), 10);
+        const safe = isNaN(n) ? min : n;
+        return Math.min(max, Math.max(min, safe));
+      }
+
+      sellMin() { return this.sell ? this.parseNumber(this.sell.min) : 0; }
+      sellMax() { return this.sell ? this.parseNumber(this.sell.max) : 999999; }
+      salesMin() { return this.sales ? this.parseNumber(this.sales.min) : 0; }
+      salesMax() { return this.sales ? this.parseNumber(this.sales.max) : 999999; }
+
+      toFixed2(v) {
+        const n = this.parseNumber(v);
+        return (isNaN(n) ? 0 : n).toFixed(2);
+      }
+
+      money(amount) {
+        const safe = (isNaN(amount) || amount == null) ? 0 : amount;
+        try {
+          return new Intl.NumberFormat(undefined, { style: 'currency', currency: this.currency }).format(safe);
+        } catch (e) {
+          return '$' + safe.toFixed(2);
+        }
+      }
+
+      escapeHtml(str) {
+        return String(str)
+          .replaceAll('&', '&amp;')
+          .replaceAll('<', '&lt;')
+          .replaceAll('>', '&gt;')
+          .replaceAll('"', '&quot;')
+          .replaceAll("'", '&#039;');
+      }
+
+      renderPills() {
+        if (!this.pillsWrap) return;
+
+        if (!this.products.length) {
+          this.pillsWrap.innerHTML = '';
+          return;
+        }
+
+        this.pillsWrap.innerHTML = this.products.map((p) => {
+          const label = (p.name && String(p.name).trim()) ? p.name : 'Product';
+          return '<button type="button" class="ninja-pod-calculator__pill-av05quxl5eel6a2uwqaigenblock07154afnh3xdf" data-index="'+p.index+'" aria-pressed="false">'+this.escapeHtml(label)+'</button>';
+        }).join('');
+      }
+
+      selectProduct(index) {
+        const p = this.products.find(x => Number(x.index) === Number(index));
+        if (!p) return;
+
+        this.activeIndex = p.index;
+        this.fulfillmentCost = this.parseNumber(p.cost);
+
+        const btns = this.pillsWrap ? this.pillsWrap.querySelectorAll('button[data-index]') : [];
+        btns.forEach(b => {
+          const isActive = Number(b.dataset.index) === Number(p.index);
+          b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        if (this.nameEl) {
+          const name = (p.name && String(p.name).trim()) ? p.name : '';
+          if (name) {
+            this.nameEl.textContent = name;
+            this.nameEl.style.display = 'block';
+          } else {
+            this.nameEl.style.display = 'none';
+          }
+        }
+
+        if (p.image) {
+          this.img.src = p.image;
+          this.img.alt = (p.name || 'Product');
+          this.img.style.display = 'block';
+          if (this.imgPh) this.imgPh.style.display = 'none';
+        } else {
+          this.img.style.display = 'none';
+          if (this.imgPh) this.imgPh.style.display = 'flex';
+        }
+
+        this.update();
+        this.paintTracks();
+      }
+
+      paintTracks() {
+        const sliders = this.querySelectorAll('.ninja-pod-calculator__slider-av05quxl5eel6a2uwqaigenblock07154afnh3xdf');
+        sliders.forEach((el) => {
+          const min = this.parseNumber(el.min);
+          const max = this.parseNumber(el.max);
+          const val = this.parseNumber(el.value);
+          const pct = (max > min) ? ((val - min) / (max - min)) * 100 : 0;
+          el.style.setProperty('--pct', Math.max(0, Math.min(100, pct)) + '%');
+        });
+      }
+
+      update(preserveTyping) {
+        const sell = this.sell ? parseFloat(this.sell.value) : 0;
+        const daily = this.sales ? parseInt(this.sales.value, 10) : 0;
+
+        const safeSell = isNaN(sell) ? 0 : sell;
+        const safeDaily = isNaN(daily) ? 0 : daily;
+
+        const profitPerUnit = safeSell - this.fulfillmentCost;
+        const monthly = profitPerUnit * safeDaily * this.days;
+
+        if (this.fulfillmentEl) this.fulfillmentEl.textContent = this.money(this.fulfillmentCost);
+
+        if (this.sellInput && !(this.isTypingSell && preserveTyping)) {
+          this.sellInput.value = this.toFixed2(safeSell);
+        }
+
+        if (this.salesInput && !(this.isTypingSales && preserveTyping)) {
+          this.salesInput.value = String(safeDaily);
+        }
+
+        if (this.profitEl) this.profitEl.textContent = this.money(profitPerUnit);
+        if (this.monthlyEl) this.monthlyEl.textContent = this.money(monthly);
+      }
+    }
+
+    customElements.define('ninja-pod-calculator-av05quxl5eel6a2uwqaigenblock07154afnh3xdf', NinjaPodCalcav05quxl5eel6a2uwqaigenblock07154afnh3xdf);
+  })();
+</script>
+
+
+</div>
+
+
+<style> #shopify-section-{{ section.id }} {max-width: 800px; margin-inline: auto; padding-inline: 20px;} </style>
+
+{% schema %}
+{
+  "name": "Profit Calculator",
+  "tag": "div",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Profit Calculator"
+    }
+  ]
+}
+{% endschema %}

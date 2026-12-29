@@ -1,0 +1,62 @@
+<div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+  <div class="page page--compact page--wide">
+    <div style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:flex-start; margin-bottom:24px;">
+      <div>
+        <h1 class="heading--contrast heading_l" style="margin-bottom:8px;">Order {{ order.name }}</h1>
+        <p class="body-text--contrast">Placed on {{ order.created_at | date: '%B %e, %Y at %I:%M %p' }}</p>
+        <p class="body-text--contrast">{{ order.financial_status_label }} / {{ order.fulfillment_status_label }}</p>
+      </div>
+      <a href="{{ routes.account_url }}" class="button outlined-button button--contrast">Back to account</a>
+    </div>
+
+    <table style="width:100%; border-collapse:collapse; margin-bottom:24px;">
+      <thead>
+        <tr>
+          <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Product</th>
+          <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">SKU</th>
+          <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Price</th>
+          <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Qty</th>
+          <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for line_item in order.line_items -%}
+          <tr>
+            <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">
+              <a href="{{ line_item.url }}">{{ line_item.title }}</a>
+            </td>
+            <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ line_item.sku }}</td>
+            <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ line_item.final_price | money }}</td>
+            <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ line_item.quantity }}</td>
+            <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ line_item.final_line_price | money }}</td>
+          </tr>
+        {%- endfor -%}
+      </tbody>
+    </table>
+
+    <div style="max-width:360px; margin-left:auto;">
+      <p style="display:flex; justify-content:space-between;"><span>Subtotal</span><span>{{ order.line_items_subtotal_price | money }}</span></p>
+      {%- for discount in order.discounts -%}
+        <p style="display:flex; justify-content:space-between;"><span>Discount ({{ discount.code }})</span><span>-{{ discount.savings | money }}</span></p>
+      {%- endfor -%}
+      {%- for shipping_method in order.shipping_methods -%}
+        <p style="display:flex; justify-content:space-between;"><span>Shipping ({{ shipping_method.title }})</span><span>{{ shipping_method.price | money }}</span></p>
+      {%- endfor -%}
+      {%- for tax_line in order.tax_lines -%}
+        <p style="display:flex; justify-content:space-between;"><span>Tax ({{ tax_line.title }})</span><span>{{ tax_line.price | money }}</span></p>
+      {%- endfor -%}
+      <p style="display:flex; justify-content:space-between; font-weight:700; border-top:1px solid #e5e5e5; padding-top:10px; margin-top:10px;"><span>Total</span><span>{{ order.total_price | money }}</span></p>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:24px; margin-top:32px;">
+      <div>
+        <h2 class="heading--contrast" style="margin-bottom:8px;">Billing address</h2>
+        <div class="body-text--contrast">{{ order.billing_address | format_address }}</div>
+      </div>
+      <div>
+        <h2 class="heading--contrast" style="margin-bottom:8px;">Shipping address</h2>
+        <div class="body-text--contrast">{{ order.shipping_address | format_address }}</div>
+      </div>
+    </div>
+  </div>
+</div>

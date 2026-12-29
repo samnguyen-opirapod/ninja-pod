@@ -1,0 +1,44 @@
+
+<link href="{{ 'content-fonts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-rich-text.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+    --padding-top: 40px;
+    --padding-bottom: 0px;
+    --text-alignment: flex-start;
+  
+    
+    
+      background-color: rgb(var(--layout-background-color));
+      color: rgb(var(--layout-text-color));
+    }
+
+    @media screen and (max-width: 920px) {
+      #shopify-section-{{ section.id }} {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+      }
+    }
+</style>
+
+<div id="" class="rich-text rich-text--compact ordinal-section ordinal-section--compact section-padding--compact  page-width  page-width--1400 color-default ">
+    <div class="rich-text__wrapper rich-text__wrapper--wide buttons-zoom flex-start" style="text-align: start;"><h1  class="content-heading  content-heading--contrast heading_xl">Contact Us</h1></div>
+</div>
+
+
+
+
+{% schema %}
+{
+  "name": "Contact header",
+  "tag": "section",
+  "class": "rich-text",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Contact header"
+    }
+  ]
+}
+{% endschema %}

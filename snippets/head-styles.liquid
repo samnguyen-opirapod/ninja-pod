@@ -1,0 +1,447 @@
+<style id="npod-head-styles">
+#shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+
+/* --- */
+
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("{{ 'inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'inter_n4.af8052d517e0c9ffac7b814872cecc27ae1fa132.woff' | asset_url }}") format("woff");
+}
+
+      
+      
+      
+      @font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("{{ 'inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'inter_n7.6dab87426f6b8813070abd79972ceaf2f8d3b012.woff' | asset_url }}") format("woff");
+}
+
+
+      :root {
+        --layout-background-color: 
+        255,
+        255,
+        255;
+        --layout-text-color: 
+        0,
+        0, 
+        0;
+        --base-button-color: 
+        255,
+        255,
+        255;
+        --accent-button-color: 
+        0,
+        0,
+        0;
+        --hover-button-color: 
+        94,
+        94,
+        94;
+        --sale-text-color: 
+        255,
+        255,
+        255;
+        --sale-background: 
+        230,
+        34,
+        63;
+        --sold-text-color: 
+        88,
+        88,
+        88;
+        --sold-background: 
+        212,
+        212,
+        212;
+        --preorder-text-color: 
+        255,
+        255,
+        255;
+        --preorder-background: 
+        0,
+        0,
+        0;
+        --popup-background-color: 
+        255,
+        255,
+        255;
+        --rating-color: 
+        255,
+        231,
+        27;
+        --error-color: 
+        219,
+        7,
+        58;
+        --success-color:
+         8,
+         139,
+         111;
+
+        --page-width: px;
+        --line-width: 1px;
+        --line-opacity: 0.2;
+        --outline-thickness: 2px;
+        --button-radius: 5px;
+        --field-radius: 5px;
+        
+          --textarea-radius: 5px;
+        
+        --images-and-section-radius: 0px;
+        --product-card-radius: 5px;
+        --other-buttons-radius: 5px;
+        --burger-button-shadow: 0.0;
+        --close-button-shadow: 0.0;
+        --animation-duration: 0.5s;
+        --transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1.0);
+        --desktop-font-scale: 0.9;
+        --mobile-font-scale: 0.8;
+
+        --cart-focal-point: center center;
+        --card-product-spacing: 0%;
+
+        --image-swatch-focal-point: center center;
+        --image-swatch-radius: 2000px;
+
+        --badge-text-1: 
+        255,
+        255,
+        255;
+        --badge-background-1: 
+        0,
+        0,
+        0;
+        --badge-text-2: 
+        255,
+        255,
+        255;
+        --badge-background-2: 
+        0,
+        103,
+        81;
+        --badge-text-3: 
+        255,
+        255,
+        255;
+        --badge-background-3: 
+        131,
+        0,
+        148;
+        --badge-text-4: 
+        255,
+        255,
+        255;
+        --badge-background-4: 
+        0,
+        118,
+        172;
+      }
+
+      .scroll-color.global-text {
+        --layout-text-color: 
+        0,
+        0, 
+        0 !important;
+        color: rgb(0,
+        0, 
+        0) !important;
+        --layout-background-color: 
+        255,
+        255, 
+        255 !important;
+      }
+     
+    
+
+/* --- */
+
+
+    :root {
+        
+          --base-font-family: Inter, sans-serif;
+          --base-font-style: normal;
+          --base-font-weight: 400;
+          --accent-font-family: Inter, sans-serif;
+          --accent-font-style: normal;
+          --accent-font-weight: 700;
+        
+
+        --base-heading-xl-font: var(--base-font-style) var(--base-font-weight) 115px/115px var(--base-font-family);
+        --base-heading-l-font: var(--base-font-style) var(--base-font-weight) 72px/86px var(--base-font-family);
+        --base-heading-m-font: var(--base-font-style) var(--base-font-weight) 43px/58px var(--base-font-family);
+        --base-heading-s-font: var(--base-font-style) var(--base-font-weight) 29px/41px var(--base-font-family);
+        --base-heading-xs-font: var(--base-font-style) var(--base-font-weight) 22px/32px var(--base-font-family);
+        --base-body-l-font: var(--base-font-style) var(--base-font-weight) 16px/25px var(--base-font-family);
+        --base-body-m-font: var(--base-font-style) var(--base-font-weight) 14px/23px var(--base-font-family);
+        --base-body-s-font: var(--base-font-style) var(--base-font-weight) 13px/22px var(--base-font-family);
+        --base-label-font: var(--base-font-style) var(--base-font-weight) 12px/16px var(--base-font-family);
+
+        --accent-heading-xl-font: var(--accent-font-style) var(--accent-font-weight) 115px/115px var(--accent-font-family);
+        --accent-heading-l-font: var(--accent-font-style) var(--accent-font-weight) 72px/86px var(--accent-font-family);
+        --accent-heading-m-font: var(--accent-font-style) var(--accent-font-weight) 43px/58px var(--accent-font-family);
+        --accent-heading-s-font: var(--accent-font-style) var(--accent-font-weight) 29px/41px var(--accent-font-family);
+        --accent-heading-xs-font: var(--accent-font-style) var(--accent-font-weight) 22px/32px var(--accent-font-family);
+        --accent-body-l-font: var(--accent-font-style) var(--accent-font-weight) 16px/25px var(--accent-font-family);
+        --accent-body-m-font: var(--accent-font-style) var(--accent-font-weight) 14px/23px var(--accent-font-family);
+        --accent-body-s-font: var(--accent-font-style) var(--accent-font-weight) 13px/22px var(--accent-font-family);
+        --accent-label-font: var(--accent-font-style) var(--accent-font-weight) 12px/16px var(--accent-font-family);
+    }
+
+    .rating-star {
+        --font-size: 1.7;
+    }
+
+    .shopify-challenge__message {
+        line-height: 32px;
+        font-size: 22px;
+    }
+
+    .heading_xl {
+        line-height: 115px !important;
+        font-size: 115px !important;
+        letter-spacing: -0.02em;
+        text-transform: none !important;
+    }
+    .heading_xl_uppercase {
+        line-height: 115px !important;
+        font-size: 115px !important;
+        letter-spacing: -0.02em !important;
+        text-transform: uppercase !important;
+    }
+    .heading_l {
+        line-height: 86px !important;
+        font-size: 72px !important;
+        letter-spacing: -0.02em !important;
+        text-transform: none !important;
+    }
+    .heading_l_uppercase {
+        line-height: 86px !important;
+        font-size: 72px !important;
+        letter-spacing: -0.02em !important;
+        text-transform: uppercase !important;
+    }
+    .heading_m {
+        line-height: 58px !important;
+        font-size: 43px !important;
+        letter-spacing: -0.01em !important;
+        text-transform: none !important;
+    }
+    .heading_m_uppercase {
+        line-height: 58px !important;
+        font-size: 43px !important;
+        letter-spacing: -0.01em !important;
+        text-transform: uppercase !important;
+    }
+    .heading_s {
+        line-height: 41px !important;
+        font-size: 29px !important;
+        text-transform: none !important;
+        letter-spacing: normal !important;
+    }
+    .heading_s_uppercase {
+        line-height: 41px !important;
+        font-size: 29px !important;
+        text-transform: uppercase !important;
+        letter-spacing: normal !important;
+    }
+    .heading_xs {
+        line-height: 32px !important;
+        font-size: 22px !important;
+        text-transform: none !important;
+        letter-spacing: normal !important;
+    }
+    .heading_xs_uppercase {
+        line-height: 32px !important;
+        font-size: 22px !important;
+        text-transform: uppercase !important;
+        letter-spacing: normal !important;
+    }
+    .body_l {
+        line-height: 25px !important;
+        font-size: 16px !important;
+        text-transform: none !important;
+        letter-spacing: normal !important;
+    }
+    .body_l_uppercase {
+        line-height: 25px !important;
+        font-size: 16px !important;
+        letter-spacing: 0.02em !important;
+        text-transform: uppercase !important;
+    }
+    .body_m {
+        line-height: 23px !important;
+        font-size: 14px !important;
+        text-transform: none !important;
+        letter-spacing: normal !important;
+    }
+    .body_m_uppercase {
+        line-height: 23px !important;
+        font-size: 14px !important;
+        letter-spacing: 0.02em !important;
+        text-transform: uppercase !important;
+    }
+    .body_s {
+        line-height: 22px !important;
+        font-size: 13px !important;
+        text-transform: none !important;
+        letter-spacing: normal !important;
+    }
+    .body_s_uppercase {
+        line-height: 22px !important;
+        font-size: 13px !important;
+        letter-spacing: 0.02em !important;
+        text-transform: uppercase !important;
+    }
+    .label_font {
+        line-height: 16px !important;
+        font-size: 12px !important;
+        text-transform: none !important;
+        letter-spacing: normal !important;
+    }
+    .label_font_uppercase {
+        line-height: 16px !important;
+        font-size: 12px !important;
+        letter-spacing: 0.02em !important;
+        text-transform: uppercase !important;
+    }
+
+    @media screen and (max-width: 1440px) {
+        .heading_xl, .heading_xl_uppercase {
+          line-height: 86px !important;
+          font-size: 72px !important;
+        }
+    }
+
+    @media screen and (min-width: 1200px) {
+        .page-width .heading_xl, .page-width .heading_xl_uppercase {
+          line-height: 86px !important;
+          font-size: 72px !important;
+        }
+    }
+
+    @media screen and (max-width: 1024px) {
+        .heading_xl, .heading_l,
+        .heading_xl_uppercase, .heading_l_uppercase {
+          line-height: 58px !important;
+          font-size: 43px !important;
+          letter-spacing: -0.01em !important;
+        }
+    }
+    
+    @media screen and (max-width: 920px) {
+        .product .rating-star {
+          --font-size: 1.7;
+        }
+        .shopify-challenge__message {
+          line-height: 29px;
+          font-size: 19px;
+        }
+        .heading_xl, .heading_l, .heading_m {
+          line-height: 51px !important;
+          font-size: 38px !important;
+          letter-spacing: -0.01em !important;
+          text-transform: none !important;
+        }
+        .heading_xl_uppercase, .heading_l_uppercase, .heading_m_uppercase {
+          line-height: 51px !important;
+          font-size: 38px !important;
+          letter-spacing: -0.01em !important;
+        }
+        .heading_s, .heading_s_uppercase {
+          line-height: 37px !important;
+          font-size: 26px !important;
+        }
+        .heading_xs, .heading_xs_uppercase {
+          line-height: 29px !important;
+          font-size: 19px !important;
+        }
+        .body_l, .body_l_uppercase {
+          line-height: 22px !important;
+          font-size: 14px !important;
+        }
+        .body_m, .body_m_uppercase {
+          line-height: 21px !important;
+          font-size: 13px !important;
+        }
+        .body_s, .body_s_uppercase {
+          line-height: 19px !important;
+          font-size: 12px !important;
+        }
+        .label_font, .label_font_uppercase {
+          line-height: 16px !important;
+          font-size: 12px !important;
+        }
+        :root {
+          --base-heading-xl-font: var(--base-font-style) var(--base-font-weight) 38px/51px var(--base-font-family);
+          --base-heading-l-font: var(--base-font-style) var(--base-font-weight) 38px/51px var(--base-font-family);
+          --base-heading-m-font: var(--base-font-style) var(--base-font-weight) 38px/51px var(--base-font-family);
+          --base-heading-s-font: var(--base-font-style) var(--base-font-weight) 26px/37px var(--base-font-family);
+          --base-heading-xs-font: var(--base-font-style) var(--base-font-weight) 19px/29px var(--base-font-family);
+          --base-body-l-font: var(--base-font-style) var(--base-font-weight) 14px/22px var(--base-font-family);
+          --base-body-m-font: var(--base-font-style) var(--base-font-weight) 13px/21px var(--base-font-family);
+          --base-body-s-font: var(--base-font-style) var(--base-font-weight) 12px/19px var(--base-font-family);
+          --base-label-font: var(--base-font-style) var(--base-font-weight) 12px/16px var(--base-font-family);
+
+          --accent-heading-xl-font: var(--accent-font-style) var(--accent-font-weight) 38px/51px var(--accent-font-family);
+          --accent-heading-l-font: var(--accent-font-style) var(--accent-font-weight) 38px/51px var(--accent-font-family);
+          --accent-heading-m-font: var(--accent-font-style) var(--accent-font-weight) 38px/51px var(--accent-font-family);
+          --accent-heading-s-font: var(--accent-font-style) var(--accent-font-weight) 26px/37px var(--accent-font-family);
+          --accent-heading-xs-font: var(--accent-font-style) var(--accent-font-weight) 19px/29px var(--accent-font-family);
+          --accent-body-l-font: var(--accent-font-style) var(--accent-font-weight) 14px/22px var(--accent-font-family);
+          --accent-body-m-font: var(--accent-font-style) var(--accent-font-weight) 13px/21px var(--accent-font-family);
+          --accent-body-s-font: var(--accent-font-style) var(--accent-font-weight) 12px/19px var(--accent-font-family);
+          --accent-label-font: var(--accent-font-style) var(--accent-font-weight) 12px/16px var(--accent-font-family);
+        }
+    }
+    
+    @media screen and (max-width: 768px) {
+        .heading_xl, .heading_l, .heading_m,
+        .heading_xl_uppercase, .heading_l_uppercase, .heading_m_uppercase {
+          line-height: 37px !important;
+          font-size: 26px !important;
+          letter-spacing: normal !important;
+        }
+    }
+
+    
+
+
+/* Ninja POD shell guard */
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+</style>

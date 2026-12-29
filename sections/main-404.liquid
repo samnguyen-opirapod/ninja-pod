@@ -1,0 +1,38 @@
+<style data-shopify>
+#shopify-section-{{ section.id }} {
+  --padding-top: 60px;
+  --padding-bottom: 80px;
+}
+@media screen and (max-width: 920px) {
+  #shopify-section-{{ section.id }} {
+    --padding-top: 40px;
+    --padding-bottom: 60px;
+  }
+}
+</style>
+
+<div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+  <div class="page page--compact page--wide center" style="text-align:center; max-width: 720px; margin: 0 auto;">
+    <p class="body-text--contrast" style="margin-bottom: 8px; letter-spacing: 0.08em; text-transform: uppercase;">404</p>
+    <h1 class="heading--contrast heading_l" style="margin-bottom: 16px;">Page not found</h1>
+    <p class="body-text--contrast" style="margin-bottom: 28px;">The page you were looking for does not exist. Check the URL or head back to continue shopping.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="/collections" class="button solid-button button--contrast">Shop products</a>
+      <a href="/" class="button outlined-button button--contrast">Go home</a>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "404",
+  "tag": "section",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "404"
+    }
+  ]
+}
+{% endschema %}

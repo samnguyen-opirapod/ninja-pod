@@ -1,0 +1,774 @@
+<link href="{{ 'section-announcement-bar.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+    <link href="{{ 'slideshow-with-media.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+    <link href="{{ 'component-slider.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+      <style data-shopify>
+        #shopify-section-{{ section.id }} {
+          --top-and-bottom-paddings: 8px;
+          --image-ratio: original;
+          --image-width: 24px;
+          position: relative;
+          z-index: 2;
+          
+          
+          --layout-text-color:
+            255,
+            255, 
+            255;
+          --layout-background-color:
+            0,
+            0, 
+            0;
+          
+          background-color: rgb(var(--layout-background-color)); 
+        }
+      </style>
+<style>
+  .grt-header-top-block {
+    display: flex;
+    align-items: center;
+  }
+
+  .top-header-block {
+    width: min-content;
+    flex-shrink: 0;
+    margin-right: 16px;
+  }
+
+  .top-header-announcement {
+    margin-left: auto;
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .top-header-announcement .announcement-bar,
+  .top-header-announcement .slider__viewport,
+  .top-header-announcement .text-blocks,
+  .top-header-announcement .slideshow__slide {
+    width: auto;
+    justify-content: flex-end;
+  }
+
+  .top-header-announcement .text-block__content,
+  .top-header-announcement .richtext {
+    text-align: right;
+  }
+
+  #shopify-section-{{ section.id }} .slideshow__controls,
+  #shopify-section-{{ section.id }} .slideshow__controls--wide,
+  #shopify-section-{{ section.id }} .slideshow__controls-button,
+  #shopify-section-{{ section.id }} .slideshow__controls--prev,
+  #shopify-section-{{ section.id }} .slideshow__controls--next {
+    display: none !important;
+  }
+
+  /* Prevent this banner from creating horizontal page scroll */
+#shopify-section-{{ section.id }} {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+#shopify-section-{{ section.id }} .page-width {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#shopify-section-{{ section.id }} .grt-header-top-block {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+#shopify-section-{{ section.id }} .top-header-block {
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  flex: 0 1 auto;
+  overflow: hidden;
+}
+
+#shopify-section-{{ section.id }} .top-header-announcement {
+  max-width: 100%;
+  min-width: 0;
+  flex: 1 1 0;
+  overflow: hidden;
+}
+
+#shopify-section-{{ section.id }} .top-header-announcement .announcement-bar,
+#shopify-section-{{ section.id }} .top-header-announcement .slider__viewport,
+#shopify-section-{{ section.id }} .top-header-announcement .text-blocks,
+#shopify-section-{{ section.id }} .top-header-announcement .slideshow__slide {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+#shopify-section-{{ section.id }} .top-header-announcement .text-block__content,
+#shopify-section-{{ section.id }} .top-header-announcement .richtext,
+#shopify-section-{{ section.id }} .top-header-announcement .richtext p,
+#shopify-section-{{ section.id }} .top-header-announcement .richtext a {
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 749px) {
+  #shopify-section-{{ section.id }} .grt-header-top-block {
+    display: block;
+  }
+
+  #shopify-section-{{ section.id }} .top-header-block {
+    width: 100%;
+    max-width: 100%;
+    margin-right: 0;
+  }
+
+@media screen and (max-width: 749px) {
+  #shopify-section-{{ section.id }} .grt-header-top-block {
+    flex-wrap: wrap;
+    overflow-x: hidden;
+  }
+
+  #shopify-section-{{ section.id }} .top-header-block {
+    width: 100%;
+    max-width: 100%;
+    flex: 1 1 100%;
+    margin-right: 0;
+    overflow: hidden;
+  }
+
+  #shopify-section-{{ section.id }} .top-header-announcement {
+    width: 100%;
+    max-width: 100%;
+    flex: 1 1 100%;
+    margin-left: 0;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  #shopify-section-{{ section.id }} .top-header-announcement .text-block__content,
+  #shopify-section-{{ section.id }} .top-header-announcement .richtext,
+  #shopify-section-{{ section.id }} .top-header-announcement .richtext p,
+  #shopify-section-{{ section.id }} .top-header-announcement .richtext a {
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+/* Keep the support email fully readable on narrow (390px) viewports. */
+@media screen and (max-width: 480px) {
+  #shopify-section-{{ section.id }} .top-header-announcement,
+  #shopify-section-{{ section.id }} .top-header-announcement .text-block__content,
+  #shopify-section-{{ section.id }} .top-header-announcement .richtext,
+  #shopify-section-{{ section.id }} .top-header-announcement .richtext p,
+  #shopify-section-{{ section.id }} .top-header-announcement .richtext a {
+    max-width: 100%;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    font-size: 11px;
+    line-height: 1.4;
+    padding: 0 8px;
+  }
+}
+</style>
+
+    <div class="page-width  page-width--1400 section-padding--compact">
+      <div class="grt-header-top-block">
+        <div class="top-header-block">
+          <style>
+.hover-content-block{padding: 12px; gap: 18px; grid-template-columns: auto 200px; border-bottom: solid 8px #0ecf85; position:absolute; top:100%; display:none; background-color: #fff; width: 650px; box-shadow: 5px 10px 18px rgba(0, 0, 0, 0.4);}
+.hover-content{padding: 16px; padding-right: 0; font-family:var(--base-font-family);}
+.hover-content h4,.hover-content p{font-size:13px; margin-bottom: 12px; line-height:1.2em;}
+.hover-content .ninjapatch-lnk{font-size:14px;}
+@media(min-width:768px){
+ .announcement-bar__sitebuttonsLink:not(.active):hover .hover-content-block{display:grid; left:0; min-width:300px;} 
+}
+.patches-width{width:200px; height:158px;}
+</style>
+            <div class="announcement-bar__sitebuttons">
+              
+
+                  <style>
+                    .area--search {
+                      display: block !important;
+                      /* showSearchIcon_mobile_1
+                      showPhoneIcon_mobile_1 */
+                    }
+                  </style>
+                
+
+                
+
+                
+
+                
+
+                
+                  <div class="announcement-bar__sitebuttonsLink">
+                      {% if section.settings.show_tab_1 %}<a href="{{ section.settings.tab_1_url }}" class=" " tab="1">{% if section.settings.tab_1_logo != blank %}<img src="{{ section.settings.tab_1_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_1_label | escape }}">{% elsif section.settings.tab_1_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_1_label | escape }}</span>{% else %}
+                        <img src="{{ 'Ninja_Transfers_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
+                        <img src="{{ 'Ninja_Transfers_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
+                      {% endif %}</a>{% endif %}
+
+                    
+                      <!-- hover content -->
+                      <div class="container--large hover-content-block one_hover">
+                          <div class="onetab-content-block hoverData hover-content" data="files/ninja_transfers_1.png">
+  <div class="onetab-content">
+    <h4>High Quality Transfers Delivered Faster</h4>
+    <p>Buy DTF transfers and apply to anything. No Setup, Art Fees or Minimums - Fast Shipping - Satisfaction Guaranteed.</p>
+    <div class="mrg16">
+      <a href="https://ninjatransfers.com/" class="ninjapatch-lnk" style="color:#0180c2;"><strong>Shop Ninja Transfers
+        <span aria-hidden="true" class="button__icon">→</span></strong>
+      </a>
+    </div>
+  </div>
+</div>
+
+  <div class="patches-width" style="background:url('{{ 'ninja_transfers_1.png' | asset_url }}') no-repeat center center; background-size:100%;"></div>
+
+
+                        
+                      </div>
+                      <!-- ./hover content -->
+                      <style>
+                        .tab-content h4{font-weight:bold;}
+                        .tab-content h4,.tab-content p{font-size:calc(16px / 16 * var(--base-body-primary-size) + 0px);}
+                        .tab-content-block .ninjapatch-lnk{color:#0180c2;}
+                        .hover-content-block.one_hover{border-bottom-color:#0180c2;}
+                      </style>
+                      
+                  </div>
+                
+
+                
+                  <div class="announcement-bar__sitebuttonsLink">
+                    {% if section.settings.show_tab_2 %}<a href="{{ section.settings.tab_2_url }}" class=" " tab="2">{% if section.settings.tab_2_logo != blank %}<img src="{{ section.settings.tab_2_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_2_label | escape }}">{% elsif section.settings.tab_2_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_2_label | escape }}</span>{% else %}
+                      <img src="{{ 'Ninja_Blanks_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
+                      <img src="{{ 'Ninja_Blanks_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
+                    {% endif %}</a>{% endif %}
+
+                    
+                      <!-- hover content -->
+                      <div class="container--large hover-content-block two_hover">
+                        
+                          <div class="twotab-content-block hoverData hover-content" data="files/Ninja_Printhouse_1.png">
+  <div class="twotab-content">
+    <h4>Can&#39;t Meet Your Deadline? Ninja Can</h4>
+    <p>Blindshipped Custom Apparel. No Art or Setup Fees. Rush Shipping as quick as 2 days.</p>
+    <div class="mrg16">
+      <a href="https://www.ninjaprinthouse.com/" class="ninjapatch-lnk" style="color:#f27708;"><strong>Start Your Custom Order
+        <span aria-hidden="true" class="button__icon">→</span></strong>
+      </a>
+    </div>
+  </div>
+</div>
+
+  <div class="patches-width" style="background:url('{{ 'Ninja_Printhouse_1.png' | asset_url }}') no-repeat center center; background-size:100%;"></div>
+
+
+                        
+                      </div>
+                      <!-- ./hover content -->
+                      <style>
+                        .tab-content h4{font-weight:bold;}
+                        .tab-content-block .ninjapatch-lnk{color:#fba500;}
+                        .hover-content-block.two_hover{border-bottom-color:#fba500; grid-template-columns: auto; padding:0; width:800px;}
+                      </style>
+                    
+                  </div>
+                
+
+                
+                  
+                    <div class="announcement-bar__sitebuttonsLink">
+                      {% if section.settings.show_tab_3 %}<a href="{{ section.settings.tab_3_url }}" class=" " tab="3">{% if section.settings.tab_3_logo != blank %}<img src="{{ section.settings.tab_3_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_3_label | escape }}">{% elsif section.settings.tab_3_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_3_label | escape }}</span>{% else %}
+                        <img src="{{ 'Ninja_Patches_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
+                        <img src="{{ 'Ninja_Patches_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
+                      {% endif %}</a>{% endif %}
+
+                      
+                      <!-- hover content -->
+                      <div class="container--large hover-content-block third_hover">
+                          <div class="thirdtab-content-block hoverData hover-content" data="files/patches_thumbnail_1.png">
+  <div class="thirdtab-content">
+    <h4>Custom Patches Made Easy</h4>
+    <p>Apply with a heatpress, free fast shipping, no setup or art fees.</p>
+    <div class="mrg16">
+      <a href="https://ninjapatches.com/" class="ninjapatch-lnk" style="color:#0ecf85;"><strong>Shop Ninja Patches
+        <span aria-hidden="true" class="button__icon">→</span></strong>
+      </a>
+    </div>
+  </div>
+</div>
+
+  <div class="patches-width" style="background:url('{{ 'patches_thumbnail_1.png' | asset_url }}') no-repeat center center; background-size:100%;"></div>
+
+
+                      </div>
+                      <!-- ./hover content -->
+                      <style>
+                        .tab-content h4{font-weight:bold;}
+                        .tab-content-block .ninjapatch-lnk{color:#0ecf85;}
+                        .hover-content-block.third_hover{border-bottom-color:#0ecf85;}
+                      </style>
+                      
+                    </div>
+                  
+                
+
+                
+                  
+                    <div class="announcement-bar__sitebuttonsLink">
+                      {% if section.settings.show_tab_4 %}<a href="{{ section.settings.tab_4_url }}" class=" " tab="4">{% if section.settings.tab_4_logo != blank %}<img src="{{ section.settings.tab_4_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_4_label | escape }}">{% elsif section.settings.tab_4_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_4_label | escape }}</span>{% else %}
+                        <img src="{{ 'Ninja_Printhouse_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
+                        <img src="{{ 'Ninja_Printhouse_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
+                      {% endif %}</a>{% endif %}
+                      
+                      
+                      <!-- hover content -->
+                      <div class="container--large hover-content-block four_hover">
+                          <div class="fourtab-content-block hoverData hover-content" data="files/Ninja_Printhouse_1.png">
+  <div class="fourtab-content">
+    <h4>Can&#39;t Meet Your Deadline? Ninja Can</h4>
+    <p>Blindshipped Custom Apparel. No Art or Setup Fees. Rush Shipping as quick as 2 days.</p>
+    <div class="mrg16">
+      <a href="https://www.ninjaprinthouse.com/" class="ninjapatch-lnk" style="color:#f27708;"><strong>Start Your Custom Order
+        <span aria-hidden="true" class="button__icon">→</span></strong>
+      </a>
+    </div>
+  </div>
+</div>
+
+  <div class="patches-width" style="background:url('{{ 'Ninja_Printhouse_1.png' | asset_url }}') no-repeat center center; background-size:100%;"></div>
+
+
+                      </div>
+                      <!-- ./hover content -->
+                      <style>
+                        .tab-content h4{font-weight:bold;}
+                        .tab-content h4,.tab-content p{font-size:calc(16px / 16 * var(--base-body-primary-size) + 0px);}
+                        .tab-content-block .ninjapatch-lnk{color:#f27708;}
+                        .hover-content-block.four_hover{border-bottom-color:#f27708;}
+                      </style>
+                      
+                    </div>
+                  
+                
+                
+                
+                  
+                    <div class="announcement-bar__sitebuttonsLink  active">
+                      {% if section.settings.show_tab_5 %}<a href="{{ section.settings.tab_5_url }}" class=" active  _pageload " tab="6">{% if section.settings.tab_5_logo != blank %}<img src="{{ section.settings.tab_5_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_5_label | escape }}">{% elsif section.settings.tab_5_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_5_label | escape }}</span>{% else %}
+                        <img src="{{ 'Ninja_POD_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
+                        <img src="{{ 'Ninja_POD_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
+                      {% endif %}</a>{% endif %}
+
+                      
+                      <!-- hover content -->
+                      <div class="container--large hover-content-block six_hover">
+                          <div class="sixtab-content-block hoverData hover-content" data="">
+  <div class="sixtab-content">
+    <h4></h4>
+    <p></p>
+    <div class="mrg16">
+      <a href="/" class="ninjapatch-lnk" style="color:#db073a;"><strong>
+        <span aria-hidden="true" class="button__icon">→</span></strong>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+                      </div>
+                      <!-- ./hover content -->
+                        
+                      <style>
+                        .tab-content h4{font-weight:bold;}
+                        .tab-content h4,.tab-content p{font-size:calc(16px / 16 * var(--base-body-primary-size) + 0px);}
+                        .tab-content-block .ninjapatch-lnk{color:#db073a;}
+                        .hover-content-block.six_hover{border-bottom-color:#db073a;}
+                      </style>
+                      
+                    </div>
+                  
+                
+              
+            </div>
+
+            <style>
+              @media (min-width: 767px) {
+                .announcement-bar.twocoloum {
+                    /*grid-template-columns: 87% 13%;*/
+                  grid-template-columns: 100%;
+                }
+              }
+              .announcement-bar__sitebuttons {
+                display: flex;
+                align-items: center;
+                gap: 0px;
+                margin-right: 10px;
+              }
+              .announcement-bar__sitebuttonsLink {
+                display: grid;
+                min-height: 42px;
+                align-items: center;
+                position: relative;
+                border-right: 1px solid #8080809c;
+              }
+              .announcement-bar__sitebuttonsLink > a{display:grid; padding: 3px 12px;}
+              .announcement-bar__sitebuttonsLink::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                bottom: 0px;
+                width: 100%;
+                height: calc(100% + 7px);
+                background-color: transparent;
+                z-index: 0;
+                transition: 0.2s all ease-in-out;
+              }
+              .announcement-bar__sitebuttonsLink:nth-last-child(1) {
+                border-right-color: transparent;
+              }
+              .announcement-bar__sitebuttonsLink img {
+                position: relative;
+                z-index: 1;
+                image-rendering: pixelated;
+                height: 30px;
+              }
+              @media (max-width: 600px) {
+                announcement-bar .container--large {
+                  padding-left: 12px;
+                  padding-right: 12px;
+                }
+                .announcement-bar__sitebuttons {
+                  width: calc(100% + 1px);
+                  margin-right: 0;
+                }
+                .announcement-bar__sitebuttonsLink {width: calc(33.333333% - 0px);}
+                .announcement-bar__sitebuttonsLink img {margin: auto;}
+                .announcement-bar__sitebuttonsLink > a{padding:3px 4px}
+                .top-header-block{width: 100%; margin-right: 0px; flex-grow: 1;}
+              }
+              @media (max-width: 512px) {
+                .announcement-bar__sitebuttonsLink img {
+                  image-rendering: pixelated;
+                  height: 28px;
+                }
+              }
+              @media (max-width: 460px) {
+                .announcement-bar__sitebuttonsLink {
+                  padding: 3px 5px;
+                }
+                .announcement-bar__sitebuttonsLink img {
+                  height: 21px;
+                }
+              }
+              .announcement-bar__sitebuttonsLink .announcement-bar__sitebuttonsImg_active {
+                display: none;
+              }
+              .announcement-bar__sitebuttonsLink:hover::after {
+                /*background-color: #646464d1;*/
+              }
+              .announcement-bar__sitebuttonsLink.active .announcement-bar__sitebuttonsImg_inactive,.announcement-bar__sitebuttonsLink:hover .announcement-bar__sitebuttonsImg_inactive {
+                display: none;
+              }
+              .announcement-bar__sitebuttonsLink.active .announcement-bar__sitebuttonsImg_active,.announcement-bar__sitebuttonsLink:hover .announcement-bar__sitebuttonsImg_active {
+                display: block;
+              }
+              .announcement-bar__sitebuttonsLink.active::after,.announcement-bar__sitebuttonsLink:hover::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                bottom: -6px;
+                width: 100%;
+                height: calc(100% + 7px);
+                background-color: #fff;
+                z-index: 0;
+              }
+              @media (max-width: 500px) {
+                announcement-bar .container--large {
+                  padding-left: 0;
+                  padding-right: 0;
+                }
+              }
+            </style>
+          
+
+
+
+
+  
+
+      <div class="container--large_forhover" style="display: none;">
+        <div class="hoverData"></div>
+      </div><style>
+        #shopify-section-{{ section.id }} {
+          position: relative;
+        }
+        .container--large_forhover {
+          margin: 0 auto;
+          width: 100%;
+          max-width: var(--theme-max-width);
+          padding-left: var(--gutter-container);
+          padding-right: var(--gutter-container);
+          position: absolute;
+          left: 50%;
+          top: calc(100% - 5px);
+          height: auto;
+          z-index: 9999;
+          transform: translateX(-50%);
+        }
+        .container--large_forhover .hoverData {
+          margin-left: 7.3rem;;
+          background-color: #fff;
+          max-width: 1000px;
+          box-shadow: 5px 10px 18px rgba(0,0,0,0.4);
+        }
+        @media (max-width: 1023px) {
+          .container--large_forhover .hoverData {
+            display: none;
+          }
+        }
+      </style>
+    
+  
+
+  
+  
+
+
+  <script>
+        
+          $(document).ready(function () {
+            console.log($(`.two_hover`),".two_hover .hoverData")
+            $.get("/?view=blanks_nav", function ( res ) {
+              if (res && !/<html[\s>]/i.test(res)) { $(`.two_hover`).html( res ); }
+            });
+          });
+
+          $( `.announcement-bar__sitebuttonsLink:not(._pageload)[tab="2"], .container--large_forhover` ).hover(function(){
+            $( `.container--large_forhover` ).show();
+              $(".announcement-bar__sitebuttonsLink:not(._pageload)[tab='2']").addClass("active")
+            // $(this).css("background-color", "yellow");
+          }, function(){
+            // $(this).css("background-color", "pink");
+              $(".announcement-bar__sitebuttonsLink:not(._pageload)[tab='2']").removeClass("active")
+            $( `.container--large_forhover` ).hide();
+          });
+        </script>
+
+
+        </div>
+        <!-- Announcement section -->
+        <div class="top-header-announcement">
+          <slideshow-component id="GalleryViewer-{{ section.id }}" class="slider announcement-bar slider-container-js announcement-bar--compact  color-custom no-default-color">
+           <div class="slider__viewport announcement-bar__slider ">
+                <div class="text-blocks slideshow__slider animation-fade sophisticated page-width  page-width--1400"id="Slider-Gallery-{{ section.id }}" data-count="1"
+                    data-count-mobile="1" data-autoplay="5000.0">
+                        <div class="slideshow__slide text-block slider__grid-item current card-js" id="f767f12a-907c-4834-bb1b-9810f9fec898" >
+                            
+                            
+                            <div class="text-block__content slideshow__content-js text-block__content--contrast body_m text-block__content--center">
+                                 
+                                <div class="richtext text-block__item  text-block__item--desktop "><p>Have a question? Email us at <a href="mailto:support@ninjaprintondemand.com" title="mailto:support@ninjaprintondemand.com"><strong>support@ninjaprintondemand.com</strong></a></p></div>
+                                
+                                 
+                                <div class="richtext text-block__item text-block__item--mobile"><p>Have a question? Email us at <a href="mailto:support@ninjaprintondemand.com" title="mailto:support@ninjaprintondemand.com"><strong>support@ninjaprintondemand.com</strong></a></p></div>
+                                
+                            </div>
+                            
+                        </div>
+                    
+</div>
+                
+            </div>
+            
+                <div class="slideshow__controls slideshow__controls--wide"><button class="slideshow__controls--prev slideshow__controls-button  " aria-label="Previous slide">
+                        <span class="slideshow__controls-icon slideshow__controls-icon--short">
+                            
+                                
+<svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0.00134649 4.58082L4.42051 9L5.30469 8.11667L1.76885 4.58082L5.30469 1.04499L4.42051 0.161658L0.00134649 4.58082Z"/>
+        </svg>
+                            
+                        </span>
+                    </button>
+                    <button class="slideshow__controls--next slideshow__controls-button  " aria-label="Previous slide">
+                        <span class="slideshow__controls-icon slideshow__controls-icon--short">
+                            
+                                
+<svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.30334 4.58082L0.884175 9L0 8.11667L3.53584 4.58082L0 1.04499L0.884175 0.161658L5.30334 4.58082Z"/>
+        </svg>
+                            
+                        </span>
+                    </button>
+                </div>
+            
+          </slideshow-component>
+        </div>
+        <!-- ./Announcement section -->
+    </div>
+    </div>
+  
+    
+      <div class="announcement__thinBg">&nbsp;</div>
+      <style>
+        .announcement__thinBg {
+          height: 5px; background:#FE394C;
+          margin-bottom: -1px;
+        }
+        @media (max-width: 600px) {
+          .announcement__thinBg {
+            margin-bottom: -2px;
+          }
+        }
+      </style>
+
+{% schema %}
+{
+  "name": "Announcement bar",
+  "tag": "div",
+  "class": "announcement-bar-section",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#db073a"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tab_1",
+      "label": "Show Tab 1 (Transfers)",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tab_1_url",
+      "label": "Tab 1 (Transfers) URL",
+      "default": "https://ninjatransfers.com/"
+    },
+    {
+      "type": "text",
+      "id": "tab_1_label",
+      "label": "Tab 1 (Transfers) custom label"
+    },
+    {
+      "type": "image_picker",
+      "id": "tab_1_logo",
+      "label": "Tab 1 (Transfers) custom logo"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tab_2",
+      "label": "Show Tab 2 (Blanks)",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tab_2_url",
+      "label": "Tab 2 (Blanks) URL",
+      "default": "https://ninjatransfers.com/collections/blank-apparel"
+    },
+    {
+      "type": "text",
+      "id": "tab_2_label",
+      "label": "Tab 2 (Blanks) custom label"
+    },
+    {
+      "type": "image_picker",
+      "id": "tab_2_logo",
+      "label": "Tab 2 (Blanks) custom logo"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tab_3",
+      "label": "Show Tab 3 (Patches)",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tab_3_url",
+      "label": "Tab 3 (Patches) URL",
+      "default": "https://ninjapatches.com/"
+    },
+    {
+      "type": "text",
+      "id": "tab_3_label",
+      "label": "Tab 3 (Patches) custom label"
+    },
+    {
+      "type": "image_picker",
+      "id": "tab_3_logo",
+      "label": "Tab 3 (Patches) custom logo"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tab_4",
+      "label": "Show Tab 4 (Printhouse)",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tab_4_url",
+      "label": "Tab 4 (Printhouse) URL",
+      "default": "https://www.ninjaprinthouse.com/"
+    },
+    {
+      "type": "text",
+      "id": "tab_4_label",
+      "label": "Tab 4 (Printhouse) custom label"
+    },
+    {
+      "type": "image_picker",
+      "id": "tab_4_logo",
+      "label": "Tab 4 (Printhouse) custom logo"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tab_5",
+      "label": "Show Tab 5 (POD)",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "tab_5_url",
+      "label": "Tab 5 (POD) URL",
+      "default": "/"
+    },
+    {
+      "type": "text",
+      "id": "tab_5_label",
+      "label": "Tab 5 (POD) custom label"
+    },
+    {
+      "type": "image_picker",
+      "id": "tab_5_logo",
+      "label": "Tab 5 (POD) custom logo"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Announcement bar"
+    }
+  ]
+}
+{% endschema %}

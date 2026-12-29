@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "show_facets": true,
+        "columns_desktop": "three_columns",
+        "image_ratio": "original"
+      }
+    }
+  },
+  "order": [
+    "banner"
+  ]
+}

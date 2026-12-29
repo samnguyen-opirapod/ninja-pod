@@ -1,0 +1,50 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="{{ canonical_url }}">
+    {%- comment -%} Use favicon filename from assets if present {%- endcomment -%}
+    <link rel="icon" type="image/webp" href="{{ 'Logo_for_Left_Side_of_Website_e9ebdcdb-66b8-4de7-ab0b-0c1ea418014b.webp' | asset_url }}">
+    <title>{{ page_title | default: shop.name }}{%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}</title>
+    {% if page_description %}
+      <meta name="description" content="{{ page_description | escape }}">
+    {% endif %}
+
+    <script src="{{ 'jquery.min.js' | asset_url }}"></script>
+    <script src="{{ 'lazyload.min.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'masonry.pkgd.min.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'global.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'menu-drawer.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'cart-notification.js' | asset_url }}" defer="defer"></script>
+
+    {{ content_for_header }}
+    {% render 'head-styles' %}
+    {{ 'accelerated-checkout-backwards-compat.css' | asset_url | stylesheet_tag }}
+    {{ 'base.css' | asset_url | stylesheet_tag }}
+    {{ 'npod-site.css' | asset_url | stylesheet_tag }}
+    {{ 'section-announcement-bar.css' | asset_url | stylesheet_tag }}
+    {% render 'head-scripts' %}
+    <script id="sections-script" data-sections="header,mobile-header" defer="defer" src="{{ 'scripts.js' | asset_url }}"></script>
+  </head>
+  <body id="body" class="body body-accent-selection contrast body--contain">
+    <div id="root-height" style="height: 100vh; height: 100dvh; width: 0; position: fixed; visibility: hidden; pointer-events: none;"></div>
+    <overlap-navigation>
+      {% sections 'top-group' %}
+      <div class="theme-content ">
+        <div class="inside-content">
+          {% sections 'header-group' %}
+          <div class="header-group"><div class="header-group__sections"></div></div>
+          <main class="main--compact contrast" id="MainContent" role="main" tabindex="-1">
+            {{ content_for_layout }}
+          </main>
+          {% sections 'footer-group' %}
+        </div>
+      </div>
+    </overlap-navigation>
+    {% render 'theme-tail' %}
+  </body>
+</html>

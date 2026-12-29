@@ -1,0 +1,60 @@
+{% comment %}
+  Renders pagination for collection/search results.
+  Accepts: paginate
+{% endcomment %}
+{%- if paginate.pages > 1 -%}
+  <link href="{{ 'component-pagination.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+  <div class="pagination-wrapper pagination-wrapper--compact">
+    <nav class="pagination" role="navigation" aria-label="{{ 'general.pagination.label' | t | default: 'Pagination' }}">
+      <ul class="pagination__list list-unstyled" role="list">
+        <li class="pagination__li pagination__li--previous">
+          {%- if paginate.previous -%}
+            <a href="{{ paginate.previous.url }}" class="pagination__item pagination__item-arrow pagination__item--prev link motion-reduce" aria-label="{{ 'general.pagination.previous' | t | default: 'Previous page' }}">
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z" fill="currentColor"/>
+              </svg>
+            </a>
+          {%- else -%}
+            <span class="pagination__item pagination__item-arrow pagination__item--prev pagination__item--disable" aria-disabled="true">
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z" fill="currentColor"/>
+              </svg>
+            </span>
+          {%- endif -%}
+        </li>
+
+        <li class="pagination__li">
+          <div class="pagination__pages">
+            {%- for part in paginate.parts -%}
+              {%- if part.is_link -%}
+                <a href="{{ part.url }}" class="pagination__item link" aria-label="{{ 'general.pagination.page' | t: number: part.title | default: part.title }}">{{ part.title }}</a>
+              {%- else -%}
+                {%- if part.title == paginate.current_page -%}
+                  <span class="pagination__item pagination__item--current" aria-current="page" aria-label="{{ 'general.pagination.page' | t: number: part.title | default: part.title }}">{{ part.title }}</span>
+                {%- else -%}
+                  <span class="pagination__item pagination__item--dots">{{ part.title }}</span>
+                {%- endif -%}
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        </li>
+
+        <li class="pagination__li pagination__li--next">
+          {%- if paginate.next -%}
+            <a href="{{ paginate.next.url }}" class="pagination__item pagination__item-arrow pagination__item--next link motion-reduce" aria-label="{{ 'general.pagination.next' | t | default: 'Next page' }}">
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="m8.59 16.59 1.41 1.41 6-6-6-6-1.41 1.41L13.17 12z" fill="currentColor"/>
+              </svg>
+            </a>
+          {%- else -%}
+            <span class="pagination__item pagination__item-arrow pagination__item--next pagination__item--disable" aria-disabled="true">
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="m8.59 16.59 1.41 1.41 6-6-6-6-1.41 1.41L13.17 12z" fill="currentColor"/>
+              </svg>
+            </span>
+          {%- endif -%}
+        </li>
+      </ul>
+    </nav>
+  </div>
+{%- endif -%}

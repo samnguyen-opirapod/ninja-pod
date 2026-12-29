@@ -1,0 +1,15 @@
+# Ignore everything at repo root except official Shopify OS 2.0 theme directories
+/*
+!.gitignore
+!assets/
+!config/
+!layout/
+!locales/
+!sections/
+!snippets/
+!templates/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp

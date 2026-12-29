@@ -1,0 +1,18 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "header": {
+      "type": "header",
+      "settings": {}
+    },
+    "mobile_header": {
+      "type": "mobile-header",
+      "settings": {}
+    }
+  },
+  "order": [
+    "header",
+    "mobile_header"
+  ]
+}

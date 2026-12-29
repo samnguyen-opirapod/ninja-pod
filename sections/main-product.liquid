@@ -1,0 +1,575 @@
+{{ 'npod-collection-tailwind.css' | asset_url | stylesheet_tag }}
+<link href="{{ 'section-main-product.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-accordion.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-price.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-slider.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-rating.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-loading.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-product-features.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-product-card.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-rte.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+{%- liquid
+  assign current_variant = product.selected_or_first_available_variant | default: product.variants[0]
+  assign featured_media = current_variant.featured_image | default: product.featured_image
+  assign is_demo = false
+  if product.tags contains 'demo'
+    assign is_demo = true
+  endif
+  for c in product.collections
+    if c == 'demo' or c.handle == 'demo'
+      assign is_demo = true
+      break
+    endif
+  endfor
+  assign color_option_index = nil
+  assign size_option_index = nil
+  assign size_option = nil
+  for option in product.options_with_values
+    assign opt_down = option.name | downcase
+    if opt_down == 'color' or opt_down == 'colour'
+      assign color_option_index = forloop.index0
+    endif
+    if opt_down == 'size'
+      assign size_option_index = forloop.index0
+      assign size_option = option
+    endif
+  endfor
+
+  assign material_text = 'Performance / 100% Polyester'
+  if product.description != blank
+    assign description_lower = product.description | strip_html | downcase
+    if description_lower contains 'cotton'
+      assign material_text = 'Soft Cotton Blend'
+    elsif description_lower contains 'polyester'
+      assign material_text = 'Performance / 100% Polyester'
+    endif
+  endif
+
+  assign size_label = 'XS-4XL'
+  if size_option and size_option.values.size > 0
+    assign size_label = size_option.values.first | append: '-' | append: size_option.values.last
+  endif
+-%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    --padding-top: 40px;
+    --padding-bottom: 40px;
+    --focal-point: center center;
+    --sticky-offset: 160px;
+    --context-image-radius: 0px;
+  }
+  @media screen and (max-width: 920px) {
+    #shopify-section-{{ section.id }} {
+      --padding-top: 0px;
+      --padding-bottom: 0px;
+    }
+  }
+  #shopify-section-{{ section.id }} .npod-cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+  #shopify-section-{{ section.id }} .npod-cta__btn{display:flex;align-items:center;justify-content:center;min-height:64px;padding:12px 16px;background:#000;color:#fff!important;border:2px solid #000;border-radius:4px;font-family:inherit;font-size:20px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
+  #shopify-section-{{ section.id }} .npod-cta__btn:hover{background:#fff;color:#000!important}
+  #shopify-section-{{ section.id }} .npod-cta__btn:focus-visible{outline:2px solid #000;outline-offset:3px}
+  #shopify-section-{{ section.id }} .npod-cta__btn--primary{grid-column:1/-1;background:#DB073A;border-color:#DB073A}
+  #shopify-section-{{ section.id }} .npod-cta__btn--primary:hover{background:#fff;color:#DB073A!important}
+  @media (max-width:1100px){#shopify-section-{{ section.id }} .npod-cta__btn{font-size:17px}}
+  @media (max-width:480px){#shopify-section-{{ section.id }} .npod-cta{grid-template-columns:1fr}#shopify-section-{{ section.id }} .npod-cta__btn{min-height:56px;font-size:18px}}
+
+  #shopify-section-{{ section.id }} .npod-variant-group { margin: 0 0 16px; }
+  #shopify-section-{{ section.id }} .npod-variant-label { display:block; font-weight:600; margin-bottom:8px; }
+  #shopify-section-{{ section.id }} .npod-swatches { display:flex; flex-wrap:wrap; gap:8px; }
+  #shopify-section-{{ section.id }} .npod-swatch {
+    width: 36px; height: 36px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, 0.25); cursor: pointer; padding: 0;
+    outline: 2px solid transparent; outline-offset: 2px; background-size: cover; background-position: center;
+    background-repeat: no-repeat;
+  }
+  #shopify-section-{{ section.id }} .npod-swatch.is-selected { border-color: #111; outline: 2px solid #111; outline-offset: 2px; }
+  #shopify-section-{{ section.id }} .npod-size-pills { display:flex; flex-wrap:wrap; gap:8px; }
+  #shopify-section-{{ section.id }} .npod-size-pill {
+    min-width: 44px; padding: 10px 14px; border: 1px solid #d1d5db; background: #fff; color: #111; cursor:pointer; border-radius: 4px; font-weight:600;
+  }
+  #shopify-section-{{ section.id }} .npod-size-pill.is-selected { background:#111; color:#fff; border-color:#111; }
+  #shopify-section-{{ section.id }} .npod-size-pill[disabled] { opacity:.45; cursor:not-allowed; }
+  #shopify-section-{{ section.id }} .product__media-wrapper,
+  #shopify-section-{{ section.id }} .product__media-gallery,
+  #shopify-section-{{ section.id }} .media-gallery,
+  #shopify-section-{{ section.id }} .product__gallery {
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    background: #ffffff;
+  }
+  #shopify-section-{{ section.id }} .product__gallery { padding: 8px; background: #f7f7f8; }
+  #shopify-section-{{ section.id }} .product__gallery-main {
+    display: block; width: 100%; height: auto; max-height: 620px;
+    object-fit: contain; background: #f7f7f8;
+  }
+  #shopify-section-{{ section.id }} .product__thumbs { display:flex; gap:8px; margin-top:10px; overflow:auto; padding-bottom:4px; }
+  #shopify-section-{{ section.id }} .product__thumb { width:72px; height:72px; border:1px solid #e5e7eb; padding:0; background:#fff; cursor:pointer; flex:0 0 auto; }
+  #shopify-section-{{ section.id }} .product__thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+  #shopify-section-{{ section.id }} .product__thumb.is-selected { border-color:#111; box-shadow: 0 0 0 1px #111 inset; }
+  #shopify-section-{{ section.id }} .product__feature-icons { display:flex; gap:24px; flex-wrap:wrap; margin: 16px 0; }
+  #shopify-section-{{ section.id }} .product__feature-icon { display:flex; align-items:center; gap:8px; font-size:14px; color:#111; }
+  #shopify-section-{{ section.id }} .product__feature-icon svg { width:20px; height:20px; flex:0 0 auto; }
+  #shopify-section-{{ section.id }} .product__feature-icon-text { display:flex; align-items:baseline; gap:6px; line-height:1.4; }
+  #shopify-section-{{ section.id }} .product__feature-icon-text strong { font-weight:700; }
+  #shopify-section-{{ section.id }} .product__feature-icon-text span { color:#4b5563; }
+</style>
+
+<section class="section" data-section="{{ section.id }}">
+  <div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+    <div class="product product--medium product--two_columns_grid firstFull product--compact">
+      <div class="grid__item product__media-wrapper">
+        <media-gallery id="MediaGallery-{{ section.id }}" role="region" class="container--sticky" aria-label="Gallery Viewer" data-desktop-layout="two_columns_grid firstFull">
+          <div class="product__gallery">
+            {%- if featured_media -%}
+              <img
+                id="ProductMainImage-{{ section.id }}"
+                class="product__gallery-main"
+                src="{{ featured_media | image_url }}"
+                alt="{{ featured_media.alt | default: product.title | escape }}"
+                loading="eager"
+                width="1200"
+                height="1200"
+              >
+            {%- else -%}
+              {{ 'product-1' | placeholder_svg_tag: 'product__gallery-main placeholder-svg' }}
+            {%- endif -%}
+
+            {%- if product.images.size > 1 -%}
+              <div class="product__thumbs" id="ProductThumbs-{{ section.id }}">
+                {%- for media in product.images limit: 10 -%}
+                  <button
+                    type="button"
+                    class="product__thumb{% if featured_media and media.src == featured_media.src %} is-selected{% elsif forloop.first and featured_media == blank %} is-selected{% endif %}"
+                    data-image-src="{{ media | image_url }}"
+                    data-image-alt="{{ media.alt | default: product.title | escape }}"
+                    aria-label="Show image {{ forloop.index }}"
+                  >
+                    <img src="{{ media | image_url }}" alt="{{ media.alt | default: product.title | escape }}" loading="lazy" width="120" height="120">
+                  </button>
+                {%- endfor -%}
+              </div>
+            {%- endif -%}
+          </div>
+        </media-gallery>
+      </div>
+
+      <div class="product__info-wrapper grid__item">
+        <div class="product__info-block container--sticky" id="ProductInfo-{{ section.id }}">
+          <div class="product__title-wrapper">
+            <h1 class="product__title product__title--contrast heading_s card__title-js">{{ product.title | escape }}</h1>
+          </div>
+
+          <div class="no-js-hidden" id="price-{{ section.id }}" role="status">
+            <div class="price price--large">
+              <div class="price__container">
+                <div class="price__regular">
+                  <span class="visually-hidden visually-hidden--inline">Price</span>
+                  <span class="price-item price-item--regular" id="ProductPrice-{{ section.id }}">
+                    <span style="font-size:14px; font-weight:600; margin-right:4px;">From</span>{{ current_variant.price | money }}
+                  </span>
+                </div>
+                <div class="price__sale" id="ProductCompareWrap-{{ section.id }}" {% unless current_variant.compare_at_price and current_variant.compare_at_price > current_variant.price %}style="display:none"{% endunless %}>
+                  <span class="visually-hidden visually-hidden--inline">Sale price</span>
+                  <span class="price-item price-item--sale" id="ProductComparePrice-{{ section.id }}">
+                    {%- if current_variant.compare_at_price and current_variant.compare_at_price > current_variant.price -%}
+                      {{ current_variant.compare_at_price | money }}
+                    {%- endif -%}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product__feature-icons" aria-label="Product highlights">
+            <div class="product__feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M20 7H4a2 2 0 0 0-2 2v8h2a2 2 0 1 0 4 0h8a2 2 0 1 0 4 0h2V9a2 2 0 0 0-2-2Zm-2 9a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM6 16a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm14-3h-1.5l-1.2-2H20v2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span class="product__feature-icon-text"><strong>Price</strong> <span>From {{ current_variant.price | money }}</span></span>
+            </div>
+            <div class="product__feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7 4h10v4l-2 2v8l-3-2-3 2v-8L7 8V4Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span class="product__feature-icon-text"><strong>Material</strong> <span>{{ material_text | escape }}</span></span>
+            </div>
+            <div class="product__feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 6h16v3H4V6Zm0 5h16v7H4v-7Zm6 0v7m4-7v7" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span class="product__feature-icon-text"><strong>Sizes</strong> <span>{{ size_label | escape }}</span></span>
+            </div>
+          </div>
+
+          {%- unless product.has_only_default_variant -%}
+            <div class="product__variants" id="variant-selects-{{ section.id }}" data-section="{{ section.id }}">
+              {%- for option in product.options_with_values -%}
+                {%- assign opt_down = option.name | downcase -%}
+                <div class="npod-variant-group js-option-group" data-option-index="{{ forloop.index0 }}" data-option-name="{{ option.name | escape }}">
+                  <label class="npod-variant-label">{{ option.name }}: <span class="js-option-value">{{ option.selected_value | default: option.values.first }}</span></label>
+                  {%- if opt_down == 'color' or opt_down == 'colour' -%}
+                    <div class="npod-swatches">
+                      {%- for value in option.values -%}
+                        {%- assign is_selected = false -%}
+                        {%- if option.selected_value == value -%}{%- assign is_selected = true -%}{%- endif -%}
+                        {%- assign option_index = forloop.parentloop.index0 -%}
+                        {%- capture swatch_hex -%}
+                          {%- render 'npod-color-hex', color_name: value -%}
+                        {%- endcapture -%}
+                        {%- assign swatch_hex = swatch_hex | strip -%}
+                        <button
+                          type="button"
+                          class="npod-swatch js-variant-option{% if is_selected %} is-selected{% endif %}"
+                          data-option-index="{{ forloop.parentloop.index0 }}"
+                          data-option-value="{{ value | escape }}"
+                          title="{{ value | escape }}"
+                          aria-label="{{ value | escape }}"
+                          style="background-color: {{ swatch_hex }}; background-image: none; border: 1px solid rgba(0, 0, 0, 0.25);"
+                        ></button>
+                      {%- endfor -%}
+                    </div>
+                  {%- else -%}
+                    <div class="npod-size-pills">
+                      {%- for value in option.values -%}
+                        {%- assign is_selected = false -%}
+                        {%- if option.selected_value == value -%}{%- assign is_selected = true -%}{%- endif -%}
+                        <button
+                          type="button"
+                          class="npod-size-pill js-variant-option{% if is_selected %} is-selected{% endif %}"
+                          data-option-index="{{ forloop.parentloop.index0 }}"
+                          data-option-value="{{ value | escape }}"
+                        >
+                          {{ value | escape }}
+                        </button>
+                      {%- endfor -%}
+                    </div>
+                  {%- endif -%}
+                </div>
+              {%- endfor -%}
+            </div>
+          {%- endunless -%}
+
+          <div class="product__description rte rte-block">
+            {{ product.description }}
+          </div>
+
+          <div class="product__cta" style="margin-top: 20px;">
+            {%- if is_demo -%}
+              {%- form 'product', product, id: 'product-form-{{ section.id }}', class: 'product-form' -%}
+                <input type="hidden" name="id" id="VariantId-{{ section.id }}" value="{{ current_variant.id }}">
+                <div class="product-form__quantity" style="margin-bottom:12px;">
+                  <label for="Quantity-{{ section.id }}" class="npod-variant-label">Quantity</label>
+                  <input type="number" id="Quantity-{{ section.id }}" name="quantity" value="1" min="1" class="field__input" style="max-width:120px;">
+                </div>
+                <button
+                  type="submit"
+                  name="add"
+                  class="solid-button button--primary product-form__submit"
+                  {% unless current_variant.available %}disabled{% endunless %}
+                  style="width:100%; min-height:56px;"
+                >
+                  <span class="button-label">{% if current_variant.available %}Add to cart{% else %}Sold out{% endif %}</span>
+                </button>
+              {%- endform -%}
+            {%- else -%}
+              <div class="npod-cta">
+                <a class="npod-cta__btn npod-cta__btn--primary" href="https://app.ninjapod.com/" target="_blank" rel="noopener noreferrer">Design this product</a>
+                <a class="npod-cta__btn" href="https://apps.shopify.com/ninja-pod" target="_blank" rel="noopener noreferrer">Sell on Shopify</a>
+                <a class="npod-cta__btn" href="https://app.ninjapod.com/register" target="_blank" rel="noopener noreferrer">Start a Quick Store</a>
+              </div>
+            {%- endif -%}
+          </div>
+
+          <div class="product__accordion accordion" style="margin-top:24px;">
+            <accordion-block>
+              <div class="accordion-toggle no-js-hidden" id="Details-shipping-{{ section.id }}">
+                <div class="accordion__summary" role="button" tabindex="0" onclick="var p=this.closest('.accordion-toggle'); if(p){p.classList.toggle('is-open'); var c=p.querySelector('.accordion__panel'); if(c){c.style.display=c.style.display==='block'?'none':'block';}}">
+                  <span class="summary__title">
+                    <span class="summary__title-name filter-group-label filter-group-label--contrast">
+                      <span class="mobile-facets__title">Shipping</span>
+                      <span class="filter-group-icon filter-group-icon--plus">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 5.25H6.75V0H5.25V5.25H0V6.75H5.25V12H6.75V6.75H12V5.25Z"/></svg>
+                      </span>
+                      <span class="filter-group-icon filter-group-icon--minus">
+                        <svg width="12" height="2" viewBox="0 0 12 2" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 0.25H6.75H5.25H0V1.75H5.25H6.75H12V0.25Z"/></svg>
+                      </span>
+                    </span>
+                  </span>
+                </div>
+                <div class="accordion__panel" style="display:none;">
+                  <div class="accordion__content">
+                    <div class="accordion__text richtext body_m body-secondary-text--contrast">
+                      <p>Shipping starts at <strong>$7.99</strong>. Estimated ship time: 2-4 business days.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </accordion-block>
+
+            <accordion-block>
+              <div class="accordion-toggle no-js-hidden" id="Details-care-{{ section.id }}">
+                <div class="accordion__summary" role="button" tabindex="0" onclick="var p=this.closest('.accordion-toggle'); if(p){p.classList.toggle('is-open'); var c=p.querySelector('.accordion__panel'); if(c){c.style.display=c.style.display==='block'?'none':'block';}}">
+                  <span class="summary__title">
+                    <span class="summary__title-name filter-group-label filter-group-label--contrast">
+                      <span class="mobile-facets__title">Care Instructions</span>
+                      <span class="filter-group-icon filter-group-icon--plus">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 5.25H6.75V0H5.25V5.25H0V6.75H5.25V12H6.75V6.75H12V5.25Z"/></svg>
+                      </span>
+                      <span class="filter-group-icon filter-group-icon--minus">
+                        <svg width="12" height="2" viewBox="0 0 12 2" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 0.25H6.75H5.25H0V1.75H5.25H6.75H12V0.25Z"/></svg>
+                      </span>
+                    </span>
+                  </span>
+                </div>
+                <div class="accordion__panel" style="display:none;">
+                  <div class="accordion__content">
+                    <div class="accordion__text richtext body_m body-secondary-text--contrast">
+                      <p>Machine wash cold, inside-out, with like colors. Tumble dry low or hang dry. Do not iron directly on the print.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </accordion-block>
+
+            <accordion-block>
+              <div class="accordion-toggle no-js-hidden" id="Details-print-{{ section.id }}">
+                <div class="accordion__summary" role="button" tabindex="0" onclick="var p=this.closest('.accordion-toggle'); if(p){p.classList.toggle('is-open'); var c=p.querySelector('.accordion__panel'); if(c){c.style.display=c.style.display==='block'?'none':'block';}}">
+                  <span class="summary__title">
+                    <span class="summary__title-name filter-group-label filter-group-label--contrast">
+                      <span class="mobile-facets__title">Print Specs</span>
+                      <span class="filter-group-icon filter-group-icon--plus">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 5.25H6.75V0H5.25V5.25H0V6.75H5.25V12H6.75V6.75H12V5.25Z"/></svg>
+                      </span>
+                      <span class="filter-group-icon filter-group-icon--minus">
+                        <svg width="12" height="2" viewBox="0 0 12 2" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 0.25H6.75H5.25H0V1.75H5.25H6.75H12V0.25Z"/></svg>
+                      </span>
+                    </span>
+                  </span>
+                </div>
+                <div class="accordion__panel" style="display:none;">
+                  <div class="accordion__content">
+                    <div class="accordion__text richtext body_m body-secondary-text--contrast">
+                      <p>Some styles may have an additional charge based on color or size. Your design will be printed with DTF (Direct To Film), which yields bold, vibrant, and long-lasting prints.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </accordion-block>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="ProductVariants-{{ section.id }}">{{ product.variants | json }}</script>
+<script type="application/json" id="ProductOptions-{{ section.id }}">{{ product.options | json }}</script>
+<script type="application/json" id="ProductSelectedOptions-{{ section.id }}">{{ current_variant.options | json }}</script>
+<script type="application/json" id="ProductTitle-{{ section.id }}">{{ product.title | json }}</script>
+<script type="application/json" id="ProductImages-{{ section.id }}">{{ product.images | json }}</script>
+
+<script>
+  (function() {
+    var sectionId = {{ section.id | json }};
+    var root = document.querySelector('#shopify-section-' + sectionId);
+    if (!root) return;
+
+    function readJson(id, fallback) {
+      var el = document.getElementById(id);
+      if (!el) return fallback;
+      try {
+        var parsed = JSON.parse(el.textContent || '');
+        return parsed === null || parsed === undefined ? fallback : parsed;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    var variants = readJson('ProductVariants-' + sectionId, []);
+    var options = readJson('ProductOptions-' + sectionId, []);
+    var productTitle = readJson('ProductTitle-' + sectionId, '');
+    var productImages = readJson('ProductImages-' + sectionId, []);
+
+    function toImgUrl(img) {
+      if (!img) return '';
+      if (typeof img === 'string') return img;
+      return img.src || img.url || '';
+    }
+
+    var colorOptionIndex = {{ color_option_index | json }};
+    if (!Array.isArray(variants)) variants = [];
+    if (!Array.isArray(options)) options = [];
+    var moneyFormat = function(cents) {
+      var amount = (Number(cents || 0) / 100).toFixed(2);
+      return '$' + amount;
+    };
+
+    var state = {
+      options: []
+    };
+
+    function initState() {
+      var selected = readJson('ProductSelectedOptions-' + sectionId, []);
+      if (Array.isArray(selected) && selected.length) {
+        state.options = selected.slice();
+      } else {
+        state.options = options.map(function(_, i) { return null; });
+      }
+      // sync labels
+      root.querySelectorAll('.js-option-group').forEach(function(group) {
+        var idx = Number(group.getAttribute('data-option-index'));
+        var val = state.options[idx];
+        var label = group.querySelector('.js-option-value');
+        if (label && val) label.textContent = val;
+      });
+    }
+
+    function findVariant() {
+      return variants.find(function(v) {
+        return options.every(function(_, i) {
+          return String(v.options[i]) === String(state.options[i]);
+        });
+      });
+    }
+
+    function updateVariant(variant) {
+      if (!variant) return;
+      var idInput = root.querySelector('#VariantId-' + sectionId);
+      if (idInput) idInput.value = variant.id;
+
+      var priceEl = root.querySelector('#ProductPrice-' + sectionId);
+      if (priceEl) {
+        priceEl.innerHTML = '<span style="font-size:14px; font-weight:600; margin-right:4px;">From</span>' + moneyFormat(variant.price);
+      }
+
+      var compareWrap = root.querySelector('#ProductCompareWrap-' + sectionId);
+      var compareEl = root.querySelector('#ProductComparePrice-' + sectionId);
+      if (compareWrap && compareEl) {
+        if (variant.compare_at_price && variant.compare_at_price > variant.price) {
+          compareWrap.style.display = '';
+          compareEl.textContent = moneyFormat(variant.compare_at_price);
+        } else {
+          compareWrap.style.display = 'none';
+          compareEl.textContent = '';
+        }
+      }
+
+      var addBtn = root.querySelector('.product-form__submit');
+      if (addBtn) {
+        addBtn.disabled = !variant.available;
+        var label = addBtn.querySelector('.button-label');
+        if (label) label.textContent = variant.available ? 'Add to cart' : 'Sold out';
+      }
+
+      // update main image with color-aware switching
+      var feature = variant.featured_image;
+      var featureSrc = '';
+      if (typeof feature === 'string') featureSrc = feature;
+      else if (feature && typeof feature === 'object') featureSrc = feature.src || feature.url || '';
+      if (featureSrc) {
+        setMainImage(featureSrc, (feature && feature.alt) || productTitle);
+      } else if (productImages.length > 0) {
+        // build array of actual image URLs from the productImages object array
+        var imageUrls = productImages.map(toImgUrl).filter(Boolean);
+        // determine selected color based on color option index
+        var selectedColor = (colorOptionIndex !== null && colorOptionIndex !== undefined && variant.options) ? variant.options[colorOptionIndex] : (variant.option1 || '');
+        // normalize color for matching
+        var colorNormalized = String(selectedColor || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        // expand common aliases
+        var colorAliases = { 'chili': 'chilli', 'chilli': 'chili', 'gray': 'grey', 'grey': 'gray' };
+        var colorToFind = colorAliases[colorNormalized] || colorNormalized;
+        // first pass: match by filename/token against image URLs
+        var resolvedSrc = '';
+        for (var i = 0; i < imageUrls.length; i++) {
+          var urlToken = imageUrls[i].toLowerCase().replace(/[^a-z0-9]/g, '');
+          if (urlToken.includes(colorToFind)) {
+            resolvedSrc = imageUrls[i];
+            break;
+          }
+        }
+        // second pass (if no match yet): pick image by color option index from unique color values across variants
+        if (!resolvedSrc) {
+          var uniqueColors = [];
+          variants.forEach(function(v) {
+            var c = (colorOptionIndex !== null && colorOptionIndex !== undefined && v.options) ? v.options[colorOptionIndex] : (v.option1 || '');
+            if (c && uniqueColors.indexOf(c) === -1) uniqueColors.push(c);
+          });
+          var ci = uniqueColors.indexOf(selectedColor);
+          if (ci >= 0 && ci < imageUrls.length) {
+            resolvedSrc = imageUrls[ci];
+          }
+        }
+        // final fallback: use first available image URL
+        if (!resolvedSrc && imageUrls.length > 0) {
+          resolvedSrc = imageUrls[0];
+        }
+        setMainImage(resolvedSrc, productTitle);
+      }
+
+      // update URL
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set('variant', variant.id);
+        window.history.replaceState({}, '', url.toString());
+      } catch (e) {}
+    }
+
+    function setMainImage(src, alt) {
+      var main = root.querySelector('#ProductMainImage-' + sectionId);
+      if (!main) return;
+      var urlStr = toImgUrl(src);
+      if (!urlStr) return;
+      main.src = urlStr;
+      // CRITICAL: clear srcset so browser doesn't keep showing the srcset URL instead of src
+      if (main.srcset) main.srcset = '';
+      main.alt = alt || '';
+      root.querySelectorAll('.product__thumb').forEach(function(btn) {
+        var match = btn.getAttribute('data-image-src') === urlStr;
+        btn.classList.toggle('is-selected', !!match);
+      });
+    }
+
+    function onOptionClick(btn) {
+      var idx = Number(btn.getAttribute('data-option-index'));
+      var value = btn.getAttribute('data-option-value');
+      state.options[idx] = value;
+
+      var group = btn.closest('.js-option-group');
+      if (group) {
+        group.querySelectorAll('.js-variant-option').forEach(function(b) {
+          b.classList.toggle('is-selected', b.getAttribute('data-option-value') === value);
+        });
+        var label = group.querySelector('.js-option-value');
+        if (label) label.textContent = value;
+      }
+
+      var variant = findVariant();
+      if (variant) updateVariant(variant);
+    }
+
+    initState();
+
+    root.querySelectorAll('.js-variant-option').forEach(function(btn) {
+      btn.addEventListener('click', function() { onOptionClick(btn); });
+    });
+
+    root.querySelectorAll('.product__thumb').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var src = btn.getAttribute('data-image-src');
+        var alt = btn.getAttribute('data-image-alt');
+        if (src) setMainImage(src, alt);
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Main product",
+  "tag": "section",
+  "class": "section-product-details",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Main product"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,777 @@
+{% if section.settings.show_section %}
+<style data-shopify>.section-{{ section.id }},
+  .section-{{ section.id }} * {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol" !important;
+  }
+
+  .section-{{ section.id }} {
+    border-top: solid rgba(0,0,0,0) 0px;
+    border-bottom: solid rgba(0,0,0,0) 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0rem;
+    margin-right: 0rem;
+    border-radius: 0px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .section-{{ section.id }} {
+    margin: 0 auto;
+    padding-top: 18px;
+    padding-bottom: 42px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  /* Carousel */
+  .hc-{{ section.id }} { position: relative; }
+  .hc-viewport-{{ section.id }} { overflow: hidden; }
+  .hc-track-{{ section.id }} {
+    display: flex;
+    width: 100%;
+    will-change: transform;
+    transition: transform 450ms ease;
+  }
+  .hc-slide-{{ section.id }} { flex: 0 0 100%; width: 100%; }
+
+  /* Layout */
+  .hc-body-{{ section.id }} { display: grid; align-items: stretch; gap: var(--hc-gap-m, 0px); }
+  @media (min-width: 1024px) {
+    .hc-body-{{ section.id }} { gap: var(--hc-gap-d, 0px); }
+  }
+
+  .hc-content-{{ section.id }} {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 20px 20px;
+    grid-area: content;
+  }
+
+  .hc-media-wrap-{{ section.id }}{
+    grid-area: media;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding-top: var(--hc-media-pad-top-m, 0px);
+    padding-bottom: var(--hc-media-pad-bottom-m, 0px);
+    box-sizing: border-box;
+  }
+  @media (min-width: 1024px) {
+    .hc-media-wrap-{{ section.id }}{
+      padding-top: var(--hc-media-pad-top-d, 0px);
+      padding-bottom: var(--hc-media-pad-bottom-d, 0px);
+    }
+  }
+
+  .hc-media-{{ section.id }} {
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box !important;
+    width: 100%;
+    max-width: var(--hc-media-maxw-m, 100%);
+    aspect-ratio: var(--hc-ar-m, auto);
+    background: transparent;
+  }
+  @media (min-width: 1024px) {
+    .hc-media-{{ section.id }} {
+      max-width: var(--hc-media-maxw-d, 100%);
+      aspect-ratio: var(--hc-ar-d, auto);
+    }
+  }
+
+  .hc-media-{{ section.id }} img,
+  .hc-media-{{ section.id }} video,
+  .hc-media-{{ section.id }} iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .hc-media-{{ section.id }} img {
+    object-fit: var(--hc-img-fit-m, cover);
+    object-position: var(--hc-img-pos, center center);
+  }
+  @media (min-width: 1024px) {
+    .hc-media-{{ section.id }} img {
+      object-fit: var(--hc-img-fit-d, cover);
+    }
+  }
+
+  .hc-media-{{ section.id }} video { object-fit: contain; background: transparent; }
+  .hc-media-{{ section.id }} iframe { position: absolute; inset: 0; }
+
+  /* Typography (per slide vars) */
+  .hc-subheading-{{ section.id }} { margin: 0 0 8px 0; text-align: start; }
+  .hc-heading-{{ section.id }} { margin: 0 0 12px 0; text-align: start; }
+  .hc-text-{{ section.id }} { margin: 0 0 18px 0; text-align: start; }
+
+  .hc-subheading-{{ section.id }} * { margin: 0; font-size: var(--hc-sub-m, 12px); line-height: 1.3; }
+  .hc-heading-{{ section.id }} * { margin: 0; font-size: var(--hc-head-m, 28px); line-height: 1.15; }
+  .hc-text-{{ section.id }} * { margin: 0; font-size: var(--hc-text-m, 14px); line-height: var(--hc-text-lh, 170%); }
+
+  .hc-buttons-{{ section.id }}{
+    display:flex; flex-wrap:wrap; gap:12px; max-width:fit-content;
+    align-items:center; justify-content: start;
+  }
+
+  /* Buttons */
+  .hc-btn-{{ section.id }},
+  .hc-btn2-{{ section.id }}{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    width:auto;
+    text-decoration:none;
+    cursor:pointer;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    padding: 14px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+  }
+  .hc-btn-{{ section.id }}:active,
+  .hc-btn2-{{ section.id }}:active { transform: scale(0.99); }
+
+  /* === Subtle carousel controls === */
+  .hc-arrow-{{ section.id }}{
+    position:absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    border: 1px solid #0000001a;
+    background: #ffffff8c;
+    color: #00000099;
+    opacity: 0.3;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    
+      box-shadow: 0 6px 18px rgba(0,0,0,.10);
+    
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition: opacity .2s ease, transform .2s ease, background-color .2s ease;
+  }
+  .hc-arrow-{{ section.id }}:hover{
+    opacity: 1;
+    transform: translateY(-50%) scale(1.02);
+  }
+  .hc-arrow-prev-{{ section.id }}{ left: 10px; }
+  .hc-arrow-next-{{ section.id }}{ right: 10px; }
+  .hc-arrow-{{ section.id }} svg{ width: 16px; height: 16px; }
+
+  .hc-dots-{{ section.id }}{
+    position:absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 10px;
+    z-index: 5;
+    display:flex;
+    gap: 7px;
+    padding: 6px 8px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.25);
+    border: 1px solid rgba(255,255,255,.22);
+    opacity: 0.3;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    transition: opacity .2s ease;
+  }
+  .hc-{{ section.id }}:hover .hc-dots-{{ section.id }}{ opacity: 1; }
+
+  .hc-dot-{{ section.id }}{
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: #00000040;
+    border: 0;
+    cursor:pointer;
+    padding: 0;
+    transition: transform .2s ease, background-color .2s ease;
+  }
+  .hc-dot-{{ section.id }}[aria-current="true"]{
+    background: #000000b3;
+    transform: scale(1.2);
+  }
+
+  /* ===== Video Cover Overlay (NEW) ===== */
+  .hc-video-cover-{{ section.id }}{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    background: rgba(0,0,0,.02);
+    z-index: 3;
+  }
+  .hc-video-cover-{{ section.id }} img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    display:block;
+  }
+  .hc-video-playbtn-{{ section.id }}{
+    position:absolute;
+    width:48px;
+    height:48px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.35);
+    background: rgba(0,0,0,.35);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .hc-video-playbtn-{{ section.id }} svg{
+    width:18px;
+    height:18px;
+    margin-left:2px;
+    fill:#fff;
+  }
+
+  .hc-media-{{ section.id }}[data-hc-has-cover="true"] video,
+  .hc-media-{{ section.id }}[data-hc-has-cover="true"] iframe{
+    opacity:0;
+    pointer-events:none;
+  }
+  .hc-media-{{ section.id }}[data-hc-active-video="true"] .hc-video-cover-{{ section.id }}{
+    display:none;
+  }
+  .hc-media-{{ section.id }}[data-hc-active-video="true"] video,
+  .hc-media-{{ section.id }}[data-hc-active-video="true"] iframe{
+    opacity:1;
+    pointer-events:auto;
+  }
+
+  @media(min-width: 1024px) {
+    .section-{{ section.id }} {
+      margin-top: 0px;
+      margin-bottom: 0px;
+      margin-left: 0rem;
+      margin-right: 0rem;
+      border-radius: 0px;
+    }
+
+    .section-{{ section.id }} {
+      padding: 0 5rem;
+      padding-top: 24px;
+      padding-bottom: 56px;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+
+    .hc-content-{{ section.id }} {
+      justify-content: center;
+      align-items: start;
+      padding: 20px 48px;
+    }
+
+    .hc-subheading-{{ section.id }},
+    .hc-heading-{{ section.id }},
+    .hc-text-{{ section.id }} { text-align: start; }
+
+    .hc-buttons-{{ section.id }}{ justify-content: start; }
+
+    .hc-subheading-{{ section.id }} * { font-size: var(--hc-sub-d, 12px); }
+    .hc-heading-{{ section.id }} * { font-size: var(--hc-head-d, 38px); }
+    .hc-text-{{ section.id }} * { font-size: var(--hc-text-d, 14px); }
+
+    .hc-btn-{{ section.id }},
+    .hc-btn2-{{ section.id }}{
+      padding: 16px 30px;
+      font-size: 15px;
+    }
+  }</style>
+  <style>.section-{{ section.id }} { max-width: 1400px; }</style>
+
+
+
+
+
+
+
+  <style>
+    .hc-body-{{ section.id }} {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "media"
+        "content";
+      height: 100%;
+    }
+  </style>
+
+
+
+  <style>@media (min-width: 1024px) { .hc-body-{{ section.id }} { grid-template-columns: 1fr 50%; grid-template-areas: "content media"; } }</style>
+
+
+<div
+  class="section-{{ section.id }} hc-{{ section.id }}"
+  style="background-color:#db073a; background-image: linear-gradient(310deg, rgba(0, 0, 0, 1), rgba(219, 7, 58, 1) 44%);"
+  data-hc-section="{{ section.id }}"
+  data-hc-autoplay="false"
+  data-hc-autoplay-seconds="8"
+  style="
+    background-color:#db073a;
+    background-image: linear-gradient(310deg, rgba(0, 0, 0, 1), rgba(219, 7, 58, 1) 44%);
+  "
+>
+  <div
+    class="section-{{ section.id }}"
+    style="
+      --hc-gap-m: 0px;
+      --hc-gap-d: 0px;
+
+      --hc-media-pad-top-m: 0px;
+      --hc-media-pad-bottom-m: 0px;
+      --hc-media-pad-top-d: 0px;
+      --hc-media-pad-bottom-d: 0px;
+
+      --hc-media-maxw-m: 100%;
+      --hc-media-maxw-d: 100%;
+    "
+  >
+    <div class="hc-viewport-{{ section.id }}">
+      <div class="hc-track-{{ section.id }}" role="region" aria-label="Header carousel"><div
+              class="hc-slide-{{ section.id }}"
+              data-block-id="slide_jUxQ8V"
+              data-media-type="video"
+              style="
+                --hc-sub-d: 20px;
+                --hc-sub-m: 12px;
+                --hc-head-d: 38px;
+                --hc-head-m: 28px;
+                --hc-text-d: 14px;
+                --hc-text-m: 14px;
+                --hc-text-lh: 170%;
+
+                --hc-ar-d: 16/9;
+                --hc-ar-m: 16/9;
+
+                --hc-img-fit-m: cover;
+                --hc-img-fit-d: cover;
+                --hc-img-pos: center center;
+
+                --hc-media-pad-top: 0px;
+                --hc-media-pad-bottom: 0px;
+              "
+              
+            >
+              <div class="hc-body-{{ section.id }}">
+                <div class="hc-content-{{ section.id }}">
+                  
+                    <div class="hc-subheading-{{ section.id }}" style="color: #ffffff;">
+                      <p>Try Ninja POD Today</p>
+                    </div>
+                  
+
+                  
+                    <div class="hc-heading-{{ section.id }}" style="color: #ffffff;">
+                      <h2><strong>Launch Your First Product in Under 5 Minutes.</strong></h2>
+                    </div>
+                  
+
+                  
+                    <div class="hc-text-{{ section.id }}" style="color: #ffffff;">
+                      <p>Watch the quick video to see exactly how Ninja Print on Demand works—from product setup to automated fulfillment. Start with one bestseller, publish it to your store, and we’ll handle the rest.</p>
+                    </div>
+                  
+
+                  
+                </div>
+
+                <div class="hc-media-wrap-{{ section.id }}">
+                  <div class="hc-media-{{ section.id }}">
+                    
+                      
+<div class="hc-video-cover-{{ section.id }}" data-hc-video-cover>
+                            <img
+                              src="{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }}"
+                              srcset="{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }} 375w,{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }} 550w,{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }} 750w,{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }} 1100w,{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }} 1500w,{{ 'Ninja-POD-Create-a-Product-Cover-Image.png' | asset_url }} 2000w"
+                              sizes="(min-width: 1024px) 50vw, 100vw"
+                              alt=""
+                              loading="lazy"
+                            >
+                            <div class="hc-video-playbtn-{{ section.id }}" aria-hidden="true">
+                              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            </div>
+                          </div><iframe
+                            data-video-provider="youtube"
+                            data-video-id="G26SDSVE99k"
+                            data-src="https://www.youtube.com/embed/G26SDSVE99k?enablejsapi=1&playsinline=1&autoplay=0&mute=1&loop=0&controls=1&rel=0&modestbranding=1"
+                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen
+                            class="lazy"
+                          ></iframe>
+
+                        
+                          <script>
+                            (function(){
+                              var slide = document.querySelector('[data-block-id="slide_jUxQ8V"]');
+                              if(!slide) return;
+                              var media = slide.querySelector('.hc-media-{{ section.id }}');
+                              if(!media) return;
+                              media.setAttribute('data-hc-has-cover','true');
+                            })();
+                          </script>
+                        
+
+                      
+                    
+                  </div>
+                </div>
+              </div>
+
+              <style>
+                .section-{{ section.id }} .hc-slide-{{ section.id }}[data-block-id="slide_jUxQ8V"] .hc-btn-{{ section.id }}:hover{
+                  background: #000000 !important;
+                  color: #ffffff !important;
+                  border-color: #000000 !important;
+                }
+                .section-{{ section.id }} .hc-slide-{{ section.id }}[data-block-id="slide_jUxQ8V"] .hc-btn2-{{ section.id }}:hover{
+                  background: #000000 !important;
+                  color: #ffffff !important;
+                  border-color: #000000 !important;
+                }
+              </style>
+            </div></div>
+    </div>
+
+    
+
+    
+  </div>
+</div>
+
+<script src="{{ 'lazyload.min.js' | asset_url }}"></script>
+<script>
+  (function() {
+    function ensureInterLoaded() {
+      if (document.getElementById('hc-inter-font')) return;
+
+      var preconnect1 = document.createElement('link');
+      preconnect1.id = 'hc-inter-font';
+      preconnect1.rel = 'preconnect';
+      preconnect1.href = 'https://fonts.googleapis.com';
+      document.head.appendChild(preconnect1);
+
+      var preconnect2 = document.createElement('link');
+      preconnect2.rel = 'preconnect';
+      preconnect2.href = 'https://fonts.gstatic.com';
+      preconnect2.crossOrigin = 'anonymous';
+      document.head.appendChild(preconnect2);
+
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap';
+      document.head.appendChild(css);
+    }
+
+    function initLazy() {
+      try {
+        let lazyLoadInstance = new LazyLoad();
+        window.addEventListener("LazyLoad::Initialized", function (event) {
+          window.lazyLoadInstance = event.detail.instance;
+        }, false);
+      } catch (e) {}
+    }
+
+    function loadScriptOnce(id, src) {
+      return new Promise(function(resolve) {
+        if (document.getElementById(id)) return resolve(true);
+        var s = document.createElement('script');
+        s.id = id;
+        s.src = src;
+        s.async = true;
+        s.onload = function() { resolve(true); };
+        s.onerror = function() { resolve(false); };
+        document.head.appendChild(s);
+      });
+    }
+
+    function bindGifEndSwap(root) {
+      var gifs = root.querySelectorAll('img[data-hc-gif]');
+      gifs.forEach(function(gif) {
+        if (gif.dataset.hcGifBound === '1') return;
+        gif.dataset.hcGifBound = '1';
+
+        var endImg = gif.parentElement.querySelector('img[data-hc-gif-end]');
+        if (!endImg) return;
+
+        var ms = parseInt(gif.getAttribute('data-hc-gif-ms') || '5500', 10);
+
+        function startTimerOnce() {
+          if (gif.dataset.hcGifTimerStarted === '1') return;
+          gif.dataset.hcGifTimerStarted = '1';
+
+          window.setTimeout(function() {
+            gif.style.display = 'none';
+            endImg.style.display = 'block';
+          }, ms);
+        }
+
+        if (gif.complete) startTimerOnce();
+        else gif.addEventListener('load', startTimerOnce, { once: true });
+
+        gif.addEventListener('error', function() {
+          gif.style.display = 'none';
+          endImg.style.display = 'block';
+        }, { once: true });
+      });
+    }
+
+    function bindVideoCovers(root){
+      var covers = root.querySelectorAll('[data-hc-video-cover]');
+      covers.forEach(function(cover){
+        if (cover.dataset.hcBound === '1') return;
+        cover.dataset.hcBound = '1';
+
+        cover.addEventListener('click', function(){
+          var media = cover.closest('.hc-media-{{ section.id }}');
+          if (!media) return;
+
+          media.setAttribute('data-hc-active-video','true');
+
+          var iframe = media.querySelector('iframe[data-video-provider]');
+          if (iframe) {
+            var src = iframe.getAttribute('src') || iframe.getAttribute('data-src');
+            if (src) {
+              if (src.indexOf('autoplay=') > -1) {
+                src = src.replace(/autoplay=\d/g, 'autoplay=1');
+              } else {
+                src += (src.indexOf('?') > -1 ? '&' : '?') + 'autoplay=1';
+              }
+              iframe.setAttribute('src', src);
+              iframe.removeAttribute('data-src');
+            }
+            try { if (window.lazyLoadInstance) window.lazyLoadInstance.update(); } catch(e) {}
+          }
+
+          var vid = media.querySelector('video');
+          if (vid) {
+            try {
+              vid.muted = true;
+              var p = vid.play();
+              if (p && p.catch) p.catch(function(){});
+            } catch(e){}
+          }
+        });
+      });
+    }
+
+    function initHeaderCarousel(sectionId) {
+      var root = document.querySelector('[data-hc-section="' + sectionId + '"]');
+      if (!root) return;
+
+      var track = root.querySelector('.hc-track-' + sectionId);
+      var slides = root.querySelectorAll('.hc-slide-' + sectionId);
+      var prevBtn = root.querySelector('.hc-arrow-prev-' + sectionId);
+      var nextBtn = root.querySelector('.hc-arrow-next-' + sectionId);
+      var dotsWrap = root.querySelector('.hc-dots-' + sectionId);
+
+      if (!track || !slides || slides.length < 1) return;
+
+      var index = 0;
+      var isHovering = false;
+
+      var autoplayEnabled = String(root.getAttribute('data-hc-autoplay')) === 'true';
+      var autoplaySeconds = parseFloat(root.getAttribute('data-hc-autoplay-seconds')) || 6;
+      var autoplayMs = Math.max(1500, autoplaySeconds * 1000);
+      var timer = null;
+
+      var playingCount = 0;
+      function pauseForVideo() { playingCount = Math.max(1, playingCount); stopAutoplay(); }
+      function resumeFromVideo() { playingCount = Math.max(0, playingCount - 1); if (playingCount === 0) startAutoplay(); }
+
+      if (dotsWrap) {
+        dotsWrap.innerHTML = '';
+        slides.forEach(function(_, i) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'hc-dot-' + sectionId;
+          b.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+          b.addEventListener('click', function() { goTo(i, true); });
+          dotsWrap.appendChild(b);
+        });
+      }
+
+      function update() {
+        track.style.transform = 'translateX(' + (-index * 100) + '%)';
+        if (dotsWrap) {
+          var dots = dotsWrap.querySelectorAll('.hc-dot-' + sectionId);
+          dots.forEach(function(d, i) { d.setAttribute('aria-current', i === index ? 'true' : 'false'); });
+        }
+      }
+
+      function clamp(i) { if (i < 0) return slides.length - 1; if (i >= slides.length) return 0; return i; }
+
+      function goTo(i, userAction) {
+        index = clamp(i);
+        update();
+        if (userAction) restartAutoplay();
+      }
+
+      function next(userAction) { goTo(index + 1, userAction); }
+      function prev(userAction) { goTo(index - 1, userAction); }
+
+      if (prevBtn) prevBtn.addEventListener('click', function() { prev(true); });
+      if (nextBtn) nextBtn.addEventListener('click', function() { next(true); });
+
+      root.addEventListener('mouseenter', function() { isHovering = true; });
+      root.addEventListener('mouseleave', function() { isHovering = false; });
+      root.addEventListener('focusin', function() { isHovering = true; });
+      root.addEventListener('focusout', function() { isHovering = false; });
+
+      var startX = 0, dx = 0, isDown = false;
+      root.addEventListener('pointerdown', function(e){ isDown = true; startX = e.clientX; dx = 0; });
+      root.addEventListener('pointermove', function(e){ if (!isDown) return; dx = e.clientX - startX; });
+      root.addEventListener('pointerup', function(){
+        if (!isDown) return;
+        isDown = false;
+        if (Math.abs(dx) > 40) { if (dx < 0) next(true); else prev(true); }
+      });
+      root.addEventListener('pointercancel', function(){ isDown = false; });
+
+      function stopAutoplay() { if (timer) window.clearInterval(timer); timer = null; }
+      function startAutoplay() {
+        if (!autoplayEnabled || slides.length < 2) return;
+        if (playingCount > 0) return;
+        stopAutoplay();
+        timer = window.setInterval(function() { if (isHovering) return; next(false); }, autoplayMs);
+      }
+      function restartAutoplay() { if (!autoplayEnabled) return; startAutoplay(); }
+
+      root.querySelectorAll('video').forEach(function(v) {
+        v.addEventListener('play', pauseForVideo);
+        v.addEventListener('pause', resumeFromVideo);
+        v.addEventListener('ended', resumeFromVideo);
+      });
+
+      function initYouTubePlayers() {
+        var ytIframes = root.querySelectorAll('iframe[data-video-provider="youtube"]');
+        if (!ytIframes.length) return Promise.resolve(false);
+
+        function ensureYT() {
+          return new Promise(function(resolve) {
+            if (window.YT && window.YT.Player) return resolve(true);
+            window.onYouTubeIframeAPIReady = function() { resolve(true); };
+            loadScriptOnce('hc-yt-api', 'https://www.youtube.com/iframe_api').then(function(ok){ resolve(ok); });
+          });
+        }
+
+        return ensureYT().then(function(ok) {
+          if (!ok || !(window.YT && window.YT.Player)) return false;
+
+          ytIframes.forEach(function(iframe) {
+            if (iframe.dataset.hcBound === '1') return;
+            if (!iframe.getAttribute('src')) return;
+
+            iframe.dataset.hcBound = '1';
+            try {
+              new window.YT.Player(iframe, {
+                events: {
+                  onStateChange: function(e) {
+                    if (e.data === 1) pauseForVideo();
+                    if (e.data === 2 || e.data === 0) resumeFromVideo();
+                  }
+                }
+              });
+            } catch (e) {}
+          });
+
+          return true;
+        });
+      }
+
+      function initVimeoPlayers() {
+        var vimeoIframes = root.querySelectorAll('iframe[data-video-provider="vimeo"]');
+        if (!vimeoIframes.length) return Promise.resolve(false);
+
+        return loadScriptOnce('hc-vimeo-api', 'https://player.vimeo.com/api/player.js')
+          .then(function(ok) {
+            if (!ok || !window.Vimeo || !window.Vimeo.Player) return false;
+
+            vimeoIframes.forEach(function(iframe) {
+              if (iframe.dataset.hcBound === '1') return;
+              if (!iframe.getAttribute('src')) return;
+
+              iframe.dataset.hcBound = '1';
+              try {
+                var player = new window.Vimeo.Player(iframe);
+                player.on('play', pauseForVideo);
+                player.on('pause', resumeFromVideo);
+                player.on('ended', resumeFromVideo);
+              } catch (e) {}
+            });
+
+            return true;
+          })
+          .catch(function(){ return false; });
+      }
+
+      function bindIframePlayersSoon() {
+        window.setTimeout(function() { initYouTubePlayers(); initVimeoPlayers(); }, 250);
+      }
+
+      track.addEventListener('transitionend', function() {
+        try { if (window.lazyLoadInstance) window.lazyLoadInstance.update(); } catch(e) {}
+        bindIframePlayersSoon();
+        bindGifEndSwap(root);
+        bindVideoCovers(root);
+      });
+
+      bindIframePlayersSoon();
+      bindGifEndSwap(root);
+      bindVideoCovers(root);
+
+      update();
+      startAutoplay();
+    }
+
+    function boot(sectionId) {
+      ensureInterLoaded();
+      initLazy();
+      initHeaderCarousel(sectionId);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() { boot('{{ section.id }}'); });
+
+    if (Shopify.designMode) {
+      document.addEventListener('shopify:section:load', function(e) {
+        if (e.detail && e.detail.sectionId) boot(e.detail.sectionId);
+      });
+    }
+  })();
+</script>
+{% endif %}
+{% schema %}
+{
+  "name": "Video With Text",
+  "tag": "div",
+  "class": "",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_section",
+      "label": "Show section",
+      "default": true
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video With Text"
+    }
+  ]
+}
+{% endschema %}

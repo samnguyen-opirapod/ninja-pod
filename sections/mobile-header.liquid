@@ -1,0 +1,152 @@
+<link href="{{ 'mobile-header.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'header.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+#shopify-section-mobile-header {
+    
+    z-index: 10;
+    --vertical-paddings: 13px;
+    --header-alignment: flex-start;
+    --left-padding: 16px;
+    --right-padding: 10px;
+        
+      
+      --layout-text-color:
+        0,
+        0, 
+        0;
+      --layout-background-color:
+        255,
+        255, 
+        255;
+    
+}
+</style>
+<mobile-sticky-header>
+
+    <header class="mobile-header  color-custom no-default-color">
+        <div class="mobile-header__content  mobile-header__content--"><link href="{{ 'logo.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+
+    
+    
+    #shopify-section-mobile-header {
+        --logo-font-family: "system_ui", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+        --logo-font-style: normal;
+        --logo-font-weight: 400;
+        --logo-font-size: 20px;
+        --logo-vertical-alignment: ;
+        --logo-horizontal-alignment: center;
+        --logo-height: 48px;
+    }    
+</style>
+
+<div class="logo logo--header logo--compact logo--center logo--rotate color-custom" data-block-index="" ><a class="logo__image " href="{{ routes.root_url }}" aria-label="NinjaPOD" >{% if section.settings.logo != blank %}<img src="{{ section.settings.logo | image_url: width: 320 }}" alt="{{ shop.name | escape }}" style="width:{{ section.settings.logo_width }}px;height:auto;max-height:48px;object-fit:contain">{% else %}
+                
+
+                
+<img srcset="{{ 'Ninja_POD_Text.png' | asset_url }} 165w,{{ 'Ninja_POD_Text.png' | asset_url }} 375w,{{ 'Ninja_POD_Text.png' | asset_url }}"
+                        src="{{ 'Ninja_POD_Text.png' | asset_url }}"
+                        loading="lazy"
+                        draggable="false"
+                        width="111"
+                        height="48"
+                        sizes="calc(111px * 1)"
+                        alt="NinjaPOD"
+                        class="logo__image-item logo__image-item--solid"
+                    /> 
+                
+            {% endif %}</a></div> <link href="{{ 'miscellaneous.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'search.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'cart.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'social-media.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'account.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'menu.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'localization.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<div class="miscellaneous-container miscellaneous-container-- miscellaneous-container-- miscellaneous-container--header miscellaneous-container--flex-end" style="--miscellaneous-vertical-alignment: ;
+--miscellaneous-horizontal-alignment: flex-end;
+--miscellaneous-view: ; --item-index: 2" >
+    <div class="miscellaneous__items miscellaneous__items-- miscellaneous__items-- ">
+        
+        
+        
+        
+        
+        
+            <div class="miscellaneous__subblock miscellaneous__subblock-- miscellaneous__subblock--horizontal-flex-end miscellaneous__subblock--vertical-">
+                
+                
+                
+                
+                    
+<link href="{{ 'burger-menu.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+
+</style> <div class="burger-menu-block burger-menu-block--mobile-header burger-menu-block--" >
+    <div class="burger-menu-container 
+                burger-menu-container--contrast
+                buttons-zoom
+                burger-menu-container--packed">
+        <burger-menu>
+        <button class="burger-menu  color-custom  burger-menu--packed" tabindex="0" aria-label="Open burger menu">  
+            <span class="burger-menu__icon">
+                
+                    
+                        
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 5V6.5H20V5H4ZM4 12.75H20V11.25H4V12.75ZM4 19H20V17.5H4V19Z"/>
+        </svg>
+                     
+                
+            </span>
+        </button>
+        </burger-menu>
+    </div>
+</div>
+                
+            </div>
+        
+    </div>
+</div></div> 
+    </header>
+
+</mobile-sticky-header>
+
+<style data-shopify>
+.mobile-header__content {
+    --blocks-amount: 2;
+}
+</style>
+
+{% schema %}
+{
+  "name": "Mobile header",
+  "tag": "div",
+  "class": "",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Mobile logo"
+    },
+    {
+      "type": "range",
+      "id": "logo_width",
+      "label": "Mobile logo width",
+      "min": 60,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 120
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mobile header"
+    }
+  ]
+}
+{% endschema %}

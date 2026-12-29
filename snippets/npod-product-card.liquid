@@ -1,0 +1,143 @@
+{% comment %}
+  Renders a product card for collection grids.
+  Accepts:
+  - product: {Object}
+  - section_id: {String}
+  - card_aspect: {String} optional, 'original' or 'square'
+{% endcomment %}
+{%- liquid
+  assign card_aspect = card_aspect | default: 'original'
+  assign ratio_class = 'ratio-original'
+  if card_aspect == 'square'
+    assign ratio_class = 'ratio-square'
+  endif
+  assign featured = product.featured_image
+  assign second_image = product.images[1]
+  assign color_option = nil
+  for option in product.options_with_values
+    assign option_name_down = option.name | downcase
+    if option_name_down == 'color' or option_name_down == 'colour'
+      assign color_option = option
+      break
+    endif
+  endfor
+  assign swatch_count = 0
+  if color_option
+    assign swatch_count = color_option.values | size
+  endif
+-%}
+
+<link href="{{ 'component-rating.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<div class="card-container">
+  <a class="card card-js" href="{{ product.url | within: collection }}" draggable="false">
+    <div class="card__picture-wrapper">
+      <div class="card__picture">
+        <div class="card__product-image {{ ratio_class }}{% if second_image %} card__product-image--hover-effect card__product-image--show-second have-second-img{% endif %}">
+          {%- if featured -%}
+            <img
+              draggable="false"
+              src="{{ featured | image_url }}"
+              alt="{{ featured.alt | default: product.title | escape }}"
+              loading="lazy"
+              width="800"
+              height="800"
+              class="card__image"
+            >
+            {%- if second_image -%}
+              <img
+                draggable="false"
+                src="{{ second_image | image_url }}"
+                alt="{{ product.title | escape }}"
+                loading="lazy"
+                width="800"
+                height="800"
+                class="card__image card__image--second"
+              >
+            {%- endif -%}
+          {%- else -%}
+            {{ 'product-1' | placeholder_svg_tag: 'card__image placeholder-svg' }}
+          {%- endif -%}
+        </div>
+      </div>
+      <div class="card__badges card__badges--contrast">
+        {%- if product.available == false -%}
+          <span class="badge badge--sold-out">Sold out</span>
+        {%- endif -%}
+      </div>
+    </div>
+    <div class="card__content card__content--left">
+      <div class="card__info">
+        <div class="card__product-info">
+          <div class="card__title card__title--contrast" data-name-characters="100">
+            <p class="card__title-text card__title-js" style="font-size:16px;">{{ product.title | escape }}</p>
+          </div>
+          <div class="" style="font-weight:bold;font: var(--accent-body-l-font);">
+            {%- if product.price_varies -%}
+              <span style="font-size:14px;">From</span> <span style="font-size:16px;">{{ product.price_min | money }}</span>
+            {%- else -%}
+              <span style="font-size:16px;">{{ product.price | money }}</span>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+
+      {%- if color_option and swatch_count > 0 -%}
+        <div class="swatches-containers-wrapper">
+          <div class="swatches_container">
+            <div class="card__colors card__colors-- card__colors--{{ product.id }}">
+              {%- assign shown = 0 -%}
+              {%- for color_value in color_option.values -%}
+                {%- if shown >= 6 -%}{%- break -%}{%- endif -%}
+                {%- liquid
+                  assign color_handle = color_value | handleize
+                  capture swatch_hex
+                    render 'npod-color-hex', color_name: color_value
+                  endcapture
+                  assign swatch_hex = swatch_hex | strip
+                  assign variant_for_color = nil
+                  for v in product.variants
+                    if v.option1 == color_value or v.option2 == color_value or v.option3 == color_value
+                      assign variant_for_color = v
+                      break
+                    endif
+                  endfor
+                  assign variant_image = nil
+                  if variant_for_color and variant_for_color.featured_image
+                    assign variant_image = variant_for_color.featured_image
+                  elsif variant_for_color and variant_for_color.image
+                    assign variant_image = variant_for_color.image
+                  else
+                    assign variant_image = featured
+                  endif
+                  assign swatch_url = product.url
+                  if variant_for_color
+                    assign swatch_url = product.url | append: '?variant=' | append: variant_for_color.id
+                  endif
+                -%}
+                <button
+                  type="button"
+                  class="colorOptionButton relative m-2 flex h-8 w-8 items-center justify-center overflow-hidden rounded border border-black/40 bg-contain outline outline-2 outline-offset-2 hover:outline hover:outline-2 hover:outline-offset-2 hover:outline-rush-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  style="background-color: {{ swatch_hex }}; background-image: none; border: 1px solid rgba(0, 0, 0, 0.25);"
+                  title="{{ color_value | escape }}"
+                  aria-label="{{ color_value | escape }}"
+                  data-variant-id="{{ variant_for_color.id }}"
+                  data-product-url="{{ swatch_url }}"
+                  data-image-src="{{ variant_image | image_url }}"
+                  onclick="event.preventDefault(); event.stopPropagation(); var card=this.closest('.card-container'); if(card){var img=card.querySelector('.card__image:not(.card__image--second)'); if(img && this.dataset.imageSrc){img.src=this.dataset.imageSrc; img.srcset=this.dataset.imageSrc;} var link=card.querySelector('a.card-js'); if(link && this.dataset.productUrl){link.href=this.dataset.productUrl;}}"
+                >
+                  <span class="sr-only">{{ color_value | escape }}</span>
+                </button>
+                {%- assign shown = shown | plus: 1 -%}
+              {%- endfor -%}
+              {%- if swatch_count > 6 -%}
+                {%- assign overflow = swatch_count | minus: 6 -%}
+                <span class="colorOptionButton relative m-2 flex h-8 w-8 items-center justify-center overflow-hidden rounded text-xs font-semibold" style="background-color: #ffffff; border: 1px solid rgba(0, 0, 0, 0.25);" aria-label="{{ overflow }} more colors">+{{ overflow }}</span>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
+      {%- endif -%}
+    </div>
+  </a>
+  <quick-view-drawer></quick-view-drawer>
+</div>

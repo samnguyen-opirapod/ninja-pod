@@ -1,0 +1,214 @@
+<link href="{{ 'section-blog-post.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-rte.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-share.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-image-grid.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<script src="{{ 'product-modal.js' | asset_url }}" defer="defer"></script>
+<style data-shopify>
+#shopify-section-{{ section.id }} {
+  --padding-top: 0px;
+  --padding-bottom: -160px;
+  
+}
+.share__icon, 
+.share-list__icon {
+  height: 24px;
+}
+
+@media screen and (max-width: 920px) {
+  .share__icon, 
+  .share-list__icon {
+    height: 24px;
+  }
+
+  #shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+  }
+}
+</style>
+
+
+<div class="blog-post ordinal-section ordinal-section--compact   "> 
+  <article class="article-template" itemscope itemtype="http://schema.org/BlogPosting"><div class="page-width  page-width--1400  section-padding--compact" >
+              <div class="title-block wide">
+                <h1 class="article__title  article__title--contrast" itemprop="headline">{{ article.title | escape }}</h1><div class="article-card__item info info--contrast "><span class="info__date">{{ article.published_at | date: '%b %e, %Y' }}</span></div></div>
+            </div><div class="content-block page-width  page-width--1400  section-padding--compact" itemprop="articleBody" >
+              <div class="article__content  body-text--contrast wide rte">
+                {{ article.content }}
+              </div>
+            </div>
+<div class="share page-width  page-width--1400  section-padding--compact" >
+              <div class="wide">
+                
+<ul class="share-list share-list--contrast" ><li class="share-list__item hover-opacity">
+        <a
+          class="share-list__link"
+          href="//www.facebook.com/sharer.php?u={{ canonical_url | url_encode }}"
+          target="_blank"
+          rel="noopener">
+          <span class="share-list__icon">
+            
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M20 0C8.95431 0 0 8.95431 0 20C0 29.9826 7.31366 38.257 16.875 39.7573V25.7812H11.7969V20H16.875V15.5938C16.875 10.582 19.8594 7.8125 24.4297 7.8125C26.6172 7.8125 28.9062 8.20312 28.9062 8.20312V13.125H26.3828C23.8984 13.125 23.125 14.668 23.125 16.25V20H28.6719L27.7852 25.7812H23.125V39.7573C32.6863 38.257 40 29.9826 40 20C40 8.95431 31.0457 0 20 0Z"/>
+        </svg>
+          </span>
+          
+          <span class="share-list__title" aria-hidden="true">Share</span>
+          
+          <span class="visually-hidden visually-hidden--inline">Opens in a new window.</span>
+        </a>
+      </li><li class="share-list__item hover-opacity">
+        <a
+          class="share-list__link"
+          href="//twitter.com/share?text=&amp;url={{ canonical_url | url_encode }}"
+          target="_blank"
+          rel="noopener">
+          <span class="share-list__icon">
+            
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_2811_122765)">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M20 0C8.95431 0 0 8.95431 0 20C0 31.0457 8.95431 40 20 40C31.0457 40 40 31.0457 40 20C40 8.95431 31.0457 0 20 0ZM31.2176 8L22.2831 18.1623H22.2829L32 32H24.8535L18.3099 22.6818L10.1174 32H8L17.3697 21.3432L8 8H15.1465L21.3427 16.8239L29.1004 8H31.2176ZM18.4337 20.132L19.3831 21.4606L19.3833 21.4604V21.461L25.8494 30.5111H29.1014L21.1775 19.4204L20.2281 18.0918L14.1321 9.55953H10.8802L18.4337 20.132Z"/>
+            </g>
+            <defs>
+            <clipPath id="clip0_2811_122765">
+            <rect width="40" height="40" rx="20" fill="white"/>
+            </clipPath>
+            </defs>
+        </svg>
+          </span>
+          
+          <span class="share-list__title" aria-hidden="true">Tweet</span>
+          
+          <span class="visually-hidden visually-hidden--inline">Opens in a new window.</span>
+        </a>
+      </li><li class="share-list__item hover-opacity">
+        <a
+          class="share-list__link"
+          href="//pinterest.com/pin/create/button/?url={{ canonical_url | url_encode }}&amp;media=Liquid error (snippets/share line 42): invalid url input&amp;description="
+          target="_blank"
+          rel="noopener">
+          <span class="share-list__icon">
+            
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M20 0C8.95431 0 0 8.95431 0 20C0 31.0457 8.95431 40 20 40C31.0457 40 40 31.0457 40 20C40 8.95431 31.0457 0 20 0ZM8 19.9951C8 13.3706 13.3608 8 19.9951 8C26.6195 8 31.9901 13.3706 32 20.0049C32 26.6294 26.6294 32 20.0049 32C18.761 32 17.5763 31.8124 16.4508 31.4669C16.9445 30.6672 17.675 29.3641 17.9416 28.3176L18.6919 25.4644C19.0769 26.2147 20.2221 26.8466 21.4364 26.8466C25.0498 26.8466 27.6561 23.5195 27.6561 19.383C27.6561 15.4142 24.4179 12.4525 20.2616 12.4525C15.0786 12.4525 12.334 15.9276 12.334 19.7088C12.334 21.4661 13.262 23.6577 14.7429 24.3686C14.97 24.4772 15.0983 24.4278 15.1477 24.2106C15.1641 24.1409 15.2095 23.9586 15.2633 23.7424C15.339 23.4384 15.4314 23.0675 15.4833 22.8482C15.513 22.7297 15.5031 22.6211 15.4044 22.5027C14.9107 21.9004 14.5158 20.7947 14.5158 19.768C14.5158 17.1222 16.52 14.5652 19.9358 14.5652C22.8877 14.5652 24.9511 16.5693 24.9511 19.4422C24.9511 22.6804 23.3122 24.9313 21.1798 24.9313C20.0049 24.9313 19.1164 23.9539 19.4027 22.7594C19.5257 22.2497 19.6875 21.7263 19.8449 21.2172C20.1296 20.2963 20.3998 19.4222 20.3998 18.761C20.3998 17.8429 19.9062 17.0728 18.8795 17.0728C17.675 17.0728 16.7075 18.3167 16.7075 19.9852C16.7075 21.0416 17.0629 21.7622 17.0629 21.7622C17.0629 21.7622 15.8782 26.7873 15.661 27.7252C15.4241 28.7618 15.513 30.2229 15.6216 31.1707C11.1592 29.4233 8 25.0794 8 19.9951Z"/>
+        </svg>
+          </span>
+          
+          <span class="social-sharing__title" aria-hidden="true">Pin it</span>
+          
+          <span class="visually-hidden visually-hidden--inline">Opens in a new window.</span>
+        </a>
+      </li><li class="share-list__item hover-opacity">
+          <div id="Share-template--26192997810497__main-article" class="share-list__link copy-link">
+            <span class="share-list__icon">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_7075_275478)">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M20 0H0V20H20V0ZM14.0029 4.41782C14.3568 4.5644 14.6783 4.77924 14.9491 5.05008C15.2199 5.32092 15.4348 5.64246 15.5814 5.99632C15.7279 6.35019 15.8034 6.72946 15.8034 7.11248C15.8034 7.49551 15.7279 7.87478 15.5814 8.22865C15.4348 8.58252 15.2199 8.90404 14.9491 9.17488L12.4742 11.6497C12.1683 11.9555 11.7983 12.1894 11.3909 12.3345C10.9835 12.4796 10.5489 12.5324 10.1187 12.4889C9.68841 12.4455 9.27313 12.3069 8.903 12.0832C8.53286 11.8596 8.21707 11.5564 7.9785 11.1957L8.8379 10.3363C8.92115 10.5173 9.03496 10.6826 9.17437 10.8248C9.50285 11.1525 9.94787 11.3365 10.4118 11.3365C10.8758 11.3365 11.3208 11.1525 11.6492 10.8248L14.1241 8.34994C14.2866 8.18743 14.4155 7.99451 14.5035 7.78219C14.5914 7.56986 14.6367 7.34229 14.6367 7.11248C14.6367 6.88266 14.5914 6.65509 14.5035 6.44277C14.4156 6.23044 14.2866 6.03751 14.1241 5.875C13.9616 5.7125 13.7687 5.58359 13.5564 5.49564C13.344 5.40769 13.1165 5.36241 12.8866 5.36241C12.4225 5.36241 11.9774 5.54678 11.6492 5.87497L10.955 6.56914C10.5022 6.40736 10.0242 6.32675 9.54333 6.33102L10.8243 5.05008C11.0951 4.77924 11.4166 4.5644 11.7706 4.41782C12.1244 4.27124 12.5037 4.1958 12.8867 4.1958C13.2697 4.1958 13.649 4.27124 14.0029 4.41782ZM7.11361 14.6317C7.57641 14.6328 8.02077 14.4504 8.34945 14.1246L9.04365 13.4305C9.49655 13.5924 9.97441 13.6729 10.4553 13.6686L9.17437 14.9496C8.62741 15.4966 7.88554 15.8039 7.11199 15.8039C6.33844 15.8039 5.59657 15.4966 5.04959 14.9496C4.50261 14.4026 4.19531 13.6608 4.19531 12.8872C4.19531 12.1137 4.50261 11.3718 5.04959 10.8248L7.5245 8.35C7.83038 8.04429 8.20041 7.81041 8.6078 7.66527C9.01518 7.52014 9.44976 7.4674 9.88003 7.51085C10.3103 7.5543 10.7255 7.69287 11.0956 7.91652C11.4658 8.14017 11.7816 8.44331 12.0202 8.80401L11.1607 9.66337C11.0776 9.48236 10.9637 9.3171 10.8243 9.17488C10.4959 8.84717 10.0508 8.66314 9.58685 8.66314C9.12292 8.66314 8.67789 8.84717 8.34945 9.17488L5.87459 11.6497C5.54879 11.9784 5.36643 12.4228 5.36744 12.8856C5.36846 13.3484 5.55275 13.7919 5.88 14.1192C6.20725 14.4464 6.65081 14.6307 7.11361 14.6317Z"/>
+                </g>
+                <defs>
+                <clipPath id="clip0_7075_275478">
+                <rect width="20" height="20" rx="10" fill="white"/>
+                </clipPath>
+                </defs>
+                </svg>            
+            </span>
+            
+              <span class="social-sharing__title copy-label" aria-hidden="true">Copy link</span>
+            
+              <span class="copy-success">Copied!</span>
+          </div>
+        <script>
+          document.querySelector('.copy-link').addEventListener('click', (event) => {
+            event.preventDefault()
+            navigator.clipboard.writeText(window.location.href).then(function () {
+              if (document.querySelector('.copy-label')) document.querySelector('.copy-label').style.display = 'none'
+              document.querySelector('.copy-success').style.display = 'block'
+            })
+            setTimeout(() => {
+              if (document.querySelector('.copy-label')) document.querySelector('.copy-label').style.display = 'block'
+              document.querySelector('.copy-success').style.display = 'none'
+            }, 1600)
+          })
+        </script>
+      </li></ul>
+  
+              </div>
+            </div><div class="navigation-block page-width  page-width--1400  section-padding--compact" >
+              <ul class="article__navigation  wide">
+                <li class="article__navigation-prev">
+                    <a class="article__navigation-link icon-button link-button button--contrast " href="/blogs/whats-new/action-needed-update-your-billing-method" >
+                      <span class="article__navigation-icon">
+                        
+                            
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M8.24894 6.8735L3.87194 11.2495H22.9609V12.7495H3.87194L8.24894 17.1255L7.18794 18.1865L1.00094 11.9995L7.18794 5.8125L8.24894 6.8735Z"/>
+        </svg>
+                        
+                      </span>
+                      <span class="article__navigation-button icon-button__title">Previous post</span>
+                    </a>
+                </li>
+                <li class="article__navigation-next">
+                    <a class="article__navigation-link icon-button link-button button--contrast " href="/blogs/whats-new/important-update-to-ninja-pod-pricing-please-review-your-margins" >
+                      <span class="article__navigation-button icon-button__title">Next post</span>
+                      <span class="article__navigation-icon">
+                        
+                            
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M15.712 6.8735L20.089 11.2495H1V12.7495H20.089L15.712 17.1255L16.773 18.1865L22.96 11.9995L16.773 5.8125L15.712 6.8735Z"/>
+        </svg>
+                        
+                      </span>
+                    </a>
+                </li>
+                <li class="article__navigation-back buttons-zoom">
+                  <a href="/blogs/whats-new" class="article-template__link outlined-button button--contrast">
+                    Go to blog
+                  </a>
+                </li>
+              </ul>
+            </div></article>
+</div>
+
+<script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "Article",
+    "articleBody": "Make Every Package Look More Professional\n\nWe’re excited to announce a new feature that helps you strengthen your brand with every order:You can now display your store’s name and address on shipping labels.\nTo start using it, just follow these quick steps:\n\nGo to the Ninja Print on Demand app in your Shopify dashboard\nClick on Settings\nEnter your Store Name and Return Address\nClick Save\n\nOnce updated, your brand details will appear on all outgoing shipments—no extra work needed.\nWhy it matters:✔️Gives your brand more visibility✔️Reduces customer confusion✔️Delivers a more polished unboxing experienceThis feature is available now—make sure to update your info to take full advantage.\nThanks for growing with Ninja Print on Demand. We’re always here to help your brand stand out.\n—The Ninja Print on Demand TeamSupport that delivers, just like your brand.",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": {{ shop.url | append: article.url | json }}},
+    "headline": {{ article.title | json }},
+    
+      "description": "You can now display your store’s name and address on shipping labels.",
+    
+    
+      "image": [{% if article.image %}{{ article.image | image_url: width: 1200 | prepend: "https:" | json }}{% endif %}],
+    
+    "datePublished": "{{ article.published_at | date: "%Y-%m-%dT%H:%M:%S%z" }}",
+    "dateCreated": "{{ article.created_at | date: "%Y-%m-%dT%H:%M:%S%z" }}",
+    "author": {
+      "@type": "Person",
+      "name": "Victoria Caceres"
+    },
+    "publisher": {
+      "@type": "Organization",
+      
+      "name": "NinjaPOD"
+    }
+  }
+  </script>
+
+
+
+{% schema %}
+{
+  "name": "Article",
+  "tag": "article",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Article"
+    }
+  ]
+}
+{% endschema %}

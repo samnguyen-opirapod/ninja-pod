@@ -1,0 +1,125 @@
+{% if section.settings.show_section %}
+<link href="{{ 'component-product-features.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'content-fonts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-multicolumn.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+        --padding-top: 32px;
+        --padding-bottom: 32px;
+        --text-alignment: flex-start;
+
+        
+            --image-radius: 0px;
+        
+
+        
+          
+        background-color: rgb(var(--layout-background-color));
+        color: rgb(var(--layout-text-color));
+    }
+
+    @media screen and (max-width: 920px) {
+        #shopify-section-{{ section.id }} {
+            --padding-top: 24px;
+            --padding-bottom: 24px;
+        }
+    }
+</style>
+<div class="multicolumn product-labels color-default  ordinal-section ordinal-section--compact   product-labels--compact product-labels--grid  section-padding--compact page-width  page-width--1400">
+      
+        <div class="multicolumn__header product-labels__header ">
+            
+            
+                <h2 class="content-heading  content-heading--contrast heading_m">{{ section.settings.heading }}</h2>
+            
+        </div>
+    
+    <div
+    class="mobile-grid-1 product-labels__container product-labels__container--2 " 
+    data-count="2" data-count-mobile="1">
+                    <div  class="product-labels__item-wrapper
+                     
+                    ">
+                        <div class="product-labels__item multicolumn__item flex-start">
+                            <double-hover><a href="/pages/get-started#connect-shopify" target="_blank" class="multicolumn__item-link double-hover">
+                                <div class="multicolumn__info" style="text-align: start;">
+                                    
+                                        <p class="multicolumn__card-title  card__title--contrast heading_xs">Sell on your Shopify store</p>
+                                    
+                                    
+                                        <div class="multicolumn__card-text card__short-description--contrast richtext  body_m">
+                                            <object>
+                                            <p>Connect your Shopify store and publish products straight to it. Orders come to us automatically, and we print, pack and ship them with your store name on the label.</p>
+                                            </object>
+                                        </div>
+                                    
+                                    
+                                        <div class="multicolumn__card-button buttons-zoom elem-hover elem-hover--outlined ">
+                                            <object><a href="/pages/get-started#connect-shopify" target="_blank" class="outlined-button button--contrast ">
+                                            Connect Shopify
+                                            </a></object>
+                                        </div>
+                                    
+                                </div>
+                            </a></double-hover> 
+                        </div>
+                    </div>
+                    
+
+                    <div  class="product-labels__item-wrapper
+                     
+                    ">
+                        <div class="product-labels__item multicolumn__item flex-start">
+                            <double-hover><a href="/pages/quick-stores-guide" target="_blank" class="multicolumn__item-link double-hover">
+                                <div class="multicolumn__info" style="text-align: start;">
+                                    
+                                        <p class="multicolumn__card-title  card__title--contrast heading_xs">No Shopify? Try NinjaPOD Quick Stores</p>
+                                    
+                                    
+                                        <div class="multicolumn__card-text card__short-description--contrast richtext  body_m">
+                                            <object>
+                                            <p>We host a store for you with its own link. Pick your products, set your prices and share your link. We take the payment, print and ship each order, and pay your earnings to your bank.</p>
+                                            </object>
+                                        </div>
+                                    
+                                    
+                                        <div class="multicolumn__card-button buttons-zoom elem-hover elem-hover--outlined ">
+                                            <object><a href="/pages/quick-stores-guide" target="_blank" class="outlined-button button--contrast ">
+                                            How Quick Stores work
+                                            </a></object>
+                                        </div>
+                                    
+                                </div>
+                            </a></double-hover> 
+                        </div>
+                    </div>
+                    
+</div>
+</div>
+{% endif %}
+{% schema %}
+{
+  "name": "Two Ways to Sell",
+  "tag": "section",
+  "class": "multicolumn icons_with_text",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_section",
+      "label": "Show section",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Two ways to sell"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Two Ways to Sell"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,151 @@
+<link href="{{ 'content-fonts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-banner.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'section-image-banner.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+{%- liquid
+  assign banner_image = section.settings.image
+  assign subheading = section.settings.subheading
+  assign heading = section.settings.heading
+  assign text = section.settings.text
+  assign button_label = section.settings.button_label
+  assign button_link = section.settings.button_link
+-%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --vertical-position: center;
+    --horizontal-position: center;
+    --overlay-background: linear-gradient(115deg, rgba(251, 51, 166, 1), rgba(127, 72, 176, 1) 50%, rgba(48, 145, 211, 1) 100%);
+    --section-height: 35vh;
+    --video-mobile-height: 30vh;
+    --banner-overlay-opacity: 0.07;
+    position: relative;
+    --layout-text-color: 255, 255, 255;
+    --layout-background-color: 0, 0, 0;
+    color: rgb(var(--layout-text-color));
+  }
+  #shopify-section-{{ section.id }} .banner__content {
+    background-color: rgb(var(--layout-background-color));
+    color: rgb(var(--layout-text-color));
+  }
+  #shopify-section-{{ section.id }} .hidden-backgroud .banner__content-wrapper,
+  #shopify-section-{{ section.id }} .banner__content {
+    background-color: transparent;
+  }
+  @media screen and (max-width: 920px) {
+    #shopify-section-{{ section.id }} {
+      --padding-top: 0px;
+      --padding-bottom: 0px;
+    }
+    #shopify-section-{{ section.id }}:first-child,
+    #shopify-section-{{ section.id }}:first-child .overlapping-section .overlapping-content-js {
+      margin-top: 0 !important;
+    }
+  }
+  #shopify-section-{{ section.id }} .banner__media::after {
+    opacity: var(--banner-overlay-opacity);
+    background: var(--overlay-background);
+  }
+  #shopify-section-{{ section.id }}:first-child .overlapping-section {
+    padding-bottom: 0 !important;
+    padding-top: 0 !important;
+  }
+</style>
+
+<div class="image-banner banner banner--compact banner--full-width ordinal-section ordinal-section--compact color-custom no-default-color">
+  <div class="banner__wrapper over">
+    <div class="banner__media image-banner__media overlapping-container-js">
+      <div class="image-banner__media-block one-child">
+        {%- if banner_image != blank -%}
+          <img
+            src="{{ banner_image | image_url }}"
+            alt="{{ banner_image.alt | default: heading | escape }}"
+            draggable="false"
+            width="{{ banner_image.width | default: 3200 }}"
+            height="{{ banner_image.height | default: 3200 }}"
+            class="banner__image image-banner__image"
+            style="object-position: 50.0% 50.0%;"
+          >
+        {%- else -%}
+          <img
+            src="{{ 'cloth.png' | asset_url }}"
+            alt="{{ heading | escape }}"
+            draggable="false"
+            width="3200"
+            height="3200"
+            class="banner__image image-banner__image"
+            style="object-position: 50.0% 50.0%;"
+          >
+        {%- endif -%}
+      </div>
+    </div>
+    <div class="banner__content overlapping-content-js narrow-container hidden-backgroud" data-bg="0, 0, 0" data-color="255, 255, 255">
+      <div class="banner__content-wrapper buttons-zoom start" style="text-align: start;">
+        {%- if subheading != blank -%}
+          <h3 class="content-subheading content-subheading--contrast">{{ subheading }}</h3>
+        {%- endif -%}
+        {%- if heading != blank -%}
+          <h2 class="content-heading content-heading--contrast heading_m">{{ heading }}</h2>
+        {%- endif -%}
+        {%- if text != blank -%}
+          <div class="content-text content-text--contrast dim richtext">
+            <p>{{ text }}</p>
+          </div>
+        {%- endif -%}
+        {%- if button_label != blank and button_link != blank -%}
+          <a class="solid-button button--contrast" href="{{ button_link }}"><span class="button-label">{{ button_label }}</span></a>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Image banner",
+  "tag": "section",
+  "class": "image-banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Banner image"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Ninja Print on Demand Demo Store"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your Merch Store Here"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Browse our handpicked collection of standout graphics and unique artwork. These designs are our top picks, made to bring style and creativity to your wardrobe"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image banner"
+    }
+  ]
+}
+{% endschema %}

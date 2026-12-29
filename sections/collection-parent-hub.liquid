@@ -1,0 +1,196 @@
+{{ 'npod-collection-tailwind.css' | asset_url | stylesheet_tag }}
+
+<div class="mx-auto max-w-[1440px] px-6 py-8">
+  <h1 class="text-center text-3xl md:text-4xl font-semibold" style="margin: 0 0 8px 0;">{{ collection.title | escape }}</h1>
+
+  {%- liquid
+    assign parent_handle = collection.handle
+    assign has_children = false
+  -%}
+
+  <div class="my-8 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-4 lg:grid-cols-4 lg:gap-8">
+    {%- case parent_handle -%}
+      {%- when 'tshirts' -%}
+        {%- assign has_children = true -%}
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/short-sleeve-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Short Sleeve T-Shirts</p>
+          <img alt="Short Sleeve T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '7ec2ffe04bec1b6189c7bdce981b8b937437f604-800x900_bbdc44f4-c5de-4bf8-9fc1-b17a8a4b6f20.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/long-sleeve-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Long Sleeve T-Shirts</p>
+          <img alt="Long Sleeve T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '54d4588e12acca333ef77c14ac14434a0cbabd0d-800x900_2f01fe59-1486-44a0-b025-d061265d35dd.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/soft-tri-blend-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Soft Tri Blend T-Shirts</p>
+          <img alt="Soft Tri Blend T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ 'cbb7020a0df8726139bc0465299de81c7e984dcd-800x900_ebc52722-76a5-4c26-93b9-2a78b230998f.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/performance-shirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Performance Shirts</p>
+          <img alt="Performance Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '42e5537fd8bfffdc790329b02c6b7a10c6789865-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/tank-tops-sleeveless">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Tank Tops &amp; Sleeveless</p>
+          <img alt="Tank Tops &amp; Sleeveless" loading="lazy" width="800" height="900" decoding="async" src="{{ '6dc7fb8203ec0df8f348d6157cd632e5e4ad3281-800x900_045127fd-3e29-4228-93cf-35dc0865d502.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/womens-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Women's T-Shirts</p>
+          <img alt="Women's T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '3bfe39bfe943a6194691acc39f67a31c72a3d7ed-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/kids-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Kids T-Shirts</p>
+          <img alt="Kids T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '3367e8bb0093afe609f6a6c997ca60f1382d6529-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/vneck-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">V-Neck T-Shirts</p>
+          <img alt="V-Neck T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '01646ae5b4fd4d1664add4d9a11026a2501b001c-800x900_f4bbe3d8-02dc-4e1a-940d-b90d46a8fa58.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/pocket-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Pocket T-Shirts</p>
+          <img alt="Pocket T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ 'd85be106a3c1dd3081b8b078368299ccdaa2f214-800x900_7a1a4073-0543-4623-bfd7-bbf9fba7aa1d.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/tie-dye-shirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Tie Dye Shirts</p>
+          <img alt="Tie Dye Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '75f84121ab812b034924b6c6e48756400e5fc3c6-800x900_7218c306-88aa-4146-9150-c9a89dd85f9b.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/baseball-tees">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Baseball Tees</p>
+          <img alt="Baseball Tees" loading="lazy" width="800" height="900" decoding="async" src="{{ '989a642816776dc7e964062226f31c9efa2901d1-800x900_606e6a0e-35b0-42ec-b4b8-1fe0e7227e60.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/shirts-made-in-the-usa">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Shirts Made in the USA</p>
+          <img alt="Shirts Made in the USA" loading="lazy" width="800" height="900" decoding="async" src="{{ 'dde2a6811f3d50df18a1c91a333906853d703ae9-800x900_c6896c92-2012-48ca-b82d-2db38e44dae5.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/sustainable-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Sustainable T-Shirts</p>
+          <img alt="Sustainable T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '5cfcd54a11f57a89fb8e2971c083b0f4692d0e83-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/safety-shirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Safety Shirts</p>
+          <img alt="Safety Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ 'c888666d5ef9e00b774328839ea3fcea77bb6cf6-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/tall-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Tall T-Shirts</p>
+          <img alt="Tall T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '581c4ae30d0c40a11878b7cf981fbd1633dc40ae-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/ringer-tees">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Ringer Tees</p>
+          <img alt="Ringer Tees" loading="lazy" width="800" height="900" decoding="async" src="{{ 'd8fe5ab591a63d9d0aa8425115f7e11b43ccb168-800x900_d9ba20cd-8a91-4b17-bb7a-2a15c413f2b0.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/crop-tops">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Crop Tops</p>
+          <img alt="Crop Tops" loading="lazy" width="800" height="900" decoding="async" src="{{ '3db729e94c540807b61f0474469fa8065cd7fed9-800x900.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/all-tshirts">
+          <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">All T-Shirts</p>
+          <img alt="All T-Shirts" loading="lazy" width="800" height="900" decoding="async" src="{{ 'e95ebc68b09c738cc6b7ed98efed38b9ec3fc096-800x900_1d1f1e9d-cc80-499f-8eb7-1b694b63222f.jpg' | asset_url }}" style="color: transparent;">
+        </a>
+
+      {%- when 'hoodies-sweatshirts' -%}
+        {%- assign has_children = true -%}
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/hoodies"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Hoodies</p><img alt="Hoodies" loading="lazy" width="800" height="900" decoding="async" src="{{ '3bd0e12386dba7453ea37cf90017efec42cc78f1-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/crewneck-sweatshirts"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Crewneck Sweatshirts</p><img alt="Crewneck Sweatshirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '52da737c3cde02d339aa0c82685cad59d937345b-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/quarter-zip-pullovers"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Quarter Zip Pullovers</p><img alt="Quarter Zip Pullovers" loading="lazy" width="800" height="900" decoding="async" src="{{ '902d7f9140cfd5bd80b8f31c787507e2a89fdb34-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/zip-up-hoodies"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Zip Up Hoodies</p><img alt="Zip Up Hoodies" loading="lazy" width="800" height="900" decoding="async" src="{{ 'd44c43ad7b9978ce4cee1def5ae352aa42a73502-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/womens-sweatshirts"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Women's Sweatshirts</p><img alt="Women's Sweatshirts" loading="lazy" width="800" height="900" decoding="async" src="{{ '3bfe39bfe943a6194691acc39f67a31c72a3d7ed-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/safety-hoodies"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Safety Hoodies</p><img alt="Safety Hoodies" loading="lazy" width="800" height="900" decoding="async" src="{{ 'c888666d5ef9e00b774328839ea3fcea77bb6cf6-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/heavyweight-sweatshirts"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">Heavyweight Sweatshirts</p><img alt="Heavyweight Sweatshirts" loading="lazy" width="800" height="900" decoding="async" src="{{ 'aeb750673fcfb2bc580d07bfc315ba7d8a9bb90c-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+        <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="/collections/all-sweatshirts"><p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">All Sweatshirts</p><img alt="All Sweatshirts" loading="lazy" width="800" height="900" decoding="async" src="{{ 'fb60bf48ea51c6621dd94120f306e6b96b5f04fd-800x900.jpg' | asset_url }}" style="color: transparent;"></a>
+
+      {%- else -%}
+        {%- comment -%} Fallback: show related collections from blocks or collections list so hub is never empty {%- endcomment -%}
+        {%- assign shown_any = false -%}
+        {%- if section.blocks.size > 0 -%}
+          {%- for block in section.blocks -%}
+            {%- if block.settings.collection != blank -%}
+              {%- assign child = block.settings.collection -%}
+              {%- assign shown_any = true -%}
+              <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="{{ child.url }}" {{ block.shopify_attributes }}>
+                <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">{{ child.title | escape }}</p>
+                {%- if child.featured_image -%}
+                  <img alt="{{ child.title | escape }}" loading="lazy" width="800" height="900" decoding="async" src="{{ child.featured_image | image_url }}" style="color: transparent;">
+                {%- elsif block.settings.image != blank -%}
+                  <img alt="{{ child.title | escape }}" loading="lazy" width="800" height="900" decoding="async" src="{{ block.settings.image | image_url }}" style="color: transparent;">
+                {%- else -%}
+                  {{ 'collection-1' | placeholder_svg_tag: 'w-full h-auto' }}
+                {%- endif -%}
+              </a>
+            {%- elsif block.settings.link != blank -%}
+              {%- assign shown_any = true -%}
+              <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="{{ block.settings.link }}" {{ block.shopify_attributes }}>
+                <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">{{ block.settings.title | escape }}</p>
+                {%- if block.settings.image != blank -%}
+                  <img alt="{{ block.settings.title | escape }}" loading="lazy" width="800" height="900" decoding="async" src="{{ block.settings.image | image_url }}" style="color: transparent;">
+                {%- endif -%}
+              </a>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+
+        {%- if shown_any == false -%}
+          {%- for child in collections -%}
+            {%- if child.handle == parent_handle -%}{%- continue -%}{%- endif -%}
+            {%- if child.handle == 'all' or child.handle == 'frontpage' -%}{%- continue -%}{%- endif -%}
+            <a class="flex flex-col justify-between overflow-hidden rounded-md border bg-white hover:shadow-lg" href="{{ child.url }}">
+              <p class="flex items-center justify-center overflow-hidden py-3 text-center text-xl font-semibold">{{ child.title | escape }}</p>
+              {%- if child.featured_image -%}
+                <img alt="{{ child.title | escape }}" loading="lazy" width="800" height="900" decoding="async" src="{{ child.featured_image | image_url }}" style="color: transparent;">
+              {%- else -%}
+                {{ 'collection-1' | placeholder_svg_tag: 'w-full h-auto' }}
+              {%- endif -%}
+            </a>
+            {%- assign shown_any = true -%}
+            {%- if forloop.index > 24 -%}{%- break -%}{%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+
+        {%- if shown_any == false -%}
+          <div class="col-span-full py-10 text-center">
+            <p class="text-lg">Explore our full catalog.</p>
+            <a class="text-base hover:text-primary underline" href="/collections/all">Shop all products</a>
+          </div>
+        {%- endif -%}
+    {%- endcase -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Collection parent hub",
+  "tag": "section",
+  "class": "",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "child_collection",
+      "name": "Child collection",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title override"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link override"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image override"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection parent hub"
+    }
+  ]
+}
+{% endschema %}

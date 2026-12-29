@@ -1,0 +1,30 @@
+{% layout none %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ Helper</title>
+    <script src="{{ 'jquery.min.js' | asset_url }}"></script>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 24px; color: #111; }
+      .faq-helper { max-width: 1200px; margin: 0 auto; }
+    </style>
+  </head>
+  <body>
+    <div class="faq-helper">
+      <div id="faq-content" class="main--compact">Loading FAQ...</div>
+    </div>
+    <script>
+      (function() {
+        var container = document.getElementById('faq-content');
+        if (!container || !window.jQuery) return;
+        jQuery(container).load('/a/faq .main--compact', function(response, status) {
+          if (status !== 'success') {
+            container.innerHTML = '<p>Unable to load FAQ content.</p>';
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+{{ 'npod-collection-tailwind.css' | asset_url | stylesheet_tag }}
+<link href="{{ 'section-collection-list.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-card.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'custom-collection-list.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-collection-page.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-product-card.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-accordion.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-facets.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-pagination.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-show-more-button.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
+
+{%- liquid
+  assign show_facets = section.settings.show_facets
+  assign columns_desktop = section.settings.columns_desktop | default: 'three_columns'
+  assign image_ratio = section.settings.image_ratio | default: 'original'
+  assign sort_by = collection.sort_by | default: collection.default_sort_by
+-%}
+
+<style>
+#shopify-section-{{ section.id }} {
+  --image-ratio: {{ image_ratio }};
+  --banner-focal-point: center center;
+  --focal-point: center center;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  contain: none !important;
+}
+#shopify-section-{{ section.id }} * {
+  contain: none !important;
+}
+@media screen and (max-width: 920px) {
+  #shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+  }
+}
+</style>
+
+<div class="ordinal-section ordinal-section--compact section-padding--compact page-width page-width--1400">
+  <div class="collection collection--compact collection-wrapper">
+    <div class="collection__banner collection__banner--compact">
+      <div class="collection-hero collection-hero--compact">
+        <div class="collection-hero__info collection-hero__info--compact collection-hero__info--center only-heading">
+          <h1 class="heading heading--contrast heading_s_uppercase center">{{ collection.title | escape }}</h1>
+          {%- if collection.description != blank -%}
+            <div class="collection-hero__description rte">{{ collection.description }}</div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+
+    <div class="collection__product-grid-wrapper{% if show_facets %} collection__product-grid-wrapper--with-filters{% endif %}">
+      {%- if show_facets -%}
+        <div class="aside-filters collection__aside-filters">
+          {% render 'npod-facets', results: collection, section_id: section.id, enable_sorting: true %}
+        </div>
+      {%- endif -%}
+
+      <div class="collection__product-grid collection__product-grid--compact{% if show_facets %} vertical-filter{% endif %}">
+        <div id="main-collection-filters" data-id="{{ section.id }}" class="main-collection-filters--{% if show_facets %}vertical{% else %}horizontal{% endif %}">
+          <div class="facets__top-row">
+            <div class="product-count label--contrast" role="status">
+              <p id="ProductCount--{{ section.id }}" class="product-count__text">{{ collection.products_count }} products</p>
+            </div>
+            <div class="facets__wrapper">
+              <div class="sorting">
+                <div class="facet-filters__field">
+                  <label class="filter-group-label filter-group-label--contrast" for="SortBy-{{ section.id }}">Sort by:</label>
+                  <div class="select">
+                    <select name="sort_by" class="facet-filters__sort select__select caption-large sorting__select input--contrast" id="SortBy-{{ section.id }}" aria-describedby="a11y-refresh-page-message" form="FacetFiltersForm" onchange="var f=document.getElementById('FacetSortBy'); if(f){f.value=this.value;} var form=document.getElementById('FacetFiltersForm')||document.getElementById('FacetFiltersFormMobile'); if(form){form.submit();} else {var u=new URL(window.location.href); u.searchParams.set('sort_by', this.value); window.location.href=u.toString();}">
+                      <option value="manual"{% if sort_by == 'manual' %} selected="selected"{% endif %}>Featured</option>
+                      <option value="best-selling"{% if sort_by == 'best-selling' %} selected="selected"{% endif %}>Best selling</option>
+                      <option value="title-ascending"{% if sort_by == 'title-ascending' %} selected="selected"{% endif %}>Alphabetically, A-Z</option>
+                      <option value="title-descending"{% if sort_by == 'title-descending' %} selected="selected"{% endif %}>Alphabetically, Z-A</option>
+                      <option value="price-ascending"{% if sort_by == 'price-ascending' %} selected="selected"{% endif %}>Price, low to high</option>
+                      <option value="price-descending"{% if sort_by == 'price-descending' %} selected="selected"{% endif %}>Price, high to low</option>
+                      <option value="created-ascending"{% if sort_by == 'created-ascending' %} selected="selected"{% endif %}>Date, old to new</option>
+                      <option value="created-descending"{% if sort_by == 'created-descending' %} selected="selected"{% endif %}>Date, new to old</option>
+                    </select>
+                    <div class="select-icon">
+                      <svg width="9" height="6" viewBox="0 0 9 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.41918 5.30334L0 0.884175L0.883333 0L4.41918 3.53584L7.95501 0L8.83834 0.884175L4.41918 5.30334Z"/>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+                <noscript>
+                  <button type="submit" class="button button--small" form="FacetFiltersForm">Sort by:</button>
+                </noscript>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="ProductGridContainer--{{ section.id }}" class="collection__grid-container">
+          <div class="collection collection--compact">
+            {%- paginate collection.products by 24 -%}
+              {%- if collection.products.size > 0 -%}
+                <ul id="product-grid--{{ section.id }}" data-id="{{ section.id }}" class="grid product-grid product-grid--{{ columns_desktop }} product-grid--compact one-column">
+                  {%- for product in collection.products -%}
+                    <li class="grid__item">
+                      {% render 'npod-product-card', product: product, section_id: section.id, card_aspect: image_ratio %}
+                    </li>
+                  {%- endfor -%}
+                </ul>
+                {% render 'npod-pagination', paginate: paginate %}
+              {%- else -%}
+                <div class="collection collection--empty" id="product-grid--{{ section.id }}" data-id="{{ section.id }}">
+                  <div class="title-wrapper center">
+                    <h2 class="title title--primary">
+                      No products found
+                    </h2>
+                    <p>Try adjusting filters or browse all products.</p>
+                    <a href="/collections/all" class="button">View all products</a>
+                  </div>
+                </div>
+              {%- endif -%}
+            {%- endpaginate -%}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Main collection grid",
+  "tag": "section",
+  "class": "",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_facets",
+      "label": "Show filters",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "columns_desktop",
+      "label": "Desktop columns",
+      "default": "three_columns",
+      "options": [
+        {
+          "value": "three_columns",
+          "label": "Three columns"
+        },
+        {
+          "value": "four_columns",
+          "label": "Four columns"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "label": "Image ratio",
+      "default": "original",
+      "options": [
+        {
+          "value": "original",
+          "label": "Original"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Main collection grid"
+    }
+  ]
+}
+{% endschema %}

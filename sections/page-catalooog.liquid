@@ -1,0 +1,48 @@
+<link href="{{ 'section-main-page.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-rte.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>
+#shopify-section-{{ section.id }} {
+    --padding-top: -160px;
+    --padding-bottom: -160px;
+}
+@media screen and (max-width: 920px) {
+  #shopify-section-{{ section.id }} {
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+  }
+}
+</style>
+
+<div class="ordinal-section ordinal-section--compact   page-width  page-width--1400 section-padding--compact">
+    <div class="page page--compact page--wide">
+        <p class="page__title  heading--contrast label_font  center">
+          
+            catalooog
+          
+        </p>
+        <div class="page__content body-text--contrast rte">
+        <div class="np">
+  <iframe src="/collections"></iframe>
+  <div class="t"></div>
+  <div class="b"></div>
+</div>
+
+        </div>
+    </div>
+</div>
+
+<style> #shopify-section-{{ section.id }} .np {position: relative; height: 1800px;} #shopify-section-{{ section.id }} .np iframe {width: 100%; height: 100%; border: 0;} #shopify-section-{{ section.id }} .t, #shopify-section-{{ section.id }} .b {position: absolute; left: 0; width: 100%; background: #fff; z-index: 9; pointer-events: none;} #shopify-section-{{ section.id }} .t {top: 0; height: 180px;} #shopify-section-{{ section.id }} .b {bottom: 0; height: 340px;} @media (max-width: 768px) {#shopify-section-{{ section.id }} .np {height: 1300px; } #shopify-section-{{ section.id }} .t {height: 150px; } #shopify-section-{{ section.id }} .b {height: 499px; }} </style>
+
+{% schema %}
+{
+  "name": "Catalooog page",
+  "tag": "section",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Catalooog page"
+    }
+  ]
+}
+{% endschema %}

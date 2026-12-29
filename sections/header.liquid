@@ -1,0 +1,1803 @@
+<link href="{{ 'header.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'menu.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+#shopify-section-header {
+    
+        position: sticky;
+        position: -webkit-sticky;
+        top: -0.5px;
+    
+    z-index: 10;
+    --bottom-menu-alignment: space-between;
+    --header-alignment: space-between;
+    --padding: 14px;
+    
+      
+      --layout-text-color:
+        0,
+        0, 
+        0;
+      --layout-background-color:
+        255,
+        255, 
+        255;
+    
+    }
+    @media screen and (max-width: 920px) {
+        #shopify-section-header {
+            display: none;
+        }
+    }
+    @media(min-width:768px){
+      .grt-nav{order:1;}
+    }
+</style>
+ 
+<div class="header-section always_stick transparent-header color-custom no-default-color header-without-sidebars">
+    <header class="header
+                header--compact
+                section-padding--compact 
+                
+                header--sticky
+                page-width  page-width--1400">
+        <div class="header__wrapper ">
+            
+                <div class="header__content "><link href="{{ 'logo.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+
+    
+    
+    #shopify-section-header {
+        --logo-font-family: "system_ui", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+        --logo-font-style: normal;
+        --logo-font-weight: 400;
+        --logo-font-size: 24px;
+        --logo-vertical-alignment: ;
+        --logo-horizontal-alignment: flex-start;
+        --logo-height: 80px;
+    }    
+</style>
+
+<div class="logo logo--header logo--compact logo--flex-start logo--rotate color-custom" data-block-index="" ><a class="logo__image " href="{{ routes.root_url }}" aria-label="NinjaPOD" >{% if section.settings.logo != blank %}<img src="{{ section.settings.logo | image_url: width: 520 }}" alt="{{ shop.name | escape }}" style="width:{{ section.settings.logo_width }}px;height:auto;max-height:80px;object-fit:contain">{% else %}
+                
+
+                
+<img srcset="{{ 'Ninja_POD_Text.png' | asset_url }} 165w,{{ 'Ninja_POD_Text.png' | asset_url }} 375w,{{ 'Ninja_POD_Text.png' | asset_url }}"
+                        src="{{ 'Ninja_POD_Text.png' | asset_url }}"
+                        loading="lazy"
+                        draggable="false"
+                        width="185"
+                        height="80"
+                        sizes="calc(185px * 1)"
+                        alt="NinjaPOD"
+                        class="logo__image-item logo__image-item--solid"
+                    /> 
+                
+            {% endif %}</a></div> 
+                                
+                                    <div class="grt-nav navigation-buttons navigation-buttons--buttons_H4FD3Q" data-block-index="1" >
+                                        <div class="navigation-buttons__wrapper">{% if section.settings.show_login_btn %}<a class="npod-login-link" href="{{ section.settings.login_btn_url }}">{{ section.settings.login_btn_label | escape }}</a>{% endif %}{% if section.settings.show_demo_btn %}<div class="npod-demo-menu" data-npod-demo-menu><style data-shopify>
+.navigation-buttons--buttons_H4FD3Q,
+.navigation-buttons--buttons_H4FD3Q .navigation-buttons__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: ;
+}
+.navigation-buttons__wrapper {
+    width: 100%;
+}
+.navigation-buttons .icon-button {
+    gap: 7px;
+}
+.navigation-buttons .solid-button,
+.navigation-buttons .outlined-button {
+    gap: 7px;
+    min-width: 120px;
+    min-height: 36px;
+    padding: 6px 12px;
+}
+.navigation-buttons .icon-button,
+.navigation-buttons .solid-button,
+.navigation-buttons .outlined-button,
+.navigation-buttons .block__button,
+.icon-button span {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--2.navigation-buttons--medium,
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--2.navigation-buttons--wide,
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--3.navigation-buttons--medium {
+    grid-column: span 2;
+}
+
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--3.navigation-buttons--wide {
+    grid-column: span 3;
+}
+.block__button.scroll-color.global-text {
+    --base-button-color: 
+        255,
+        255,
+        255;
+    --accent-button-color: 
+        0,
+        0,
+        0;
+}
+.block__button.scroll-color.hover-invert:not(.global-text) a:hover {
+    opacity: 0.7;
+    --hover-button-color: var(--accent-button-color);
+}
+</style>
+<div class="block__button buttons-zoom  "><a href="/collections/demo" style="background-color:#000000; color:#ffffff"   class="solid-button icon-button button--contrast ">
+    <span class="icon-button__title">{{ section.settings.demo_btn_label | escape }}</span></a></div><div class="npod-demo-menu__panel">
+      <a class="npod-demo-menu__item" href="/collections/demo">Shopify store demo</a>
+      <a class="npod-demo-menu__item" href="https://stores.ninjapod.com/ninja-print-on-demand-demo-store" target="_blank" rel="noopener">NinjaPOD Quick Store demo</a>
+    </div>
+  </div>{% endif %}<style data-shopify>
+.navigation-buttons--buttons_H4FD3Q,
+.navigation-buttons--buttons_H4FD3Q .navigation-buttons__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: ;
+}
+.navigation-buttons__wrapper {
+    width: 100%;
+}
+.navigation-buttons .icon-button {
+    gap: 7px;
+}
+.navigation-buttons .solid-button,
+.navigation-buttons .outlined-button {
+    gap: 7px;
+    min-width: 120px;
+    min-height: 36px;
+    padding: 6px 12px;
+}
+.navigation-buttons .icon-button,
+.navigation-buttons .solid-button,
+.navigation-buttons .outlined-button,
+.navigation-buttons .block__button,
+.icon-button span {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--2.navigation-buttons--medium,
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--2.navigation-buttons--wide,
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--3.navigation-buttons--medium {
+    grid-column: span 2;
+}
+
+.navigation-buttons--buttons_H4FD3Q.navigation-buttons--3.navigation-buttons--wide {
+    grid-column: span 3;
+}
+.block__button.scroll-color.global-text {
+    --base-button-color: 
+        255,
+        255,
+        255;
+    --accent-button-color: 
+        0,
+        0,
+        0;
+}
+.block__button.scroll-color.hover-invert:not(.global-text) a:hover {
+    opacity: 0.7;
+    --hover-button-color: var(--accent-button-color);
+}
+</style>
+<div class="block__button buttons-zoom  "><a href="https://app.ninjapod.com/register" style="background-color:#000000; color:#ffffff"   class="solid-button icon-button button--contrast ">
+    <span class="icon-button__title">Start for Free</span></a></div><style data-shopify>
+    .npod-login-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .npod-login-link:hover {
+      text-decoration: underline;
+    }
+    /* Below 1100px the desktop header has no room for it (the menu wraps);
+       the phone menu, shown below 1000px, keeps it. */
+    @media (max-width: 1099px) {
+      header .npod-login-link {
+        display: none;
+      }
+    }
+    .npod-demo-menu {
+      position: relative;
+      display: inline-flex;
+    }
+    .npod-demo-menu .icon-button__title::after {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      margin-left: 8px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: translateY(-3px) rotate(45deg);
+    }
+    header .navigation-buttons__wrapper:has(.npod-login-link) {
+      flex-wrap: nowrap;
+      align-items: center;
+    }
+    .npod-demo-menu__panel {
+      display: none;
+      position: absolute;
+      top: 100%;
+      right: 0;
+      z-index: 20;
+      min-width: 100%;
+      padding-top: 6px;
+    }
+    .npod-demo-menu.is-open .npod-demo-menu__panel {
+      display: block;
+    }
+    @media (hover: hover) {
+      .npod-demo-menu:hover .npod-demo-menu__panel,
+      .npod-demo-menu:focus-within .npod-demo-menu__panel {
+        display: block;
+      }
+    }
+    .npod-demo-menu__panel::before {
+      content: "";
+      position: absolute;
+      inset: 6px 0 0 0;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+      z-index: -1;
+    }
+    .npod-demo-menu__item {
+      display: block;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #000;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .npod-demo-menu__item:first-child {
+      padding-top: 12px;
+    }
+    .npod-demo-menu__item:last-child {
+      padding-bottom: 12px;
+    }
+    .npod-demo-menu__item:hover,
+    .npod-demo-menu__item:focus-visible {
+      color: #DB073A;
+    }
+    .menu-drawer .npod-demo-menu {
+      flex-direction: column;
+      width: 100%;
+    }
+    .menu-drawer .npod-demo-menu__panel {
+      position: static;
+    }
+    .menu-drawer .npod-demo-menu__panel::before {
+      display: none;
+    }
+    .menu-drawer .npod-demo-menu__item {
+      padding: 10px 0;
+    }
+    .menu-drawer .npod-login-link {
+      padding: 0;
+    }
+  </style>
+  <script>
+    (function () {
+      if (window.npodDemoMenuReady) return;
+      window.npodDemoMenuReady = true;
+      function setOpen(menu, open) {
+        menu.classList.toggle('is-open', open);
+        var trigger = menu.querySelector('.block__button a');
+        if (trigger) trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      document.addEventListener('click', function (event) {
+        var trigger = event.target.closest('[data-npod-demo-menu] .block__button a');
+        document.querySelectorAll('[data-npod-demo-menu].is-open').forEach(function (menu) {
+          if (!menu.contains(event.target)) setOpen(menu, false);
+        });
+        if (!trigger) return;
+        event.preventDefault();
+        var menu = trigger.closest('[data-npod-demo-menu]');
+        setOpen(menu, !menu.classList.contains('is-open'));
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape') return;
+        document.querySelectorAll('[data-npod-demo-menu].is-open').forEach(function (menu) { setOpen(menu, false); });
+      });
+      document.querySelectorAll('[data-npod-demo-menu] .block__button a').forEach(function (trigger) {
+        trigger.setAttribute('aria-haspopup', 'true');
+        trigger.setAttribute('aria-expanded', 'false');
+      });
+    })();
+  </script></div>
+                                    </div>
+                                
+<div class="bottom-menu bottom-menu---padding"><link href="{{ 'menu.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+	.menu__item--minimal_uppercase .dropdown-icon,
+	.menu__item--minimal_basic .dropdown-icon,
+	.menu__item--classic .dropdown-icon,
+	.menu__item--avant_garde .dropdown-icon {
+	        height: 22px;
+	}
+	.menu__item--minimal_heavy .dropdown-icon,
+	.menu__item--brutalist .dropdown-icon,
+	.bottom-menu .menu__item--contrast .dropdown-icon,
+	.bottom-menu .menu__item--duet .dropdown-icon {
+		height: 25px;
+	}
+	.menu__item--contrast .dropdown-icon {
+		height: 16px;
+	}
+	.menu__item--duet .dropdown-icon,
+	.bottom-menu .menu__item--classic .dropdown-icon,
+	.bottom-menu .menu__item--avant_garde .dropdown-icon {
+		height: 23px;
+	}
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--classic .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--brutalist .dropdown-icon {
+                height: 32px;
+	}
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--duet .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--duet .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--duet .dropdown-icon {
+                height: 25px;
+	}
+        .heading_xl .dropdown-icon,
+	.heading_xl_uppercase .dropdown-icon {
+                height: 115px !important;	
+	}
+        .heading_l .dropdown-icon,
+	.heading_l_uppercase .dropdown-icon,
+        .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                height: 86px !important;	
+	}
+	.heading_m .dropdown-icon,
+	.heading_m_uppercase .dropdown-icon,
+        .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+        .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 58px !important;	
+	}
+	.heading_s .dropdown-icon,
+	.heading_s_uppercase .dropdown-icon,
+        .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_m .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+		height: 41px !important;
+	}
+	.heading_xs .dropdown-icon,
+	.heading_xs_uppercase .dropdown-icon,
+	.heading_s .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 32px !important;
+	}
+	.body_l .dropdown-icon,
+	.body_l_uppercase .dropdown-icon,
+	.heading_xs .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_xs_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 25px !important;
+	}
+	.body_m .dropdown-icon,
+	.body_m_uppercase .dropdown-icon,
+	.body_l .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_xs .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_xs_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 23px !important;
+	}
+	.body_s .dropdown-icon,
+	.body_s_uppercase .dropdown-icon,
+	.body_m .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_s .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 22px !important;
+	}
+	.label_font .dropdown-icon,
+	.label_font_uppercase .dropdown-icon,
+	.label_font .menu__dropdown-container--one_level_down .dropdown-icon,
+	.label_font_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.label_font .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.label_font_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon  {
+                height: 16px !important;
+	}
+        .heading_xl .menu__dropdown-container--one_level_down,
+	.heading_xl_uppercase .menu__dropdown-container--one_level_down {
+                line-height: 86px !important;
+                font-size: 72px !important;
+                text-transform: none !important;
+	}
+        .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+	.heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                line-height: 86px !important;
+                font-size: 72px !important;
+                text-transform: uppercase !important;
+	}
+        .heading_xl .menu__dropdown-container--two_levels_down,
+	.heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+        .heading_l .menu__dropdown-container--one_level_down,
+	.heading_l_uppercase .menu__dropdown-container--one_level_down {
+                line-height: 58px !important;
+                font-size: 43px !important;
+                text-transform: none !important;
+	}
+        .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+        .heading_l .menu__dropdown-container--one_level_down_uppercase,
+	.heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                line-height: 58px !important;
+                font-size: 43px !important;
+                text-transform: uppercase !important;
+	}
+        .heading_l .menu__dropdown-container--two_levels_down,
+	.heading_l_uppercase .menu__dropdown-container--two_levels_down,
+        .heading_m .menu__dropdown-container--one_level_down,
+	.heading_m_uppercase .menu__dropdown-container--one_level_down {
+                line-height: 41px !important;
+                font-size: 29px !important;
+                text-transform: none !important;
+	}
+	.heading_l .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_m .menu__dropdown-container--one_level_down_uppercase,
+	.heading_m_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                line-height: 41px !important;
+                font-size: 29px !important;
+                text-transform: uppercase !important;
+	}
+	.heading_s .menu__dropdown-container--one_level_down,
+	.heading_s_uppercase .menu__dropdown-container--one_level_down,
+	.heading_m .menu__dropdown-container--two_levels_down,
+	.heading_m_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 32px !important;
+                font-size: 22px !important;
+                text-transform: none !important;
+	}
+	.heading_s .menu__dropdown-container--one_level_down_uppercase,
+	.heading_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.heading_m .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_m_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 32px !important;
+                font-size: 22px !important;
+                text-transform: uppercase !important;
+	}
+	.heading_xs .menu__dropdown-container--one_level_down,
+	.heading_xs_uppercase .menu__dropdown-container--one_level_down,
+	.heading_s .menu__dropdown-container--two_levels_down,
+	.heading_s_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 25px !important;
+                font-size: 16px !important;
+                text-transform: none !important;
+	}
+	.heading_xs .menu__dropdown-container--one_level_down_uppercase,
+	.heading_xs_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.heading_s .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_s_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 25px !important;
+                font-size: 16px !important;
+                letter-spacing: 0.02em !important;
+                text-transform: uppercase !important;
+	}
+	.body_l .menu__dropdown-container--one_level_down,
+	.body_l_uppercase .menu__dropdown-container--one_level_down,
+	.heading_xs .menu__dropdown-container--two_levels_down,
+	.heading_xs_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 23px !important;
+                font-size: 14px !important;
+                text-transform: none !important;
+	}
+	.body_l .menu__dropdown-container--one_level_down_uppercase,
+	.body_l_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.heading_xs .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_xs_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 23px !important;
+                font-size: 14px !important;
+                letter-spacing: 0.02em !important;
+                text-transform: uppercase !important;
+	}
+	.body_m .menu__dropdown-container--one_level_down,
+	.body_m_uppercase .menu__dropdown-container--one_level_down,
+	.body_l .menu__dropdown-container--two_levels_down,
+	.body_l_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 22px !important;
+                font-size: 13px !important;
+                text-transform: none !important;
+	}
+	.body_m .menu__dropdown-container--one_level_down_uppercase,
+	.body_m_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.body_l .menu__dropdown-container--two_levels_down_uppercase,
+	.body_l_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 22px !important;
+                font-size: 13px !important;
+                letter-spacing: 0.02em !important;
+                text-transform: uppercase !important;
+	}
+	.body_s .menu__dropdown-container--two_levels_down,
+	.body_s_uppercase .menu__dropdown-container--two_levels_down,
+	.body_m .menu__dropdown-container--two_levels_down,
+	.body_m_uppercase .menu__dropdown-container--two_levels_down,
+	.body_s .menu__dropdown-container--one_level_down,
+	.body_s_uppercase .menu__dropdown-container--one_level_down,
+	.label_font .menu__dropdown-container--one_level_down,
+	.label_font_uppercase .menu__dropdown-container--one_level_down,
+	.label_font .menu__dropdown-container--two_levels_down,
+	.label_font_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 16px !important;
+                font-size: 12px !important;
+                text-transform: none !important;
+	}
+	.body_s .menu__dropdown-container--two_levels_down_uppercase,
+	.body_s_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+	.body_m .menu__dropdown-container--two_levels_down_uppercase,
+	.body_m_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+	.body_s .menu__dropdown-container--one_level_down_uppercase,
+	.body_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.label_font .menu__dropdown-container--one_level_down_uppercase,
+	.label_font_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.label_font .menu__dropdown-container--two_levels_down_uppercase,
+	.label_font_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 16px !important;
+                font-size: 12px !important;
+                text-transform: uppercase !important;
+                letter-spacing: 0.02em !important;
+	}
+
+	@media screen and (max-width: 920px) {
+                .menu__item--minimal_uppercase .dropdown-icon,
+                .menu__item--minimal_basic .dropdown-icon,
+                .menu__item--classic .dropdown-icon,
+                .menu__item--avant_garde .dropdown-icon {
+                        height: 19px;
+                }
+                .menu__item--minimal_heavy .dropdown-icon,
+                .menu__item--brutalist .dropdown-icon,
+                .bottom-menu .menu__item--contrast .dropdown-icon,
+                .bottom-menu .menu__item--duet .dropdown-icon {
+                        height: 22px;
+                }
+                .menu__item--contrast .dropdown-icon {
+                        height: 16px;
+                }
+                .menu__item--duet .dropdown-icon,
+                .bottom-menu .menu__item--classic .dropdown-icon,
+                .bottom-menu .menu__item--avant_garde .dropdown-icon {
+                        height: 21px;
+                }
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--classic .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--brutalist .dropdown-icon {
+                        height: 29px;
+                }
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--duet .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--duet .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--duet .dropdown-icon {
+                        height: 22px;
+                }
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon {
+                        height: 102px !important;	
+                }
+                .heading_l .dropdown-icon,
+                .heading_l_uppercase .dropdown-icon,
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 77px !important;	
+                }
+                .heading_m .dropdown-icon,
+                .heading_m_uppercase .dropdown-icon,
+                .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 51px !important;	
+                }
+                .heading_s .dropdown-icon,
+                .heading_s_uppercase .dropdown-icon,
+                .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 37px !important;
+                }
+                .heading_xs .dropdown-icon,
+                .heading_xs_uppercase .dropdown-icon,
+                .heading_s .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 29px !important;
+                }
+                .body_l .dropdown-icon,
+                .body_l_uppercase .dropdown-icon,
+                .heading_xs .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xs_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 22px !important;
+                }
+                .body_m .dropdown-icon,
+                .body_m_uppercase .dropdown-icon,
+                .body_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xs .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xs_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 21px !important;
+                }
+                .body_s .dropdown-icon,
+                .body_s_uppercase .dropdown-icon,
+                .body_m .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_s .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 19px !important;
+                }
+                .label_font .dropdown-icon,
+                .label_font_uppercase .dropdown-icon,
+                .label_font .menu__dropdown-container--one_level_down .dropdown-icon,
+                .label_font_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .label_font .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .label_font_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon  {
+                        height: 16px !important;
+                }
+
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down {
+                        line-height: 77px !important;
+                        font-size: 64px !important;
+                        text-transform: none !important;
+                }
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 77px !important;
+                        font-size: 64px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_l .menu__dropdown-container--one_level_down,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down {
+                        line-height: 51px !important;
+                        font-size: 38px !important;
+                        text-transform: none !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 51px !important;
+                        font-size: 38px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_l .menu__dropdown-container--two_levels_down,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_m .menu__dropdown-container--one_level_down,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down {
+                        line-height: 37px !important;
+                        font-size: 26px !important;
+                        text-transform: none !important;
+                }
+                .heading_l .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 37px !important;
+                        font-size: 26px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_s .menu__dropdown-container--one_level_down,
+                .heading_s_uppercase .menu__dropdown-container--one_level_down,
+                .heading_m .menu__dropdown-container--two_levels_down,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 29px !important;
+                        font-size: 19px !important;
+                        text-transform: none !important;
+                }
+                .heading_s .menu__dropdown-container--one_level_down_uppercase,
+                .heading_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 29px !important;
+                        font-size: 19px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_xs .menu__dropdown-container--one_level_down,
+                .heading_xs_uppercase .menu__dropdown-container--one_level_down,
+                .heading_s .menu__dropdown-container--two_levels_down,
+                .heading_s_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 22px !important;
+                        font-size: 14px !important;
+                        text-transform: none !important;
+                }
+                .heading_xs .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xs_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_s .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_s_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 22px !important;
+                        font-size: 14px !important;
+                        letter-spacing: 0.02em !important;
+                        text-transform: uppercase !important;
+                }
+                .body_l .menu__dropdown-container--one_level_down,
+                .body_l_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xs .menu__dropdown-container--two_levels_down,
+                .heading_xs_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 21px !important;
+                        font-size: 13px !important;
+                        text-transform: none !important;
+                }
+                .body_l .menu__dropdown-container--one_level_down_uppercase,
+                .body_l_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xs .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xs_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 21px !important;
+                        font-size: 13px !important;
+                        letter-spacing: 0.02em !important;
+                        text-transform: uppercase !important;
+                }
+                .body_m .menu__dropdown-container--one_level_down,
+                .body_m_uppercase .menu__dropdown-container--one_level_down,
+                .body_l .menu__dropdown-container--two_levels_down,
+                .body_l_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 19px !important;
+                        font-size: 12px !important;
+                        text-transform: none !important;
+                }
+                .body_m .menu__dropdown-container--one_level_down_uppercase,
+                .body_m_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .body_l .menu__dropdown-container--two_levels_down_uppercase,
+                .body_l_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 19px !important;
+                        font-size: 12px !important;
+                        letter-spacing: 0.02em !important;
+                        text-transform: uppercase !important;
+                }
+                .body_s .menu__dropdown-container--two_levels_down,
+                .body_s_uppercase .menu__dropdown-container--two_levels_down,
+                .body_m .menu__dropdown-container--two_levels_down,
+                .body_m_uppercase .menu__dropdown-container--two_levels_down,
+                .body_s .menu__dropdown-container--one_level_down,
+                .body_s_uppercase .menu__dropdown-container--one_level_down,
+                .label_font .menu__dropdown-container--one_level_down,
+                .label_font_uppercase .menu__dropdown-container--one_level_down,
+                .label_font .menu__dropdown-container--two_levels_down,
+                .label_font_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 16px !important;
+                        font-size: 12px !important;
+                        text-transform: none !important;
+                }
+                .body_s .menu__dropdown-container--two_levels_down_uppercase,
+                .body_s_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .body_m .menu__dropdown-container--two_levels_down_uppercase,
+                .body_m_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .body_s .menu__dropdown-container--one_level_down_uppercase,
+                .body_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .label_font .menu__dropdown-container--one_level_down_uppercase,
+                .label_font_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .label_font .menu__dropdown-container--two_levels_down_uppercase,
+                .label_font_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 16px !important;
+                        font-size: 12px !important;
+                        text-transform: uppercase !important;
+                        letter-spacing: 0.02em !important;
+                }
+	}
+        @media screen and (max-width: 1440px) {
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon {
+                        height: 86px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 58px !important;	
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 41px !important;	
+                }
+
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 58px !important;
+                        font-size: 43px !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 41px !important;
+                        font-size: 29px !important;
+                }
+        }
+        @media screen and (max-width: 1024px) {
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon,
+                .heading_l .dropdown-icon,
+                .heading_l_uppercase .dropdown-icon {
+                        height: 58px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 41px !important;	
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 32px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l .menu__dropdown-container--one_level_down,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down,
+                .heading_l .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 41px !important;
+                        font-size: 29px !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l .menu__dropdown-container--two_levels_down,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_l .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 32px !important;
+                        font-size: 22px !important;
+                }
+        }
+        @media screen and (max-width: 768px) {
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon,
+                .heading_l .dropdown-icon,
+                .heading_l_uppercase .dropdown-icon,
+                .heading_m .dropdown-icon,
+                .heading_m_uppercase .dropdown-icon {
+                        height: 37px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 29px !important;	
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 22px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l .menu__dropdown-container--one_level_down,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down,
+                .heading_l .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m .menu__dropdown-container--one_level_down,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down,
+                .heading_m .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 29px !important;
+                        font-size: 19px !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l .menu__dropdown-container--two_levels_down,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_l .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m .menu__dropdown-container--two_levels_down,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_m .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 22px !important;
+                        font-size: 14px !important;
+                }
+        }
+</style>
+<div class="menu-container menu-container--header menu-container-- menu-container-- menu-container--" data-block-index="" 
+     style="--menu-vertical-alignment: ; --menu-horizontal-alignment: space-between; --item-index: " >
+    <menu-dropdown>
+        <nav class="menu__navigation menu__navigation--stretched">
+            <ul class="menu__list 
+                    menu__list--compact 
+                    menu__list--header
+                    menu__list-- 
+                    menu__list--
+                    menu__list--space-between
+                    "
+                role="list">{% if section.settings.show_nav_1 %}<li class="menu__item menu__item--contrast  color-custom ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							menu__item-title--header
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="{{ section.settings.nav_1_url }}" target="_blank">
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="{{ section.settings.nav_1_label | escape }}">{{ section.settings.nav_1_label | escape }}</span>
+                                </div>
+                            </a>
+                            
+
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--first-level" tabindex="0">				
+                                                        
+                                                                
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                        					
+                                                </div>
+                                
+                            
+                        </div><div class="menu__dropdown-container  menu__dropdown-container--compact color-custom  menu__dropdown-container--">
+                                                        <style data-shopify>
+                                                                .menu__list--header .menu__dropdown-container {
+                                                                        --layout-text-color: 
+                                                                        0,
+                                                                        0, 
+                                                                        0;
+                                                                }
+                                                        </style>
+
+                                                                <ul class="menu__dropdown-child">
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/collections"  tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="All Products">All Products</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+                                                                                        </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/collections/tshirts"  tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="T-Shirts">T-Shirts</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--second-level" tabindex="0">
+                                                                                                                        
+                                                                                                                                        
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                                                                                        
+                                                                                                        </div>
+                                                                                        </div>
+                                                                                        
+                                                                                                <div class="menu__dropdown-grandchild-container">
+                                                                                                        <ul class="menu__dropdown-grandchild">
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/short-sleeve-tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Short Sleeve T-Shirts">Short Sleeve T-Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/long-sleeve-tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Long Sleeve T-Shirts">Long Sleeve T-Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/soft-tri-blend-tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Soft Tri-Blend T-Shirts">Soft Tri-Blend T-Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/performance-shirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Performance Shirts">Performance Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/tank-tops-sleeveless"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Tank Tops & Sleeveless">Tank Tops & Sleeveless</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/womens-tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Women's T-Shirts">Women's T-Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/kids-tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Kids T-Shirts">Kids T-Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/vneck-tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="V-Neck T-Shirts">V-Neck T-Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/tshirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="View All T-Shirt Categories">View All T-Shirt Categories</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                        </ul>
+                                                                                                </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/collections/sweatshirts-hoodies" target="_blank" tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="Sweatshirts">Sweatshirts</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--second-level" tabindex="0">
+                                                                                                                        
+                                                                                                                                        
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                                                                                        
+                                                                                                        </div>
+                                                                                        </div>
+                                                                                        
+                                                                                                <div class="menu__dropdown-grandchild-container">
+                                                                                                        <ul class="menu__dropdown-grandchild">
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/lightweight-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Lightweight Sweatshirts">Lightweight Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/heavyweight-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Heavyweight Sweatshirts">Heavyweight Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/premium-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Premium Sweatshirts">Premium Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/performance-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Performance Sweatshirts">Performance Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/womens-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Women's Sweatshirts">Women's Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/crewneck-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Crewneck Sweatshirts">Crewneck Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/sustainable-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Sustainable Sweatshirts">Sustainable Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/cropped-sweatshirts" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Cropped Sweatshirts">Cropped Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/all-sweatshirts-hoodies"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="All Sweatshirts">All Sweatshirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                        </ul>
+                                                                                                </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/collections/hats"  tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="Hats">Hats</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--second-level" tabindex="0">
+                                                                                                                        
+                                                                                                                                        
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                                                                                        
+                                                                                                        </div>
+                                                                                        </div>
+                                                                                        
+                                                                                                <div class="menu__dropdown-grandchild-container">
+                                                                                                        <ul class="menu__dropdown-grandchild">
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/beanies"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Beanies">Beanies</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/baseball-hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Baseball Hats">Baseball Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/trucker-hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Trucker Hats">Trucker Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/dad-hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Dad Hats">Dad Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/premium-hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Premium Hats">Premium Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/5panel-hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="5-Panel Hats">5-Panel Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/snapback-hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Snapback Hats">Snapback Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/fitted-hats" target="_blank" tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Fitted Hats">Fitted Hats</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/hats"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="View All Hat Categories">View All Hat Categories</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                        </ul>
+                                                                                                </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/collections/polo-shirts"  tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="Polo Shirts">Polo Shirts</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--second-level" tabindex="0">
+                                                                                                                        
+                                                                                                                                        
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                                                                                        
+                                                                                                        </div>
+                                                                                        </div>
+                                                                                        
+                                                                                                <div class="menu__dropdown-grandchild-container">
+                                                                                                        <ul class="menu__dropdown-grandchild">
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/long-sleeve-polo-shirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Long Sleeve Polo Shirts">Long Sleeve Polo Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/performance-polos"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Performance Polos">Performance Polos</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/golf-polos"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Golf Polos">Golf Polos</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/womens-polo-shirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Women's Polo Shirts">Women's Polo Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/kids-polo-shirts"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Kids Polo Shirts">Kids Polo Shirts</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/tall-polos"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Tall Polos">Tall Polos</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/sustainable-polos"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Sustainable Polos">Sustainable Polos</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                        </ul>
+                                                                                                </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/collections/jackets"  tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="Jackets">Jackets</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--second-level" tabindex="0">
+                                                                                                                        
+                                                                                                                                        
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                                                                                        
+                                                                                                        </div>
+                                                                                        </div>
+                                                                                        
+                                                                                                <div class="menu__dropdown-grandchild-container">
+                                                                                                        <ul class="menu__dropdown-grandchild">
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/fleece-jackets"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Fleece Jackets">Fleece Jackets</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/quarter-zip-pullovers"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Quarter Zip Pullovers">Quarter Zip Pullovers</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/vests"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Vests">Vests</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/womens-jackets"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Women's Jackets">Women's Jackets</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/soft-shell-jackets"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Soft Shell Jackets">Soft Shell Jackets</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/windbreakers"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Windbreakers">Windbreakers</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/insulated-down-jackets"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Insulated & Down Jackets">Insulated & Down Jackets</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/rain-jackets"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="Rain Jackets">Rain Jackets</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                                <li class="menu__dropdown-grandchild-item ">
+                                                                                                                <a class="menu__dropdown-grandchild-link hover-link" href="/collections/jackets"  tabindex="-1">
+                                                                                                                        <div class="menu__item-link-title  link-animation">
+                                                                                                                                <span data-hover="View All Jacket Categories">View All Jacket Categories</span>
+                                                                                                                        </div>
+                                                                                                                </a>
+                                                                                                                </li>
+                                                                                                        
+                                                                                                        </ul>
+                                                                                                </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                </ul>
+                                                        
+                                                </div>
+                                
+                                
+                    </li>{% endif %}{% if section.settings.show_nav_2 %}<li class="menu__item menu__item--contrast  color-custom ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							menu__item-title--header
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="{{ section.settings.nav_2_url }}" target="_blank">
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="{{ section.settings.nav_2_label | escape }}">{{ section.settings.nav_2_label | escape }}</span>
+                                </div>
+                            </a>
+                            
+
+                            
+                        </div>
+                    </li>{% endif %}{% if section.settings.show_nav_3 %}<li class="menu__item menu__item--contrast  color-custom ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							menu__item-title--header
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="{{ section.settings.nav_3_url }}" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="{{ section.settings.nav_3_label | escape }}">{{ section.settings.nav_3_label | escape }}</span>
+                                </div>
+                            </a>
+                            
+
+                            
+                        </div>
+                    </li>{% endif %}{% if section.settings.show_nav_4 %}<li class="menu__item menu__item--contrast  color-custom ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							menu__item-title--header
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="{{ section.settings.nav_4_url }}" target="_blank">
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="{{ section.settings.nav_4_label | escape }}">{{ section.settings.nav_4_label | escape }}</span>
+                                </div>
+                            </a>
+                            
+
+<div class="dropdown-icon dropdown-icon--chevron dropdown-icon--first-level" tabindex="0">				
+                                                        
+                                                                
+<svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.99933 6.77914L0.285156 2.06581L1.46349 0.887451L4.99933 4.42248L8.53516 0.887451L9.7135 2.06581L4.99933 6.77914Z"/>
+        </svg>
+                                                        					
+                                                </div>
+                                
+                            
+                        </div><div class="menu__dropdown-container  menu__dropdown-container--compact color-custom  menu__dropdown-container--">
+                                                        <style data-shopify>
+                                                                .menu__list--header .menu__dropdown-container {
+                                                                        --layout-text-color: 
+                                                                        0,
+                                                                        0, 
+                                                                        0;
+                                                                }
+                                                        </style>
+
+                                                                <ul class="menu__dropdown-child">
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/a/faq" target="_blank" tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="FAQs">FAQs</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+                                                                                        </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/pages/ninjapod-business-inquiries"  tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="Business Inquiries">Business Inquiries</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+                                                                                        </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                                <li class="menu__dropdown-child-item">
+                                                                                        <div class="menu__item-title menu__item-title--second-level
+                                                                                                ">
+                                                                                                <a class="menu__dropdown-child-item-link hover-link" href="/pages/testimonials" target="_blank" tabindex="-1">
+                                                                                                        <div class="menu__item-link-title link-animation  link-animation">
+                                                                                                                <span data-hover="Testimonials">Testimonials</span>
+                                                                                                        </div>
+                                                                                                </a>
+                                                                                                
+                                                                                        </div>
+                                                                                        
+                                                                                </li>
+                                                                        
+                                                                </ul>
+                                                        
+                                                </div>
+                                
+                                
+                    </li>{% endif %}{% if section.settings.show_nav_5 %}<li class="menu__item menu__item--contrast  color-invert accessibility-anchorlink">
+                      <div class=" menu__item-title menu__item-title--first-level">
+                          <a href="{{ section.settings.nav_5_url }}" data-acsb-custom-trigger="true" class="menu__item-link hover-link">
+                              <div class="menu__item-link-title  link-animation">
+                                  <span data-hover="{{ section.settings.nav_5_label | escape }}">{{ section.settings.nav_5_label | escape }}</span>
+                              </div>
+                          </a>
+                          
+                      </div>
+                    </li>{% endif %}
+            </ul>
+        </nav>
+    </menu-dropdown>
+</div></div></div>
+            
+            
+        </div>
+    </header>
+</div>
+
+<style data-shopify>
+.header__content {
+    --blocks-amount: 2;
+}
+</style>
+
+
+
+<style> #shopify-section-header .menu__item-link-title {font-weight: 600;} </style>
+
+{% schema %}
+{
+  "name": "Header",
+  "tag": "div",
+  "class": "shopify-section-header",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo"
+    },
+    {
+      "type": "range",
+      "id": "logo_width",
+      "label": "Logo width",
+      "min": 80,
+      "max": 260,
+      "step": 5,
+      "unit": "px",
+      "default": 185
+    },
+    {
+      "type": "checkbox",
+      "id": "show_login_btn",
+      "label": "Show Log in button",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "login_btn_label",
+      "label": "Log in label",
+      "default": "Log in"
+    },
+    {
+      "type": "text",
+      "id": "login_btn_url",
+      "label": "Log in URL",
+      "default": "https://app.ninjapod.com/login"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_demo_btn",
+      "label": "Show Demo Store button",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "demo_btn_label",
+      "label": "Demo Store label",
+      "default": "Demo Store"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_nav_1",
+      "label": "Show Product Catalog",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "nav_1_label",
+      "label": "Nav 1 label",
+      "default": "Product Catalog"
+    },
+    {
+      "type": "text",
+      "id": "nav_1_url",
+      "label": "Nav 1 URL",
+      "default": "/collections"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_nav_2",
+      "label": "Show Getting Started",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "nav_2_label",
+      "label": "Nav 2 label",
+      "default": "Getting Started"
+    },
+    {
+      "type": "text",
+      "id": "nav_2_url",
+      "label": "Nav 2 URL",
+      "default": "/pages/get-started"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_nav_3",
+      "label": "Show What's New",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "nav_3_label",
+      "label": "Nav 3 label",
+      "default": "What's New"
+    },
+    {
+      "type": "text",
+      "id": "nav_3_url",
+      "label": "Nav 3 URL",
+      "default": "/blogs/whats-new"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_nav_4",
+      "label": "Show Support",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "nav_4_label",
+      "label": "Nav 4 label",
+      "default": "Support"
+    },
+    {
+      "type": "text",
+      "id": "nav_4_url",
+      "label": "Nav 4 URL",
+      "default": "/a/faq"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_nav_5",
+      "label": "Show Accessibility",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "nav_5_label",
+      "label": "Nav 5 label",
+      "default": "Accessibility"
+    },
+    {
+      "type": "text",
+      "id": "nav_5_url",
+      "label": "Nav 5 URL",
+      "default": "#"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Header"
+    }
+  ]
+}
+{% endschema %}

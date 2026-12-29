@@ -1,0 +1,1156 @@
+{% if section.settings.show_footer %}
+<link href="{{ 'footer.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'menus.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'back-to-top.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'text.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+        position: relative;
+        --grid-columns: 2;
+        
+        --layout-text-color:
+            255,
+            255,
+            255;
+        --layout-background-color:
+            0,
+            0, 
+            0;
+        
+        
+        --text-vertical-alignment: ;
+        --text-horizontal-alignment: ;
+        --padding-top: -24px;
+        --padding-bottom: -4px;
+    }
+    .back-to-top-container--minimal_uppercase .back-to-top__icon {
+        height: 22px;
+    }
+    .back-to-top-container--minimal_basic .back-to-top__icon,
+    .back-to-top-container--classic .back-to-top__icon,
+    .back-to-top-container--avant_garde .back-to-top__icon,
+    .back-to-top-container--contrast .back-to-top__icon {
+        height: 16px;
+    }
+    .back-to-top-container--minimal_heavy .back-to-top__icon,
+    .back-to-top-container--brutalist .back-to-top__icon {
+        height: 25px;
+    }
+    .back-to-top-container--duet .back-to-top__icon {
+        height: 23px;
+    }
+    @media screen and (max-width: 1024px) {
+        .back-to-top-container--minimal_basic .back-to-top__icon,
+        .back-to-top-container--classic .back-to-top__icon,
+        .back-to-top-container--avant_garde .back-to-top__icon,
+        .back-to-top-container--contrast .back-to-top__icon {
+            height: 22px;
+        }
+    }
+    @media screen and (max-width: 920px) {
+        #shopify-section-{{ section.id }} {
+            --padding-top: 0px;
+            --padding-bottom: 0px;
+        }
+        .back-to-top-container--minimal_uppercase .back-to-top__icon,
+        .back-to-top-container--minimal_basic .back-to-top__icon,
+        .back-to-top-container--classic .back-to-top__icon,
+        .back-to-top-container--avant_garde .back-to-top__icon,
+        .back-to-top-container--contrast .back-to-top__icon {
+            height: 19px;
+        }
+        .back-to-top-container--minimal_heavy .back-to-top__icon,
+        .back-to-top-container--brutalist .back-to-top__icon {
+            height: 22px;
+        }
+        .back-to-top-container--duet .back-to-top__icon {
+            height: 21px;
+        }
+    }
+    #shopify-section-{{ section.id }} .overlapping-container-js {
+        position: absolute;
+        height: 100%;
+        top: 0;
+        bottom: 0;
+        background-color: inherit;
+        
+            width: 100vw !important;
+        
+        
+        
+    }
+  /* Policy links stacked in columns (12/14) */
+  .footer-menu-list .menu__list--secondary_menu {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(4, auto);
+    grid-auto-columns: max-content;
+    justify-content: start;
+    gap: 0 32px;
+  }
+  @media (min-width: 750px) {
+    .footer-menu-list .menu__list--secondary_menu .menu__item,
+    .footer-menu-list .menu__list--secondary_menu .menu__item-title,
+    .footer-menu-list .menu__list--secondary_menu .menu__item-link {
+      min-height: 24px;
+    }
+  }
+  @media (max-width: 749px) {
+    .footer-menu-list .menu__list--secondary_menu {
+      grid-template-rows: repeat(6, auto);
+      grid-auto-columns: minmax(0, 1fr);
+      gap: 0 20px;
+    }
+  }
+</style>
+<div class=" overlapping-section footer color-invert no-default-color">
+    <div class="section-padding--compact container">
+        <div class="footer__content overlapping-content-js   footer__content--compact footer__content--2 page-width  page-width--1400"
+            data-bg="0,
+                  0, 
+                  0;"
+            data-color="255,
+                255, 
+                255
+"><link href="{{ 'contacts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+    #shopify-section-{{ section.id }} {
+        --contacts-vertical-alignment: flex-start;
+        --contacts-horizontal-alignment: flex-start;
+    }
+</style>
+
+<div class="contacts-block contacts-block--2 contacts-block--short contacts-block--footer color-invert " style="--item-index: " >
+    
+        <p class="contacts-title  contacts__title--contrast  subheading ">Contact</p>
+    
+    <div class="contacts-container contacts-container--footer">
+        <div class="contacts contacts--contrast">
+            
+                
+                    <a href="mailto:support@ninjaprintondemand.com" class="contacts__item  hover-opacity">support@ninjaprintondemand.com</a>
+                
+            
+            
+        </div>
+        
+    </div>
+</div><div class="newsletter-container newsletter-container--footer newsletter-container--flex-start newsletter-container--2 newsletter-container--short" style="--newsletter-vertical-alignment: flex-start; --newsletter-horizontal-alignment: flex-start; --item-index: 2" data-block-index="1" >
+    <link href="{{ 'newsletter.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+    <style data-shopify>
+        [data-cio-footer-signup] [hidden] {
+            display: none !important;
+        }
+        [data-cio-footer-signup] .newsletter__form {
+            background: #fff;
+            border: 0;
+            border-radius: 8px;
+            padding: 0 12px 0 14px;
+            min-height: 48px;
+        }
+        [data-cio-footer-signup] .newsletter__field {
+            color: #111;
+            background: transparent;
+        }
+        [data-cio-footer-signup] .newsletter__field::placeholder {
+            color: #111;
+            opacity: .6;
+        }
+        [data-cio-footer-signup] .newsletter__field-icon svg {
+            fill: #111;
+        }
+        .newsletter__field-icon {
+            height: 24px;
+        }
+        @media screen and (max-width: 920px) {
+            .newsletter__field-icon {
+                height: 24px;
+            }
+        }
+    </style>
+<div class="newsletter newsletter--footer color-invert"><p class="newsletter__title newsletter__title--contrast subheading ">Get NinjaPOD updates</p><form method="POST" action="https://customerioforms.com/forms/submit_action?site_id=d9e45a6e854178fe59fe&amp;form_id=npod_marketing_signup&amp;success_url=https%3A%2F%2Fninjaprintondemand.com%2F" class="newsletter-form" data-cio-footer-signup>
+            <h3 class="subheading subheading--contrast success-color" data-cio-success tabindex="-1" hidden>You&#39;re on the list.</h3>
+            <h3 class="subheading subheading--contrast error-color" data-cio-error tabindex="-1" hidden>Something went wrong. Please try again.</h3>
+            <div class="newsletter__form" data-cio-fields>
+                <label class="visually-hidden" for="CioFooterSignup--cio_signup">Email</label>
+                <input
+                    class="newsletter__field newsletter__field--contrast required"
+                    id="CioFooterSignup--cio_signup"
+                    type="email"
+                    name="email"
+                    aria-required="true"
+                    required="required"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    placeholder="Email address">
+                <input type="hidden" name="marketing_signup" value="npod_marketing_site">
+                <input type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;" data-cio-trap>
+                <button type="submit" class="newsletter__field-icon" aria-label="Sign up" data-cio-submit>
+                    
+                        
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M15.712 6.87399L20.089 11.25H1V12.75H20.089L15.712 17.126L16.773 18.187L22.96 12L16.773 5.81299L15.712 6.87399Z"/>
+        </svg>
+                    
+                </button>
+            </div>
+        </form><div class="newsletter__text newsletter__text--contrast richtext " data-cio-caption><object><p>New features, product releases and tips, straight to your inbox. Unsubscribe anytime.</p></object></div></div>
+    <script>
+        (function () {
+            var form = document.querySelector('[data-cio-footer-signup]');
+            if (!form || form.dataset.cioReady) return;
+            form.dataset.cioReady = 'true';
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                var show = function (name) {
+                    var el = form.querySelector('[data-cio-' + name + ']');
+                    el.hidden = false;
+                    el.focus();
+                };
+                var done = function () {
+                    form.querySelector('[data-cio-fields]').hidden = true;
+                    form.querySelector('[data-cio-error]').hidden = true;
+                    show('success');
+                };
+                if (form.querySelector('[data-cio-trap]').value) return done();
+                var body = new URLSearchParams();
+                body.append('email', form.elements.email.value.trim());
+                body.append('marketing_signup', form.elements.marketing_signup.value);
+                var button = form.querySelector('[data-cio-submit]');
+                button.disabled = true;
+                fetch(form.action, { method: 'POST', mode: 'no-cors', body: body })
+                    .then(done)
+                    .catch(function () {
+                        button.disabled = false;
+                        show('error');
+                    });
+            });
+        })();
+    </script>
+</div>
+
+                            <div class="menus-block flex-start menus-block--2 menus-block--medium menus-block--" style="--menus-vertical-alignment: flex-start; --menus-horizontal-alignment: flex-start;" ><div class="menus menus--flex-start menus--row" 
+                                    style="--menus-items: 1">
+                                    
+                                        <div class="menus__item menus__item--compact footer-menu-list">
+                                            
+                                                <p class="menus__item-title menus__item-title--contrast subheading ">NinjaPOD Policies</p>
+                                            
+<link href="{{ 'menu.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+	.menu__item--minimal_uppercase .dropdown-icon,
+	.menu__item--minimal_basic .dropdown-icon,
+	.menu__item--classic .dropdown-icon,
+	.menu__item--avant_garde .dropdown-icon {
+	        height: 22px;
+	}
+	.menu__item--minimal_heavy .dropdown-icon,
+	.menu__item--brutalist .dropdown-icon,
+	.bottom-menu .menu__item--contrast .dropdown-icon,
+	.bottom-menu .menu__item--duet .dropdown-icon {
+		height: 25px;
+	}
+	.menu__item--contrast .dropdown-icon {
+		height: 16px;
+	}
+	.menu__item--duet .dropdown-icon,
+	.bottom-menu .menu__item--classic .dropdown-icon,
+	.bottom-menu .menu__item--avant_garde .dropdown-icon {
+		height: 23px;
+	}
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--classic .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--brutalist .dropdown-icon {
+                height: 32px;
+	}
+	.menu-container--main-sidebar .menu__list--main_menu .menu__item--duet .dropdown-icon,
+	.menu-container--menu-drawer .menu__list--main_menu .menu__item--duet .dropdown-icon,
+	.menu-container--footer .menu__list--main_menu .menu__item--duet .dropdown-icon {
+                height: 25px;
+	}
+        .heading_xl .dropdown-icon,
+	.heading_xl_uppercase .dropdown-icon {
+                height: 115px !important;	
+	}
+        .heading_l .dropdown-icon,
+	.heading_l_uppercase .dropdown-icon,
+        .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                height: 86px !important;	
+	}
+	.heading_m .dropdown-icon,
+	.heading_m_uppercase .dropdown-icon,
+        .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+        .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 58px !important;	
+	}
+	.heading_s .dropdown-icon,
+	.heading_s_uppercase .dropdown-icon,
+        .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_m .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+		height: 41px !important;
+	}
+	.heading_xs .dropdown-icon,
+	.heading_xs_uppercase .dropdown-icon,
+	.heading_s .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 32px !important;
+	}
+	.body_l .dropdown-icon,
+	.body_l_uppercase .dropdown-icon,
+	.heading_xs .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_xs_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 25px !important;
+	}
+	.body_m .dropdown-icon,
+	.body_m_uppercase .dropdown-icon,
+	.body_l .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.heading_xs .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.heading_xs_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 23px !important;
+	}
+	.body_s .dropdown-icon,
+	.body_s_uppercase .dropdown-icon,
+	.body_m .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_s .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.body_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.body_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                height: 22px !important;
+	}
+	.label_font .dropdown-icon,
+	.label_font_uppercase .dropdown-icon,
+	.label_font .menu__dropdown-container--one_level_down .dropdown-icon,
+	.label_font_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+	.label_font .menu__dropdown-container--two_levels_down .dropdown-icon,
+	.label_font_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon  {
+                height: 16px !important;
+	}
+        .heading_xl .menu__dropdown-container--one_level_down,
+	.heading_xl_uppercase .menu__dropdown-container--one_level_down {
+                line-height: 86px !important;
+                font-size: 72px !important;
+                text-transform: none !important;
+	}
+        .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+	.heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                line-height: 86px !important;
+                font-size: 72px !important;
+                text-transform: uppercase !important;
+	}
+        .heading_xl .menu__dropdown-container--two_levels_down,
+	.heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+        .heading_l .menu__dropdown-container--one_level_down,
+	.heading_l_uppercase .menu__dropdown-container--one_level_down {
+                line-height: 58px !important;
+                font-size: 43px !important;
+                text-transform: none !important;
+	}
+        .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+        .heading_l .menu__dropdown-container--one_level_down_uppercase,
+	.heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                line-height: 58px !important;
+                font-size: 43px !important;
+                text-transform: uppercase !important;
+	}
+        .heading_l .menu__dropdown-container--two_levels_down,
+	.heading_l_uppercase .menu__dropdown-container--two_levels_down,
+        .heading_m .menu__dropdown-container--one_level_down,
+	.heading_m_uppercase .menu__dropdown-container--one_level_down {
+                line-height: 41px !important;
+                font-size: 29px !important;
+                text-transform: none !important;
+	}
+	.heading_l .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_m .menu__dropdown-container--one_level_down_uppercase,
+	.heading_m_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                line-height: 41px !important;
+                font-size: 29px !important;
+                text-transform: uppercase !important;
+	}
+	.heading_s .menu__dropdown-container--one_level_down,
+	.heading_s_uppercase .menu__dropdown-container--one_level_down,
+	.heading_m .menu__dropdown-container--two_levels_down,
+	.heading_m_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 32px !important;
+                font-size: 22px !important;
+                text-transform: none !important;
+	}
+	.heading_s .menu__dropdown-container--one_level_down_uppercase,
+	.heading_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.heading_m .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_m_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 32px !important;
+                font-size: 22px !important;
+                text-transform: uppercase !important;
+	}
+	.heading_xs .menu__dropdown-container--one_level_down,
+	.heading_xs_uppercase .menu__dropdown-container--one_level_down,
+	.heading_s .menu__dropdown-container--two_levels_down,
+	.heading_s_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 25px !important;
+                font-size: 16px !important;
+                text-transform: none !important;
+	}
+	.heading_xs .menu__dropdown-container--one_level_down_uppercase,
+	.heading_xs_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.heading_s .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_s_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 25px !important;
+                font-size: 16px !important;
+                letter-spacing: 0.02em !important;
+                text-transform: uppercase !important;
+	}
+	.body_l .menu__dropdown-container--one_level_down,
+	.body_l_uppercase .menu__dropdown-container--one_level_down,
+	.heading_xs .menu__dropdown-container--two_levels_down,
+	.heading_xs_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 23px !important;
+                font-size: 14px !important;
+                text-transform: none !important;
+	}
+	.body_l .menu__dropdown-container--one_level_down_uppercase,
+	.body_l_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.heading_xs .menu__dropdown-container--two_levels_down_uppercase,
+	.heading_xs_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 23px !important;
+                font-size: 14px !important;
+                letter-spacing: 0.02em !important;
+                text-transform: uppercase !important;
+	}
+	.body_m .menu__dropdown-container--one_level_down,
+	.body_m_uppercase .menu__dropdown-container--one_level_down,
+	.body_l .menu__dropdown-container--two_levels_down,
+	.body_l_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 22px !important;
+                font-size: 13px !important;
+                text-transform: none !important;
+	}
+	.body_m .menu__dropdown-container--one_level_down_uppercase,
+	.body_m_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.body_l .menu__dropdown-container--two_levels_down_uppercase,
+	.body_l_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 22px !important;
+                font-size: 13px !important;
+                letter-spacing: 0.02em !important;
+                text-transform: uppercase !important;
+	}
+	.body_s .menu__dropdown-container--two_levels_down,
+	.body_s_uppercase .menu__dropdown-container--two_levels_down,
+	.body_m .menu__dropdown-container--two_levels_down,
+	.body_m_uppercase .menu__dropdown-container--two_levels_down,
+	.body_s .menu__dropdown-container--one_level_down,
+	.body_s_uppercase .menu__dropdown-container--one_level_down,
+	.label_font .menu__dropdown-container--one_level_down,
+	.label_font_uppercase .menu__dropdown-container--one_level_down,
+	.label_font .menu__dropdown-container--two_levels_down,
+	.label_font_uppercase .menu__dropdown-container--two_levels_down {
+                line-height: 16px !important;
+                font-size: 12px !important;
+                text-transform: none !important;
+	}
+	.body_s .menu__dropdown-container--two_levels_down_uppercase,
+	.body_s_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+	.body_m .menu__dropdown-container--two_levels_down_uppercase,
+	.body_m_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+	.body_s .menu__dropdown-container--one_level_down_uppercase,
+	.body_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.label_font .menu__dropdown-container--one_level_down_uppercase,
+	.label_font_uppercase .menu__dropdown-container--one_level_down_uppercase,
+	.label_font .menu__dropdown-container--two_levels_down_uppercase,
+	.label_font_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                line-height: 16px !important;
+                font-size: 12px !important;
+                text-transform: uppercase !important;
+                letter-spacing: 0.02em !important;
+	}
+
+	@media screen and (max-width: 920px) {
+                .menu__item--minimal_uppercase .dropdown-icon,
+                .menu__item--minimal_basic .dropdown-icon,
+                .menu__item--classic .dropdown-icon,
+                .menu__item--avant_garde .dropdown-icon {
+                        height: 19px;
+                }
+                .menu__item--minimal_heavy .dropdown-icon,
+                .menu__item--brutalist .dropdown-icon,
+                .bottom-menu .menu__item--contrast .dropdown-icon,
+                .bottom-menu .menu__item--duet .dropdown-icon {
+                        height: 22px;
+                }
+                .menu__item--contrast .dropdown-icon {
+                        height: 16px;
+                }
+                .menu__item--duet .dropdown-icon,
+                .bottom-menu .menu__item--classic .dropdown-icon,
+                .bottom-menu .menu__item--avant_garde .dropdown-icon {
+                        height: 21px;
+                }
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--classic .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--classic .dropdown-icon,
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--avant_garde .dropdown-icon,
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--contrast .dropdown-icon,
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--brutalist .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--brutalist .dropdown-icon {
+                        height: 29px;
+                }
+                .menu-container--main-sidebar .menu__list--main_menu .menu__item--duet .dropdown-icon,
+                .menu-container--menu-drawer .menu__list--main_menu .menu__item--duet .dropdown-icon,
+                .menu-container--footer .menu__list--main_menu .menu__item--duet .dropdown-icon {
+                        height: 22px;
+                }
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon {
+                        height: 102px !important;	
+                }
+                .heading_l .dropdown-icon,
+                .heading_l_uppercase .dropdown-icon,
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 77px !important;	
+                }
+                .heading_m .dropdown-icon,
+                .heading_m_uppercase .dropdown-icon,
+                .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 51px !important;	
+                }
+                .heading_s .dropdown-icon,
+                .heading_s_uppercase .dropdown-icon,
+                .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 37px !important;
+                }
+                .heading_xs .dropdown-icon,
+                .heading_xs_uppercase .dropdown-icon,
+                .heading_s .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 29px !important;
+                }
+                .body_l .dropdown-icon,
+                .body_l_uppercase .dropdown-icon,
+                .heading_xs .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xs_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 22px !important;
+                }
+                .body_m .dropdown-icon,
+                .body_m_uppercase .dropdown-icon,
+                .body_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xs .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xs_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 21px !important;
+                }
+                .body_s .dropdown-icon,
+                .body_s_uppercase .dropdown-icon,
+                .body_m .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_s .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_s_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .body_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_s .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .body_s_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 19px !important;
+                }
+                .label_font .dropdown-icon,
+                .label_font_uppercase .dropdown-icon,
+                .label_font .menu__dropdown-container--one_level_down .dropdown-icon,
+                .label_font_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .label_font .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .label_font_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon  {
+                        height: 16px !important;
+                }
+
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down {
+                        line-height: 77px !important;
+                        font-size: 64px !important;
+                        text-transform: none !important;
+                }
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 77px !important;
+                        font-size: 64px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_l .menu__dropdown-container--one_level_down,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down {
+                        line-height: 51px !important;
+                        font-size: 38px !important;
+                        text-transform: none !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 51px !important;
+                        font-size: 38px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_l .menu__dropdown-container--two_levels_down,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_m .menu__dropdown-container--one_level_down,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down {
+                        line-height: 37px !important;
+                        font-size: 26px !important;
+                        text-transform: none !important;
+                }
+                .heading_l .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 37px !important;
+                        font-size: 26px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_s .menu__dropdown-container--one_level_down,
+                .heading_s_uppercase .menu__dropdown-container--one_level_down,
+                .heading_m .menu__dropdown-container--two_levels_down,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 29px !important;
+                        font-size: 19px !important;
+                        text-transform: none !important;
+                }
+                .heading_s .menu__dropdown-container--one_level_down_uppercase,
+                .heading_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 29px !important;
+                        font-size: 19px !important;
+                        text-transform: uppercase !important;
+                }
+                .heading_xs .menu__dropdown-container--one_level_down,
+                .heading_xs_uppercase .menu__dropdown-container--one_level_down,
+                .heading_s .menu__dropdown-container--two_levels_down,
+                .heading_s_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 22px !important;
+                        font-size: 14px !important;
+                        text-transform: none !important;
+                }
+                .heading_xs .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xs_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_s .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_s_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 22px !important;
+                        font-size: 14px !important;
+                        letter-spacing: 0.02em !important;
+                        text-transform: uppercase !important;
+                }
+                .body_l .menu__dropdown-container--one_level_down,
+                .body_l_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xs .menu__dropdown-container--two_levels_down,
+                .heading_xs_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 21px !important;
+                        font-size: 13px !important;
+                        text-transform: none !important;
+                }
+                .body_l .menu__dropdown-container--one_level_down_uppercase,
+                .body_l_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xs .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xs_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 21px !important;
+                        font-size: 13px !important;
+                        letter-spacing: 0.02em !important;
+                        text-transform: uppercase !important;
+                }
+                .body_m .menu__dropdown-container--one_level_down,
+                .body_m_uppercase .menu__dropdown-container--one_level_down,
+                .body_l .menu__dropdown-container--two_levels_down,
+                .body_l_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 19px !important;
+                        font-size: 12px !important;
+                        text-transform: none !important;
+                }
+                .body_m .menu__dropdown-container--one_level_down_uppercase,
+                .body_m_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .body_l .menu__dropdown-container--two_levels_down_uppercase,
+                .body_l_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 19px !important;
+                        font-size: 12px !important;
+                        letter-spacing: 0.02em !important;
+                        text-transform: uppercase !important;
+                }
+                .body_s .menu__dropdown-container--two_levels_down,
+                .body_s_uppercase .menu__dropdown-container--two_levels_down,
+                .body_m .menu__dropdown-container--two_levels_down,
+                .body_m_uppercase .menu__dropdown-container--two_levels_down,
+                .body_s .menu__dropdown-container--one_level_down,
+                .body_s_uppercase .menu__dropdown-container--one_level_down,
+                .label_font .menu__dropdown-container--one_level_down,
+                .label_font_uppercase .menu__dropdown-container--one_level_down,
+                .label_font .menu__dropdown-container--two_levels_down,
+                .label_font_uppercase .menu__dropdown-container--two_levels_down {
+                        line-height: 16px !important;
+                        font-size: 12px !important;
+                        text-transform: none !important;
+                }
+                .body_s .menu__dropdown-container--two_levels_down_uppercase,
+                .body_s_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .body_m .menu__dropdown-container--two_levels_down_uppercase,
+                .body_m_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .body_s .menu__dropdown-container--one_level_down_uppercase,
+                .body_s_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .label_font .menu__dropdown-container--one_level_down_uppercase,
+                .label_font_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .label_font .menu__dropdown-container--two_levels_down_uppercase,
+                .label_font_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 16px !important;
+                        font-size: 12px !important;
+                        text-transform: uppercase !important;
+                        letter-spacing: 0.02em !important;
+                }
+	}
+        @media screen and (max-width: 1440px) {
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon {
+                        height: 86px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 58px !important;	
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 41px !important;	
+                }
+
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 58px !important;
+                        font-size: 43px !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 41px !important;
+                        font-size: 29px !important;
+                }
+        }
+        @media screen and (max-width: 1024px) {
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon,
+                .heading_l .dropdown-icon,
+                .heading_l_uppercase .dropdown-icon {
+                        height: 58px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 41px !important;	
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 32px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l .menu__dropdown-container--one_level_down,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down,
+                .heading_l .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 41px !important;
+                        font-size: 29px !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l .menu__dropdown-container--two_levels_down,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_l .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 32px !important;
+                        font-size: 22px !important;
+                }
+        }
+        @media screen and (max-width: 768px) {
+                .heading_xl .dropdown-icon,
+                .heading_xl_uppercase .dropdown-icon,
+                .heading_l .dropdown-icon,
+                .heading_l_uppercase .dropdown-icon,
+                .heading_m .dropdown-icon,
+                .heading_m_uppercase .dropdown-icon {
+                        height: 37px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--one_level_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down .dropdown-icon {
+                        height: 29px !important;	
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m .menu__dropdown-container--two_levels_down .dropdown-icon,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down .dropdown-icon {
+                        height: 22px !important;	
+                }
+                .heading_xl .menu__dropdown-container--one_level_down,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down,
+                .heading_xl .menu__dropdown-container--one_level_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l .menu__dropdown-container--one_level_down,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down,
+                .heading_l .menu__dropdown-container--one_level_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m .menu__dropdown-container--one_level_down,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down,
+                .heading_m .menu__dropdown-container--one_level_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--one_level_down_uppercase {
+                        line-height: 29px !important;
+                        font-size: 19px !important;
+                }
+                .heading_xl .menu__dropdown-container--two_levels_down,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_xl .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_xl_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l .menu__dropdown-container--two_levels_down,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_l .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_l_uppercase .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m .menu__dropdown-container--two_levels_down,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down,
+                .heading_m .menu__dropdown-container--two_levels_down_uppercase,
+                .heading_m_uppercase .menu__dropdown-container--two_levels_down_uppercase {
+                        line-height: 22px !important;
+                        font-size: 14px !important;
+                }
+        }
+</style>
+<div class="menu-container menu-container--footer menu-container--2 menu-container--medium menu-container--secondary_menu" data-block-index="" 
+     style="--menu-vertical-alignment: flex-start; --menu-horizontal-alignment: flex-start; --item-index: " >
+    <menu-dropdown>
+        <nav class="menu__navigation ">
+            <ul class="menu__list 
+                    menu__list--compact 
+                    menu__list--footer
+                    menu__list--secondary_menu 
+                    menu__list--row
+                    menu__list--flex-start
+                    "
+                role="list"><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/policies/privacy-policy" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Privacy Policy">Privacy Policy</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/policies/terms-of-service" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Terms of Service">Terms of Service</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/policies/refund-policy" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Returns & Refunds">Returns & Refunds</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/policies/shipping-policy" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Shipping">Shipping</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/pages/intellectual-property-policy" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Intellectual Property">Intellectual Property</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/pages/copyright-trademark-infringement-submission-form" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Report Infringement">Report Infringement</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/pages/content-standards" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Content Standards">Content Standards</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/pages/branded-private-label-sales-policies" target="_blank">
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Brand & Marketplace Compliance">Brand & Marketplace Compliance</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/pages/product-compliance-and-marketplace-listings" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Product Compliance">Product Compliance</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert ">
+                        <div class=" menu__item-title menu__item-title--first-level  
+							
+                                                        
+							">
+                          
+                            
+                          <a class="menu__item-link hover-link" href="/pages/changelog" >
+                                <div class="menu__item-link-title  link-animation">
+									<span data-hover="Changelog">Changelog</span>
+                                </div>
+                            </a>
+                            
+                        </div>
+                    </li><li class="menu__item menu__item--contrast  color-invert accessibility-anchorlink">
+                      <div class=" menu__item-title menu__item-title--first-level">
+                          <a href="#" data-acsb-custom-trigger="true" class="menu__item-link hover-link">
+                              <div class="menu__item-link-title  link-animation">
+                                  <span data-hover="Accessibility">Accessibility</span>
+                              </div>
+                          </a>
+                          
+                      </div>
+                    </li>
+            </ul>
+        </nav>
+    </menu-dropdown>
+</div></div>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                        
+<div class="legal-container legal-container--2 legal-container--flex-start legal-container--medium" style="--legal-vertical-alignment: flex-start; --legal-horizontal-alignment: flex-start; --back-to-top-horizontal-alignment: flex-start;" >
+                            <div class="legal">
+                                <div class="footer__copyright footer__copyright--contrast footer__copyright--">
+                                    <p class="copyright__content">Copyright &copy; 2026,&nbsp <a href="{{ section.settings.copyright_url }}" title="">{{ section.settings.copyright_text | escape }}</a> </p>
+                                    
+                                    <div class="copyright__content copyright__content--text richtext "><p>All rights reserved</p></div>
+                                    
+                                    <p class="copyright__content"><a target="_blank" rel="nofollow" href="https://www.shopify.com?utm_campaign=poweredby&amp;utm_medium=shopify&amp;utm_source=onlinestore">Powered by Shopify</a></p>
+                                </div>
+                                
+<link href="{{ 'back-to-top.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+
+<style data-shopify>
+#shopify-section-{{ section.id }} {
+    --back-to-top-vertical-alignment: ;
+    --back-to-top-horizontal-alignment: ;
+}
+
+.back-to-top-container--minimal_uppercase .back-to-top__icon {
+    height: 22px;
+}
+.back-to-top-container--minimal_basic .back-to-top__icon,
+.back-to-top-container--classic .back-to-top__icon,
+.back-to-top-container--avant_garde .back-to-top__icon,
+.back-to-top-container--contrast .back-to-top__icon {
+    height: 16px;
+}
+.back-to-top-container--minimal_heavy .back-to-top__icon,
+.back-to-top-container--brutalist .back-to-top__icon {
+    height: 25px;
+}
+.back-to-top-container--duet .back-to-top__icon {
+    height: 23px;
+}
+
+@media screen and (max-width: 920px) {
+    .back-to-top-container--minimal_uppercase .back-to-top__icon {
+        height: 19px;
+    }
+    .back-to-top-container--minimal_basic .back-to-top__icon,
+    .back-to-top-container--classic .back-to-top__icon,
+    .back-to-top-container--avant_garde .back-to-top__icon,
+    .back-to-top-container--contrast .back-to-top__icon {
+        height: 16px;
+    }
+    .back-to-top-container--minimal_heavy .back-to-top__icon,
+    .back-to-top-container--brutalist .back-to-top__icon {
+        height: 22px;
+    }
+    .back-to-top-container--duet .back-to-top__icon {
+        height: 21px;
+    }
+}
+</style>
+<div class="back-to-top-block back-to-top-block--footer back-to-top-block-- back-to-top-block--" >
+    <div class="back-to-top-container back-to-top-container--contrast">
+        <a class="back-to-top hover-opacity color-invert" href="#body" aria-label="Back to top" tabindex="0"><span class="back-to-top__title ">Back to top</span>
+                <span class="back-to-top__icon ">
+                    
+                        
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.2271 12.8838L8.2871 13.9438L12 10.2319L15.7124 13.9443L16.7724 12.8843L12 8.1108L7.2271 12.8838ZM12 2C10.0222 2 8.08879 2.58649 6.4443 3.6853C4.79981 4.78412 3.51809 6.3459 2.76121 8.17317C2.00433 10.0004 1.8063 12.0111 2.19215 13.9509C2.578 15.8907 3.53041 17.6725 4.92894 19.0711C6.32746 20.4696 8.10929 21.422 10.0491 21.8079C11.9889 22.1937 13.9996 21.9957 15.8268 21.2388C17.6541 20.4819 19.2159 19.2002 20.3147 17.5557C21.4135 15.9112 22 13.9778 22 12C22 10.6868 21.7413 9.38642 21.2388 8.17317C20.7363 6.95991 19.9997 5.85752 19.0711 4.92893C18.1425 4.00035 17.0401 3.26375 15.8268 2.7612C14.6136 2.25866 13.3132 2 12 2ZM12 20.5C10.3189 20.5 8.67548 20.0015 7.27766 19.0675C5.87984 18.1335 4.79037 16.806 4.14703 15.2528C3.50368 13.6996 3.33536 11.9906 3.66333 10.3417C3.9913 8.69289 4.80085 7.17834 5.9896 5.98959C7.17834 4.80085 8.6929 3.9913 10.3417 3.66333C11.9906 3.33535 13.6996 3.50368 15.2528 4.14702C16.806 4.79037 18.1335 5.87984 19.0675 7.27765C20.0015 8.67547 20.5 10.3189 20.5 12C20.4974 14.2535 19.601 16.414 18.0075 18.0075C16.414 19.601 14.2535 20.4974 12 20.5Z"/>
+        </svg>
+                    
+                </span></a>
+    </div>
+</div>
+                            </div>
+                        </div></div>
+    </div>
+    <div class="overlapping-container-js"></div>
+</div>
+{% endif %}
+{% schema %}
+{
+  "name": "Footer",
+  "tag": "div",
+  "class": "shopify-section-footer",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_footer",
+      "label": "Show footer",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "copyright_text",
+      "label": "Copyright brand name",
+      "default": "NinjaPOD"
+    },
+    {
+      "type": "text",
+      "id": "copyright_url",
+      "label": "Copyright link URL",
+      "default": "/"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ]
+}
+{% endschema %}

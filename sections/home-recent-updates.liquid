@@ -1,0 +1,525 @@
+
+
+
+<style data-shopify>
+  blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw.ai-blog-posts-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    display: block;
+    padding-top: 25px !important;
+    padding-bottom: 25px !important;
+    background-color: #db073a !important;
+    font-family: var(--base-font-family);
+    width: 100%;
+  }
+
+  .ai-blog-posts-container-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+  }
+
+  .ai-blog-posts-header-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .ai-blog-posts-title-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 10px;
+    font-family: var(--base-font-family);
+  }
+
+  .ai-blog-posts-subtitle-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    font-size: 16px;
+    color: #ffffff;
+    margin: 0;
+    font-family: var(--base-font-family);
+  }
+
+  /* Wrapper now has inline padding to make space for the arrows (so they don't overlap cards) */
+  .ai-blog-posts-carousel-wrapper-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    position: relative;
+    overflow: hidden;         /* keep slides clipped */
+    padding-inline: 32px;     /* gutter for the nav arrows */
+  }
+
+  .ai-blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    display: flex;
+    transition: transform 0.5s ease;
+    gap: 20px;
+  }
+
+  .ai-blog-posts-slide-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    display: flex;
+    gap: 20px;
+    min-width: 100%;
+  }
+
+  .ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    flex: 0 0 calc((100% - 40px) / 3);
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  .ai-blog-post-image-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    width: 100%;
+    height: 60%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ai-blog-post-image-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw:hover .ai-blog-post-image-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw img {
+    transform: scale(1.05);
+  }
+
+  .ai-blog-post-image-placeholder-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    width: 100%;
+    height: 100%;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ai-blog-post-image-placeholder-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw svg {
+    width: 60px;
+    height: 60px;
+    opacity: 0.3;
+  }
+
+  .ai-blog-post-content-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .ai-blog-post-title-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000000;
+    margin: 0 0 8px;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-family: var(--base-font-family);
+  }
+
+  .ai-blog-post-excerpt-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    font-size: 12px;
+    color: #666666;
+    line-height: 1.4;
+    margin: 0 0 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-family: var(--base-font-family);
+  }
+
+  .ai-blog-post-date-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    font-size: 11px;
+    color: #db073a;
+    margin: 0;
+    font-family: var(--base-font-family);
+  }
+
+  /* Arrow buttons: positioned INSIDE the wrapper so overflow:hidden doesn't clip them */
+  .ai-blog-posts-nav-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #d4d4d4;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 2;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .ai-blog-posts-nav-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw:hover {
+    background: #5e5e5e;
+    transform: translateY(-50%) scale(1.06);
+  }
+
+  .ai-blog-posts-nav-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw:focus-visible {
+    outline: 2px solid rgba(0,0,0,.2);
+    outline-offset: 2px;
+  }
+
+  .ai-blog-posts-nav-prev-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw { left: 8px; }
+  .ai-blog-posts-nav-next-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw { right: 8px; }
+
+  .ai-blog-posts-nav-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw svg {
+    width: 20px;
+    height: 20px;
+    fill: #000000;
+  }
+
+  .ai-blog-posts-dots-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .ai-blog-posts-dot-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #cccccc;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.5;
+  }
+
+  .ai-blog-posts-dot-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw.active {
+    background: #000000;
+    opacity: 1;
+    transform: scale(1.2);
+  }
+
+  @media screen and (max-width: 768px) {
+    .ai-blog-posts-container-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      padding: 0 15px;
+    }
+
+    .ai-blog-posts-carousel-wrapper-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      padding-inline: 20px;  /* tighter gutters on mobile */
+    }
+
+    .ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      flex: 0 0 calc((100% - 20px) / 2);
+    }
+
+    .ai-blog-posts-nav-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      width: 40px;
+      height: 40px;
+    }
+
+    .ai-blog-posts-nav-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .ai-blog-posts-nav-prev-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw { left: 6px; }
+    .ai-blog-posts-nav-next-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw { right: 6px; }
+  }
+
+  @media screen and (max-width: 480px) {
+    .ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      flex: 0 0 100%;
+    }
+
+    .ai-blog-posts-slide-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      gap: 0;
+    }
+
+    .ai-blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw {
+      gap: 0;
+    }
+  }
+</style>
+
+<blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw
+  class="ai-blog-posts-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw"
+  data-auto-cycle="true"
+  data-cycle-speed="4000"
+  
+>
+  <div class="ai-blog-posts-container-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+    
+      <div class="ai-blog-posts-header-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+        
+          <h2 class="ai-blog-posts-title-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">Check Out Our Recent Updates!</h2>
+        
+        
+          <p class="ai-blog-posts-subtitle-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">We're working everyday to bring improvements to our app so you can sit back and profit!</p>
+        
+      </div>
+    
+
+    
+      
+      
+      
+
+      <div class="ai-blog-posts-carousel-wrapper-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+        <div class="ai-blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw" data-current-slide="0">
+          
+            
+            
+            
+              <div class="ai-blog-posts-slide-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                
+                  
+                    
+                    <a href="/blogs/whats-new/keep-your-shopify-listings-fulfill-with-ninja-pod" class="ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                      <div class="ai-blog-post-image-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                        
+                          <img
+                            src="{{ 'Ninja_SKU_Listing_Exchange.jpg' | asset_url }}
+"
+                            alt="Keep Your Shopify Listings and Fulfill Them with Ninja POD"
+                            loading="lazy"
+                            width="400"
+                            height="400"
+                          >
+                        
+                      </div>
+                      <div class="ai-blog-post-content-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                        <div>
+                          <h3 class="ai-blog-post-title-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">Keep Your Shopify Listings and Fulfill Them with Ninja POD</h3>
+                          
+                            <p class="ai-blog-post-excerpt-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                              Keep your existing Shopify listings, photos and options, and connect them to Ninja POD with SKUs,...
+                            </p>
+                          
+                        </div>
+                        
+                          <p class="ai-blog-post-date-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                            December 02, 2026
+                          </p>
+                        
+                      </div>
+                    </a>
+                  
+                
+                  
+                    
+                    <a href="/blogs/whats-new/%F0%9F%8E%84-important-december-4th-christmas-order-cutoff" class="ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                      <div class="ai-blog-post-image-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                        
+                          <img
+                            src="{{ 'Ninja_Santa_s_Moonlit_Sleigh_Ride.jpg' | asset_url }}
+"
+                            alt="🎄 Important: December 4th Christmas order cutoff"
+                            loading="lazy"
+                            width="400"
+                            height="400"
+                          >
+                        
+                      </div>
+                      <div class="ai-blog-post-content-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                        <div>
+                          <h3 class="ai-blog-post-title-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">🎄 Important: December 4th Christmas order cutoff</h3>
+                          
+                            <p class="ai-blog-post-excerpt-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                              Submit your Ninja POD fulfillment requests by Dec. 4 for the best chance of holiday delivery.
+                            </p>
+                          
+                        </div>
+                        
+                          <p class="ai-blog-post-date-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                            December 01, 2026
+                          </p>
+                        
+                      </div>
+                    </a>
+                  
+                
+                  
+                    
+                    <a href="/blogs/whats-new/print-ready-artwork-tips" class="ai-blog-post-card-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                      <div class="ai-blog-post-image-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                        
+                          <img
+                            src="{{ 'ninja-pod-print-ready-artwork.png' | asset_url }}
+"
+                            alt="Ninja POD mascot drawing a design inside a dashed print area, next to a design app showing a T-shirt and a stack of folded shirts"
+                            loading="lazy"
+                            width="400"
+                            height="400"
+                          >
+                        
+                      </div>
+                      <div class="ai-blog-post-content-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                        <div>
+                          <h3 class="ai-blog-post-title-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">Print-Ready Artwork Tips</h3>
+                          
+                            <p class="ai-blog-post-excerpt-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                              Great prints start with great files. Here’s how to get your artwork print-ready for Ninja POD.
+                            </p>
+                          
+                        </div>
+                        
+                          <p class="ai-blog-post-date-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw">
+                            October 28, 2026
+                          </p>
+                        
+                      </div>
+                    </a>
+                  
+                
+              </div>
+            
+          
+            
+            
+            
+          
+        </div>
+
+        
+      </div>
+
+      
+    
+  </div>
+</blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw>
+
+<script>
+  (function() {
+    class BlogPostsCarouselamm5puxn4l1lptgxbeaigenblockd8a0221lbibvw extends HTMLElement {
+      constructor() {
+        super();
+        this.currentSlide = 0;
+        this.totalSlides = 0;
+        this.autoInterval = null;
+      }
+
+      connectedCallback() {
+        this.carousel = this.querySelector('.ai-blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw');
+        this.slides = this.querySelectorAll('.ai-blog-posts-slide-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw');
+        this.prevBtn = this.querySelector('.ai-blog-posts-nav-prev-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw');
+        this.nextBtn = this.querySelector('.ai-blog-posts-nav-next-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw');
+        this.dots = this.querySelectorAll('.ai-blog-posts-dot-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw');
+        
+        this.totalSlides = this.slides.length;
+        
+        if (this.totalSlides <= 1) return;
+
+        this.setupEventListeners();
+        this.setupAutoPlay();
+      }
+
+      setupEventListeners() {
+        if (this.prevBtn) {
+          this.prevBtn.addEventListener('click', () => this.goToPrevSlide());
+        }
+        
+        if (this.nextBtn) {
+          this.nextBtn.addEventListener('click', () => this.goToNextSlide());
+        }
+
+        this.dots.forEach((dot, index) => {
+          dot.addEventListener('click', () => this.goToSlide(index));
+        });
+
+        this.addEventListener('mouseenter', () => this.pauseAutoPlay());
+        this.addEventListener('mouseleave', () => this.resumeAutoPlay());
+      }
+
+      setupAutoPlay() {
+        const autoCycle = this.dataset.autoCycle === 'true';
+        const cycleSpeed = parseInt(this.dataset.cycleSpeed) || 5000;
+
+        if (autoCycle && this.totalSlides > 1) {
+          this.startAutoPlay(cycleSpeed);
+        }
+      }
+
+      startAutoPlay(speed) {
+        this.autoInterval = setInterval(() => {
+          this.goToNextSlide();
+        }, speed);
+      }
+
+      pauseAutoPlay() {
+        if (this.autoInterval) {
+          clearInterval(this.autoInterval);
+        }
+      }
+
+      resumeAutoPlay() {
+        const autoCycle = this.dataset.autoCycle === 'true';
+        const cycleSpeed = parseInt(this.dataset.cycleSpeed) || 5000;
+        
+        if (autoCycle && this.totalSlides > 1) {
+          this.startAutoPlay(cycleSpeed);
+        }
+      }
+
+      goToSlide(slideIndex) {
+        this.currentSlide = slideIndex;
+        this.updateCarousel();
+        this.updateDots();
+      }
+
+      goToNextSlide() {
+        this.currentSlide = (this.currentSlide + 1) % this.totalSlides;
+        this.updateCarousel();
+        this.updateDots();
+      }
+
+      goToPrevSlide() {
+        this.currentSlide = (this.currentSlide - 1 + this.totalSlides) % this.totalSlides;
+        this.updateCarousel();
+        this.updateDots();
+      }
+
+      updateCarousel() {
+        const translateX = -this.currentSlide * 100;
+        this.carousel.style.transform = `translateX(${translateX}%)`;
+      }
+
+      updateDots() {
+        this.dots.forEach((dot, index) => {
+          dot.classList.toggle('active', index === this.currentSlide);
+        });
+      }
+
+      disconnectedCallback() {
+        this.pauseAutoPlay();
+      }
+    }
+
+    customElements.define('blog-posts-carousel-amm5puxn4l1lptgxbeaigenblockd8a0221lbibvw', BlogPostsCarouselamm5puxn4l1lptgxbeaigenblockd8a0221lbibvw);
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Recent Updates",
+  "tag": "div",
+  "class": "",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Recent Updates"
+    }
+  ]
+}
+{% endschema %}

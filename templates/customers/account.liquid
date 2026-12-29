@@ -1,0 +1,52 @@
+<div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+  <div class="page page--compact page--wide">
+    <div style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:flex-start; margin-bottom:24px;">
+      <div>
+        <h1 class="heading--contrast heading_l" style="margin-bottom:8px;">Account</h1>
+        <p class="body-text--contrast">Welcome back, {{ customer.first_name | default: customer.email | escape }}.</p>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="https://app.ninjapod.com/login" class="button solid-button button--contrast">Open Ninja POD App</a>
+        <a href="{{ routes.account_logout_url }}" class="button outlined-button button--contrast">Log out</a>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:32px;">
+      <div>
+        <h2 class="heading--contrast" style="margin-bottom:12px;">Order history</h2>
+        {%- if customer.orders.size > 0 -%}
+          <table style="width:100%; border-collapse:collapse;">
+            <thead>
+              <tr>
+                <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Order</th>
+                <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Date</th>
+                <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Status</th>
+                <th style="text-align:left; padding:8px 0; border-bottom:1px solid #e5e5e5;">Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              {%- for order in customer.orders -%}
+                <tr>
+                  <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;"><a href="{{ order.customer_url }}">{{ order.name }}</a></td>
+                  <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ order.created_at | date: '%b %e, %Y' }}</td>
+                  <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ order.financial_status_label }}</td>
+                  <td style="padding:10px 0; border-bottom:1px solid #f0f0f0;">{{ order.total_price | money }}</td>
+                </tr>
+              {%- endfor -%}
+            </tbody>
+          </table>
+        {%- else -%}
+          <p class="body-text--contrast">You haven't placed any orders yet.</p>
+        {%- endif -%}
+      </div>
+
+      <div>
+        <h2 class="heading--contrast" style="margin-bottom:12px;">Account details</h2>
+        <div class="body-text--contrast">
+          <p>{{ customer.default_address | format_address }}</p>
+          <p style="margin-top:12px;"><a href="{{ routes.account_addresses_url }}">View addresses ({{ customer.addresses_count }})</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

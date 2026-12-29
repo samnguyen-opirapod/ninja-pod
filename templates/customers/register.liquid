@@ -1,0 +1,26 @@
+<div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+  <div class="page page--compact page--wide" style="max-width: 560px; margin: 0 auto;">
+    <h1 class="heading--contrast heading_l center" style="text-align:center; margin-bottom: 12px;">Create account</h1>
+    <p class="body-text--contrast center" style="text-align:center; margin-bottom: 24px;">Create a store account, or use the Ninja POD app to get started.</p>
+
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-bottom: 28px;">
+      <a href="https://app.ninjapod.com/login" class="button solid-button button--contrast">Go to Ninja POD App</a>
+      <a href="{{ routes.account_login_url }}" class="button outlined-button button--contrast">Log in</a>
+    </div>
+
+    {% form 'create_customer' %}
+      {{ form.errors | default_errors }}
+      <div style="display:grid; gap:12px;">
+        <label for="RegisterFirstName">First name</label>
+        <input id="RegisterFirstName" type="text" name="customer[first_name]" autocomplete="given-name" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+        <label for="RegisterLastName">Last name</label>
+        <input id="RegisterLastName" type="text" name="customer[last_name]" autocomplete="family-name" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+        <label for="RegisterEmail">Email</label>
+        <input id="RegisterEmail" type="email" name="customer[email]" autocomplete="email" autocorrect="off" autocapitalize="off" required style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+        <label for="RegisterPassword">Password</label>
+        <input id="RegisterPassword" type="password" name="customer[password]" autocomplete="new-password" required style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+        <button type="submit" class="button solid-button button--contrast">Create</button>
+      </div>
+    {% endform %}
+  </div>
+</div>

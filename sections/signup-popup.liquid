@@ -1,0 +1,174 @@
+<style data-shopify>
+  #shopify-section-{{ section.id }} {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    visibility: visible;
+    bottom: auto;
+    z-index: 29;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: rgb(var(--layout-text-color));
+    
+    
+  }
+</style>
+
+
+  <link href="{{ 'content-fonts.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+  <link href="{{ 'component-popup.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+  <link href="{{ 'promo-popup.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+  <promo-popup data-section-id="{{ section.id }}" class="hidden " data-delay-type="timer" data-delay="45" data-frequency="100000"><style data-shopify>
+        #shopify-section-{{ section.id }} .overlay { background: rgba(0, 0, 0, 0.4) !important; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.3s ease; }
+        #shopify-section-{{ section.id }} .overlay.open { opacity: 1; visibility: visible; pointer-events: auto; }
+        #shopify-section-{{ section.id }} .popup-wrapper {
+          position: fixed; top: 50vh !important; top: 50dvh !important; left: 50vw; right: auto; bottom: auto;
+          transform: translate(-50%, calc(-50% + 12px)); opacity: 0;
+          visibility: hidden; pointer-events: none;
+          width: 420px; max-width: calc(100vw - 32px); max-height: none;
+          border-radius: 14px; border: 1px solid rgba(0, 0, 0, 0.08);
+          box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+          background: #fff; overflow: hidden;
+          transition: transform 0.35s ease, opacity 0.35s ease;
+        }
+        #shopify-section-{{ section.id }} .popup-wrapper.open { transform: translate(-50%, -50%); opacity: 1; visibility: visible; pointer-events: auto; left: 50vw; right: auto; bottom: auto; max-width: calc(100vw - 32px); }
+        #shopify-section-{{ section.id }} .popup-wrapper .button-wrapper { position: absolute; top: 10px; right: 10px; padding: 0; z-index: 1; }
+        #shopify-section-{{ section.id }} .button-close {
+          width: 28px; height: 28px; min-width: 0; padding: 0; border: 0; border-radius: 50%;
+          background: transparent !important; color: #6b7280 !important; display: flex; align-items: center; justify-content: center;
+        }
+        #shopify-section-{{ section.id }} .button-close:hover { background: #f3f4f6 !important; color: #111 !important; }
+        #shopify-section-{{ section.id }} .button-close svg, #shopify-section-{{ section.id }} .button-close svg path { fill: currentColor !important; }
+        #shopify-section-{{ section.id }} .button-close::before, #shopify-section-{{ section.id }} .button-close::after,
+        #shopify-section-{{ section.id }} .promo-popup__newsletter-subscribe::before, #shopify-section-{{ section.id }} .promo-popup__newsletter-subscribe::after { display: none !important; }
+        #shopify-section-{{ section.id }} .button-close svg { width: 12px; height: 12px; }
+        #shopify-section-{{ section.id }} .popup-wrapper .popup-content { padding: 28px 28px 28px; text-align: left; }
+        #shopify-section-{{ section.id }} .popup-content > *:not(:first-child) { margin-top: 8px; }
+        #shopify-section-{{ section.id }} .content-heading { font-size: 20px; line-height: 1.3; font-weight: 700; letter-spacing: 0; margin: 0; padding-right: 28px; text-transform: none; }
+        #shopify-section-{{ section.id }} .content-text, #shopify-section-{{ section.id }} .content-text p { font-size: 14px; line-height: 1.5; color: #4b5563; text-align: left; margin: 0; }
+        #shopify-section-{{ section.id }} .promo-popup__newsletter-form { margin-top: 16px !important; }
+        #shopify-section-{{ section.id }} .promo-popup-newsletter-form { display: flex; gap: 8px; align-items: stretch; flex-wrap: wrap; }
+        #shopify-section-{{ section.id }} .fields-wrapper { flex: 1 1 0; min-width: 0; margin: 0; }
+        #shopify-section-{{ section.id }} .fields-wrapper .field { margin: 0; }
+        #shopify-section-{{ section.id }} .fields-wrapper .input {
+          width: 100%; height: 42px; min-height: 0; padding: 0 12px; margin: 0; font-size: 14px;
+          border: 1px solid #d1d5db; border-radius: 8px; background: #fff; box-shadow: none;
+        }
+        #shopify-section-{{ section.id }} .fields-wrapper .input:focus { border-color: #DB073A; outline: 2px solid rgba(219, 7, 58, 0.18); outline-offset: 0; }
+        #shopify-section-{{ section.id }} .promo-popup__newsletter-subscribe {
+          width: auto; flex: 0 0 auto; height: 42px; min-height: 0; margin: 0; padding: 0 16px;
+          font-size: 14px; font-weight: 600; line-height: 1; letter-spacing: 0; text-transform: none;
+          border: 0 !important; border-radius: 8px !important; background: #DB073A !important; color: #fff !important;
+        }
+        #shopify-section-{{ section.id }} .promo-popup__newsletter-subscribe:hover { background: #b90631 !important; }
+        #shopify-section-{{ section.id }} .promo-popup__newsletter-form .subheading { flex: 1 1 100%; margin: 0; font-size: 14px; font-weight: 600; text-align: left; }
+      </style>
+<div class="promo-popup promo-popup--compact">
+      <div class="overlay" data-popup-toggle></div>
+      <div class="popup-wrapper popup-wrapper--popup" data-position="popup">
+        <div class="button-wrapper buttons-zoom">
+          <style data-shopify>
+            #shopify-section-{{ section.id }} .button-close {
+              
+              
+            }
+          </style>
+          <button type="button" class="button-close close-popup" data-popup-toggle aria-label="Close">
+            
+                
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+        <path d="M20.53 4.52997L19.47 3.46997L12 10.939L4.53 3.46997L3.47 4.52997L10.939 12L3.47 19.47L4.53 20.53L12 13.061L19.47 20.53L20.53 19.47L13.061 12L20.53 4.52997Z"/>
+        </svg>
+            
+          </button>
+        </div>
+        <div class="popup-container">
+          
+          
+            <div class="popup-content ">
+              
+<h2  class="content-heading  content-heading--contrast ">Get NinjaPOD updates</h2>
+<div class="content-text content-text--contrast  richtext " >
+                      <object>
+                        <p>New features, product releases and tips, straight to your inbox. Unsubscribe anytime.</p>
+                      </object>
+                    </div>
+<div class="promo-popup__newsletter-form buttons-zoom" >
+                      <form method="POST" action="https://customerioforms.com/forms/submit_action?site_id=d9e45a6e854178fe59fe&amp;form_id=npod_marketing_signup&amp;success_url=https%3A%2F%2Fninjaprintondemand.com%2F" class="promo-popup-newsletter-form" data-cio-signup>
+                        <h3 class="subheading subheading--contrast success-color" data-cio-success tabindex="-1" hidden>You&#39;re on the list.</h3>
+                        <h3 class="subheading subheading--contrast error-color" data-cio-error tabindex="-1" hidden>Something went wrong. Please try again.</h3>
+                        <div class="fields-wrapper" data-cio-fields>
+                          <div class="field"><input
+                              id="CioSignup--{{ section.id }}"
+                              type="email"
+                              name="email"
+                              class="input input--contrast required"
+                              aria-required="true"
+                              required="required"
+                              autocorrect="off"
+                              autocapitalize="off"
+                              autocomplete="email"
+                              aria-label="Email"
+                              placeholder="Email address">
+                          </div>
+                          <input type="hidden" name="marketing_signup" value="npod_marketing_site">
+                          <input type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;" data-cio-trap>
+                        </div>
+                        <button type="submit" class="promo-popup__newsletter-subscribe big-button big-button--contrast" data-cio-submit>
+                          Sign up
+                        </button>
+                      </form>
+                    </div><script>
+                      (function () {
+                        var form = document.querySelector('#shopify-section-{{ section.id }} [data-cio-signup]');
+                        if (!form) return;
+                        form.addEventListener('submit', function (event) {
+                          event.preventDefault();
+                          var show = function (name) {
+                            var el = form.querySelector('[data-cio-' + name + ']');
+                            el.hidden = false;
+                            el.focus();
+                          };
+                          var done = function () {
+                            form.querySelector('[data-cio-fields]').hidden = true;
+                            form.querySelector('[data-cio-submit]').hidden = true;
+                            form.querySelector('[data-cio-error]').hidden = true;
+                            show('success');
+                          };
+                          if (form.querySelector('[data-cio-trap]').value) return done();
+                          var body = new URLSearchParams();
+                          body.append('email', form.elements.email.value.trim());
+                          body.append('marketing_signup', form.elements.marketing_signup.value);
+                          var button = form.querySelector('[data-cio-submit]');
+                          button.disabled = true;
+                          fetch(form.action, { method: 'POST', mode: 'no-cors', body: body })
+                            .then(done)
+                            .catch(function () {
+                              button.disabled = false;
+                              show('error');
+                            });
+                        });
+                      })();
+                    </script>
+            </div>
+          
+        </div>
+      </div>
+    </div>
+  </promo-popup>
+
+{% schema %}
+{
+  "name": "Signup popup",
+  "tag": "div",
+  "class": "popup-section",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Signup popup"
+    }
+  ]
+}
+{% endschema %}

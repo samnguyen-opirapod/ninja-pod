@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "collection-parent-hub",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

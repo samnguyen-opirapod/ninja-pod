@@ -1,0 +1,53 @@
+<div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
+  <div class="page page--compact page--wide" style="max-width: 900px; margin: 0 auto;">
+    <div style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:flex-start; margin-bottom:24px;">
+      <div>
+        <h1 class="heading--contrast heading_l" style="margin-bottom:8px;">Addresses</h1>
+        <p class="body-text--contrast">Manage your saved addresses.</p>
+      </div>
+      <a href="{{ routes.account_url }}" class="button outlined-button button--contrast">Back to account</a>
+    </div>
+
+    {%- paginate customer.addresses by 10 -%}
+      <div style="display:grid; gap:24px;">
+        {%- for address in customer.addresses -%}
+          <div style="border:1px solid #e5e5e5; border-radius:8px; padding:20px;">
+            <div class="body-text--contrast">{{ address | format_address }}</div>
+            {%- if address == customer.default_address -%}
+              <p style="margin-top:8px; font-weight:600;">Default address</p>
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+      </div>
+
+      {%- if customer.addresses_count == 0 -%}
+        <p class="body-text--contrast">No addresses saved yet.</p>
+      {%- endif -%}
+
+      <div style="margin-top:32px;">
+        <h2 class="heading--contrast" style="margin-bottom:12px;">Add a new address</h2>
+        {% form 'customer_address', customer.new_address %}
+          <div style="display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+            <input type="text" name="address[first_name]" placeholder="First name" autocomplete="given-name" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="text" name="address[last_name]" placeholder="Last name" autocomplete="family-name" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="text" name="address[company]" placeholder="Company" autocomplete="organization" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="tel" name="address[phone]" placeholder="Phone" autocomplete="tel" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="text" name="address[address1]" placeholder="Address 1" autocomplete="address-line1" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px; grid-column:1/-1;">
+            <input type="text" name="address[address2]" placeholder="Address 2" autocomplete="address-line2" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px; grid-column:1/-1;">
+            <input type="text" name="address[city]" placeholder="City" autocomplete="address-level2" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="text" name="address[country]" placeholder="Country" autocomplete="country" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="text" name="address[province]" placeholder="State / Province" autocomplete="address-level1" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+            <input type="text" name="address[zip]" placeholder="ZIP / Postal code" autocomplete="postal-code" style="padding:14px 16px; border:1px solid #d9d9d9; border-radius:6px;">
+          </div>
+          <div style="margin-top:12px; display:flex; gap:8px; align-items:center;">
+            {{ form.set_as_default_checkbox }}
+            <label for="address_default_address_new">Set as default address</label>
+          </div>
+          <div style="margin-top:16px;">
+            <button type="submit" class="button solid-button button--contrast">Add address</button>
+          </div>
+        {% endform %}
+      </div>
+    {%- endpaginate -%}
+  </div>
+</div>
