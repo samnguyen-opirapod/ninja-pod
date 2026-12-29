@@ -1,1 +1,11 @@
-﻿{"sections":{"main":{"type":"page-catalooog","settings":{}}},"order":["main"]}
+{
+  "sections": {
+    "main": {
+      "type": "page-catalooog",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

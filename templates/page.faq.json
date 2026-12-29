@@ -1,1 +1,11 @@
-﻿{"sections":{"main":{"type":"faq-page","settings":{}}},"order":["main"]}
+{
+  "sections": {
+    "main": {
+      "type": "faq-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
