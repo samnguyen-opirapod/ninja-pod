@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "fallback_slug": "brand-sales-policy"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

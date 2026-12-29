@@ -1,0 +1,133 @@
+<style>
+.page__title{display:none}
+.nvp,.nvp *{box-sizing:border-box}
+.nvp{--red:#DB073A; --ink:#111; --mute:#5b5b5b; --line:#e6e6e6; --soft:#f6f6f6;}
+.nvp{ color:var(--ink); background:#fff; line-height:1.55;}
+.nvp .wrap{max-width:920px; margin:0 auto; padding:0 20px;}
+.nvp header.hero{padding:56px 0 36px;}
+.nvp .eyebrow{color:var(--red); font-weight:700; font-size:13px; letter-spacing:.06em; text-transform:uppercase;}
+.nvp h1{font-size:clamp(32px,5vw,48px); line-height:1.1; margin:10px 0 14px; font-weight:800; letter-spacing:-.02em;}
+.nvp h2{font-size:26px; margin:48px 0 12px; font-weight:700; letter-spacing:-.01em;}
+.nvp h3{font-size:18px; margin:26px 0 6px; font-weight:700;}
+.nvp .lede{font-size:19px; color:#333; max-width:720px;}
+.nvp .updated{color:var(--mute); font-size:14px; margin-top:14px;}
+.nvp .btn{display:inline-block; background:var(--red); color:#fff; font-weight:600; padding:13px 22px; border-radius:8px; text-decoration:none; margin:18px 10px 0 0;}
+.nvp .btn.ghost{background:#fff; color:var(--ink); border:1px solid #cfcfcf;}
+.nvp .pick{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:14px;}
+.nvp .card{border:1px solid var(--line); border-radius:12px; padding:20px;}
+.nvp .card.us{border-color:var(--red); border-width:2px;}
+.nvp .card h3{margin-top:0;}
+.nvp .card ul{margin:8px 0 0; padding-left:18px;}
+.nvp .card li{margin:5px 0;}
+.nvp .tablebox{overflow-x:auto; border:1px solid var(--line); border-radius:12px; margin-top:12px;}
+.nvp table{border-collapse:collapse; width:100%; min-width:560px; font-size:15px;}
+.nvp th,.nvp td{text-align:left; padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top;}
+.nvp tr:last-child td{border-bottom:0;}
+.nvp thead th{background:var(--soft); font-weight:700;}
+.nvp thead th:nth-child(2){color:var(--red);}
+.nvp td:first-child{font-weight:600; width:30%;}
+.nvp .nw{white-space:nowrap;}
+.nvp .note{font-size:14px; color:var(--mute); margin-top:8px;}
+.nvp details{border-bottom:1px solid var(--line); padding:14px 0;}
+.nvp summary{font-weight:600; cursor:pointer; font-size:17px;}
+.nvp details p{margin:8px 0 0;}
+.nvp .cta .btn.ghost{background:transparent; color:#fff; border-color:#fff;}
+.nvp .cta{background:var(--ink); color:#fff; border-radius:16px; padding:36px 28px; margin:52px 0 20px;}
+.nvp .cta h2{margin:0 0 6px;}
+.nvp .cta p{margin:0; color:#d6d6d6;}
+.nvp .sources{font-size:13px; color:var(--mute); padding-bottom:60px;}
+.nvp .sources ol{padding-left:18px;}
+.nvp a{color:var(--red);}
+.nvp header.hero{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.9) 48%,rgba(0,0,0,.15) 80%), #000 url('{{ 'Ninja_POD_Hero_Dark.webp' | asset_url }}') right center / cover no-repeat; color:#fff; padding:72px 0 64px;}
+.nvp header.hero .inner{max-width:560px;}
+.nvp header.hero .lede{color:#e4e4e4;}
+.nvp header.hero .updated{color:#b9b9b9;}
+.nvp header.hero .btn.ghost{background:transparent; color:#fff; border-color:#fff;}
+.nvp .icons{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:36px 0 0;}
+.nvp .icons div{border:1px solid var(--line); border-radius:12px; padding:20px; text-align:center;}
+.nvp .icons img{height:64px; width:auto;}
+.nvp .icons strong{display:block; margin-top:10px; font-size:17px;}
+.nvp .icons span{color:var(--mute); font-size:14px;}
+.nvp .split{display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; margin-top:8px;}
+.nvp .split img{width:100%; border-radius:14px; display:block;}
+.nvp .split.rev img{order:2;}
+@media (max-width:640px){.nvp header.hero{background-position:70% center;}
+.nvp header.hero .inner{background:rgba(0,0,0,.55); padding:16px; border-radius:12px;}
+.nvp .icons,.nvp .split{grid-template-columns:1fr;}
+.nvp .split.rev img{order:0;}
+.nvp .pick{grid-template-columns:1fr;}}
+.nvp header.hero{border-radius:16px;padding-left:12px;padding-right:12px}
+.nvp a.btn{color:#fff}
+.nvp a.btn.ghost{color:#fff}
+.nvp .wrap{padding:0 8px}
+.nvp header.hero h1,.nvp .cta h2{color:#fff}
+.nvp h2,.nvp h3{color:#111}
+.nvp .cta h2{color:#fff}
+.nvp h2{font-size:28px !important; line-height:1.2 !important; font-weight:700 !important; margin:64px 0 16px !important; padding:0 !important}
+.nvp h3{font-size:19px !important; line-height:1.3 !important; font-weight:700 !important; margin:32px 0 8px !important}
+.nvp .card h3{margin-top:0 !important}
+.nvp .cta h2{margin:0 0 8px !important}
+.nvp p{margin:0 0 14px}
+.nvp .tablebox{margin:16px 0 0}
+.nvp .icons{margin:36px 0 0}
+.nvp details summary{list-style:none; position:relative; padding-right:40px; display:block}
+.nvp details summary::-webkit-details-marker{display:none}
+.nvp details summary::after{content:""; position:absolute; right:8px; top:50%; width:10px; height:10px; margin-top:-8px; border-right:2px solid #111; border-bottom:2px solid #111; transform:rotate(45deg); transition:transform .15s}
+.nvp details[open] summary::after{transform:rotate(-135deg); margin-top:-2px}
+.nvp details summary:hover{color:#DB073A}
+.nvp details summary:hover::after{border-color:#DB073A}
+.nvp a.btn{text-decoration:none !important; transition:background-color .15s,color .15s,border-color .15s,transform .15s; border:1px solid #DB073A}
+.nvp a.btn:hover{background:#B40530; border-color:#B40530; color:#fff; transform:translateY(-1px)}
+.nvp a.btn.ghost{border-color:#fff}
+.nvp a.btn.ghost:hover{background:#fff; border-color:#fff; color:#111}
+.nvp a.btn:focus-visible{outline:2px solid #fff; outline-offset:2px}
+</style><style>
+.nvp .vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
+.nvp a.vcard{display:block;border:1px solid var(--line);border-radius:12px;padding:22px;text-decoration:none !important;color:#111;transition:border-color .15s,transform .15s}
+.nvp a.vcard:hover{border-color:#DB073A;transform:translateY(-2px)}
+.nvp a.vcard strong{display:block;font-size:20px;margin-bottom:6px}
+.nvp a.vcard span{display:block;color:#5b5b5b;font-size:15px}
+.nvp a.vcard em{display:inline-block;margin-top:12px;color:#DB073A;font-style:normal;font-weight:600}
+@media (max-width:640px){.nvp .vgrid{grid-template-columns:1fr}}
+</style>
+<div class="nvp">
+<header class="hero">
+  <div class="wrap"><div class="inner">
+    <div class="eyebrow">Compare print on demand</div>
+    <h1>Compare NinjaPOD</h1>
+    <p class="lede">See how NinjaPOD (Ninja Print on Demand) compares with other print-on-demand companies on price, shipping, products and ways to sell. Every page uses each company's published numbers and says where the other company is the better fit.</p>
+    <a class="btn" href="https://app.ninjapod.com/register">Start for free</a>
+    <a class="btn ghost" href="https://apps.shopify.com/ninja-pod">Install on Shopify</a>
+  </div></div>
+</header>
+<main class="wrap">
+  <div class="icons">
+    <div>
+<img src="{{ 'print-products.png' | asset_url }}" alt="T-shirt and printer icon"><strong>From $7.19 printed</strong><span>Gildan 5000 tee with one print</span>
+</div>
+    <div>
+<img src="{{ 'shopping.png' | asset_url }}" alt="Clock icon"><strong>2–4 business days</strong><span>Most orders printed and shipped</span>
+</div>
+    <div>
+<img src="{{ 'fast-delivery.png' | asset_url }}" alt="Delivery truck icon"><strong>$4.99 shipping</strong><span>First lightweight item, contiguous US</span>
+</div>
+  </div>
+  <h2>NinjaPOD vs other print on demand companies</h2>
+  <div class="vgrid">
+<a class="vcard" href="/pages/ninjapod-vs-printful"><strong>NinjaPOD vs Printful</strong><span>Same Gildan 5000 tee from $7.19 vs $9.44. Printful adds embroidery and worldwide delivery.</span><em>See the comparison</em></a><a class="vcard" href="/pages/ninjapod-vs-printify"><strong>NinjaPOD vs Printify</strong><span>One in-house printer vs a marketplace of outside print providers.</span><em>See the comparison</em></a><a class="vcard" href="/pages/ninjapod-vs-gelato"><strong>NinjaPOD vs Gelato</strong><span>US apparel at low base prices vs local production in 32 countries.</span><em>See the comparison</em></a><a class="vcard" href="/pages/ninjapod-vs-customcat"><strong>NinjaPOD vs CustomCat</strong><span>One price for everyone vs a paid plan for the lowest prices.</span><em>See the comparison</em></a><a class="vcard" href="/pages/ninjapod-vs-swiftpod"><strong>NinjaPOD vs SwiftPOD</strong><span>Shopify app, hosted store and published prices vs API and order uploads.</span><em>See the comparison</em></a>
+</div>
+  <h2>What NinjaPOD offers</h2>
+  <p>NinjaPOD prints every order itself with DTF in Philadelphia, PA and San Diego, CA, and ships to the United States and Canada. There are no monthly fees and no minimums, the catalog has 2,500+ apparel products, and you can sell through <a href="https://apps.shopify.com/ninja-pod">Shopify</a>, a free <span class="nw">NinjaPOD Quick Store</span> or the NinjaPOD API. Embroidery, Etsy and WooCommerce are not available yet.</p>
+  <div class="cta">
+    <h2>Try NinjaPOD for free</h2>
+    <p>No monthly fee and no minimums. Order a sample and compare the print yourself.</p>
+    <a class="btn" href="https://app.ninjapod.com/register">Start for free</a>
+    <a class="btn ghost" href="https://apps.shopify.com/ninja-pod">Install on Shopify</a>
+  </div>
+</main>
+</div>
+        </div>
+    </div>
+</div>
+
+<style> #shopify-section-template--26192998728001__main-page .ninjapod-embed {width: 100%; height: 900px; /* visible catalog height */ overflow: hidden; position: relative;} #shopify-section-template--26192998728001__main-page .ninjapod-embed iframe {width: 100%; height: 1400px; /* actual page height */ border: 0; position: absolute; top: -220px; /* hides header */ left: 0;} </style>

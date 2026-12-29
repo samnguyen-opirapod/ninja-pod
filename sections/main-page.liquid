@@ -13,13 +13,43 @@
 }
 </style>
 
+{%- liquid
+  assign page_key = section.settings.fallback_slug | default: ''
+  if page_key == blank
+    assign page_key = page.handle | default: ''
+  endif
+-%}
+
 <div class="ordinal-section ordinal-section--compact page-width page-width--1400 section-padding--compact">
   <div class="page page--compact page--wide">
     <h1 class="page__title heading--contrast heading_m center">
       {{ page.title | escape }}
     </h1>
     <div class="page__content body-text--contrast rte">
-      {{ page.content }}
+      {%- if page.content != blank -%}
+        {{ page.content }}
+      {%- else -%}
+        {%- case page_key -%}
+        {%- when 'quick-stores-guide' -%}
+          {%- render 'pod-page-quick-stores-guide' -%}
+        {%- when 'compare' -%}
+          {%- render 'pod-page-compare' -%}
+        {%- when 'changelog' -%}
+          {%- render 'pod-page-changelog' -%}
+        {%- when 'business-inquiries', 'ninjapod-business-inquiries' -%}
+          {%- render 'pod-page-business-inquiries' -%}
+        {%- when 'content-standards' -%}
+          {%- render 'pod-page-content-standards' -%}
+        {%- when 'ip-policy', 'intellectual-property-policy' -%}
+          {%- render 'pod-page-ip-policy' -%}
+        {%- when 'brand-sales-policy', 'branded-private-label-sales-policies' -%}
+          {%- render 'pod-page-brand-sales-policy' -%}
+        {%- when 'product-compliance', 'product-compliance-and-marketplace-listings' -%}
+          {%- render 'pod-page-product-compliance' -%}
+        {%- when 'copyright-form', 'copyright-trademark-infringement-submission-form' -%}
+          {%- render 'pod-page-copyright-form' -%}
+        {%- endcase -%}
+      {%- endif -%}
     </div>
   </div>
 </div>
@@ -28,7 +58,13 @@
 {
   "name": "Page",
   "tag": "section",
-  "settings": [],
+  "settings": [
+    {
+      "type": "text",
+      "id": "fallback_slug",
+      "label": "Default content preset"
+    }
+  ],
   "presets": [
     {
       "name": "Page"

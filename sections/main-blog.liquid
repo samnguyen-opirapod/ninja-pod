@@ -254,6 +254,8 @@
               </div>
             </article>
           {%- endfor -%}
+        {%- elsif section.settings.show_demo_posts -%}
+          {%- render 'pod-blog-whats-new-fallback' -%}
         {%- else -%}
           <div class="ai-blog-landing__empty-state-autb1bnvgtuzws01jraigenblock067fb70adwzez">
             <h3>No posts yet</h3>
@@ -296,7 +298,14 @@
 {
   "name": "Blog posts",
   "tag": "div",
-  "settings": [],
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_demo_posts",
+      "label": "Show demo posts if empty",
+      "default": true
+    }
+  ],
   "presets": [
     {
       "name": "Blog posts"
