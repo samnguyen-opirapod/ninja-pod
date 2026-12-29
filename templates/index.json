@@ -1,66 +1,66 @@
 {
-  "sections": {
-    "hero": {
-      "type": "home-hero",
-      "settings": {}
+    "sections": {
+        "hero": {
+            "type": "home-hero",
+            "settings": {}
+        },
+        "two_ways": {
+            "type": "home-two-ways",
+            "settings": {}
+        },
+        "video_with_text": {
+            "type": "home-video-with-text",
+            "settings": {}
+        },
+        "features": {
+            "type": "home-features",
+            "settings": {}
+        },
+        "rich_text": {
+            "type": "home-rich-text",
+            "settings": {}
+        },
+        "image_comparison": {
+            "type": "home-image-comparison",
+            "settings": {}
+        },
+        "brand_gallery": {
+            "type": "home-brand-gallery",
+            "settings": {}
+        },
+        "profit_calculator": {
+            "type": "home-profit-calculator",
+            "settings": {}
+        },
+        "how_it_works": {
+            "type": "home-how-it-works",
+            "settings": {}
+        },
+        "testimonials": {
+            "type": "home-testimonials",
+            "settings": {}
+        },
+        "mid_banner": {
+            "type": "home-mid-banner",
+            "settings": {}
+        },
+        "recent_updates": {
+            "type": "home-recent-updates",
+            "settings": {}
+        }
     },
-    "two_ways": {
-      "type": "home-two-ways",
-      "settings": {}
-    },
-    "video_with_text": {
-      "type": "home-video-with-text",
-      "settings": {}
-    },
-    "features": {
-      "type": "home-features",
-      "settings": {}
-    },
-    "rich_text": {
-      "type": "home-rich-text",
-      "settings": {}
-    },
-    "image_comparison": {
-      "type": "home-image-comparison",
-      "settings": {}
-    },
-    "brand_gallery": {
-      "type": "home-brand-gallery",
-      "settings": {}
-    },
-    "profit_calculator": {
-      "type": "home-profit-calculator",
-      "settings": {}
-    },
-    "how_it_works": {
-      "type": "home-how-it-works",
-      "settings": {}
-    },
-    "testimonials": {
-      "type": "home-testimonials",
-      "settings": {}
-    },
-    "mid_banner": {
-      "type": "home-mid-banner",
-      "settings": {}
-    },
-    "recent_updates": {
-      "type": "home-recent-updates",
-      "settings": {}
-    }
-  },
-  "order": [
-    "hero",
-    "two_ways",
-    "video_with_text",
-    "features",
-    "rich_text",
-    "image_comparison",
-    "brand_gallery",
-    "profit_calculator",
-    "how_it_works",
-    "testimonials",
-    "mid_banner",
-    "recent_updates"
-  ]
+    "order": [
+        "hero",
+        "two_ways",
+        "video_with_text",
+        "features",
+        "rich_text",
+        "image_comparison",
+        "brand_gallery",
+        "profit_calculator",
+        "how_it_works",
+        "testimonials",
+        "mid_banner",
+        "recent_updates"
+    ]
 }

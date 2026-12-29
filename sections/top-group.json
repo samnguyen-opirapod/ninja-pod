@@ -1,23 +1,23 @@
 {
-  "type": "custom.top-chrome",
-  "name": "Top bar & drawers",
-  "sections": {
-    "announcement_bar": {
-      "type": "announcement-bar",
-      "settings": {}
+    "type": "custom.top-chrome",
+    "name": "Top bar & drawers",
+    "sections": {
+        "announcement_bar": {
+            "type": "announcement-bar",
+            "settings": {}
+        },
+        "menu_drawer": {
+            "type": "menu-drawer",
+            "settings": {}
+        },
+        "cart_drawer": {
+            "type": "cart-drawer",
+            "settings": {}
+        }
     },
-    "menu_drawer": {
-      "type": "menu-drawer",
-      "settings": {}
-    },
-    "cart_drawer": {
-      "type": "cart-drawer",
-      "settings": {}
-    }
-  },
-  "order": [
-    "announcement_bar",
-    "menu_drawer",
-    "cart_drawer"
-  ]
+    "order": [
+        "announcement_bar",
+        "menu_drawer",
+        "cart_drawer"
+    ]
 }
