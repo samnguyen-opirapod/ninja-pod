@@ -290,11 +290,11 @@
 
                 
                   
-                    <div class="announcement-bar__sitebuttonsLink">
-                      {% if section.settings.show_tab_3 %}<a href="{{ section.settings.tab_3_url }}" class=" " tab="3">{% if section.settings.tab_3_logo != blank %}<img src="{{ section.settings.tab_3_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_3_label | escape }}">{% elsif section.settings.tab_3_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_3_label | escape }}</span>{% else %}
+                    {% if section.settings.show_tab_3 %}<div class="announcement-bar__sitebuttonsLink">
+                      <a href="{{ section.settings.tab_3_url }}" class=" " tab="3">{% if section.settings.tab_3_logo != blank %}<img src="{{ section.settings.tab_3_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_3_label | escape }}">{% elsif section.settings.tab_3_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_3_label | escape }}</span>{% else %}
                         <img src="{{ 'Ninja_Patches_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
                         <img src="{{ 'Ninja_Patches_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
-                      {% endif %}</a>{% endif %}
+                      {% endif %}</a>
 
                       
                       <!-- hover content -->
@@ -322,17 +322,17 @@
                         .hover-content-block.third_hover{border-bottom-color:#0ecf85;}
                       </style>
                       
-                    </div>
+                    </div>{% endif %}
                   
                 
 
                 
                   
-                    <div class="announcement-bar__sitebuttonsLink">
-                      {% if section.settings.show_tab_4 %}<a href="{{ section.settings.tab_4_url }}" class=" " tab="4">{% if section.settings.tab_4_logo != blank %}<img src="{{ section.settings.tab_4_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_4_label | escape }}">{% elsif section.settings.tab_4_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_4_label | escape }}</span>{% else %}
+                    {% if section.settings.show_tab_4 %}<div class="announcement-bar__sitebuttonsLink">
+                      <a href="{{ section.settings.tab_4_url }}" class=" " tab="4">{% if section.settings.tab_4_logo != blank %}<img src="{{ section.settings.tab_4_logo | image_url: width: 200 }}" height="20" style="height:20px;width:auto" alt="{{ section.settings.tab_4_label | escape }}">{% elsif section.settings.tab_4_label != blank %}<span style="font-size:11px;font-weight:700;text-transform:uppercase;white-space:nowrap">{{ section.settings.tab_4_label | escape }}</span>{% else %}
                         <img src="{{ 'Ninja_Printhouse_White.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_inactive">
                         <img src="{{ 'Ninja_Printhouse_Black.svg' | asset_url }}" class="announcement-bar__sitebuttonsImg_active">
-                      {% endif %}</a>{% endif %}
+                      {% endif %}</a>
                       
                       
                       <!-- hover content -->
@@ -361,7 +361,7 @@
                         .hover-content-block.four_hover{border-bottom-color:#f27708;}
                       </style>
                       
-                    </div>
+                    </div>{% endif %}
                   
                 
                 
@@ -702,7 +702,7 @@
       "type": "checkbox",
       "id": "show_tab_3",
       "label": "Show Tab 3 (Patches)",
-      "default": true
+      "default": false
     },
     {
       "type": "text",
@@ -724,7 +724,7 @@
       "type": "checkbox",
       "id": "show_tab_4",
       "label": "Show Tab 4 (Printhouse)",
-      "default": true
+      "default": false
     },
     {
       "type": "text",
