@@ -1,4 +1,18 @@
 {{ 'npod-collection-tailwind.css' | asset_url | stylesheet_tag }}
+<link href="{{ 'section-collection-list.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'component-card.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'custom-collection-list.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<style>
+  #shopify-section-{{ section.id }} .grid > a {
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background-color: #ffffff;
+    transition: box-shadow 0.2s ease;
+  }
+  #shopify-section-{{ section.id }} .grid > a:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  }
+</style>
 
 <div class="mx-auto max-w-[1440px] px-6 py-8">
   <h1 class="text-center text-3xl md:text-4xl font-semibold" style="margin: 0 0 8px 0;">{{ collection.title | escape }}</h1>
